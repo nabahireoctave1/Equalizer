@@ -47,8 +47,8 @@ import NetworkError from '../pages/NetworkError';
   }
   catch(err){
     if(!err.response) {setNetworkError(true)}
-    setmessageKey(err.response.data.messagekey);
-    setErrorSize(err.res.data?.size)
+    setmessageKey(err.response?.data?.messagekey);
+    setErrorSize(err.response?.data?.size)
     
   }finally{
     setLoading(false);

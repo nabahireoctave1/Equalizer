@@ -1126,7 +1126,6 @@
  "account": "Compte",
  "totalBorrowedPortfolio": "Portefeuille total emprunté",
  "lastTransactionDate": "Date de la dernière transaction",
- "noExistingRecordFound": "Aucun dossier existant trouvé",
  "noMatchingClient": "Aucun client correspondant n'a été trouvé avec ",
  "inOtherDatabase": "dans d'autres bases de données de prêts. Ce client semble être complètement nouveau.",
  "safeToProceed": "Vous pouvez procéder en toute sécurité à l'enregistrement d'un nouveau dossier.",

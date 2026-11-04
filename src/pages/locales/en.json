@@ -1133,7 +1133,6 @@
     "account": "Account",
     "totalBorrowedPortfolio": "Total Borrowed Portfolio",
     "lastTransactionDate": "Last transaction date",
-    "noExistingRecordFound": "No Existing Record Found",
     "noMatchingClient": "No matching client was found with ",
     "inOtherDatabase":"in other loan databases. This client appears to be completely new.",
     "safeToProceed": "Safe to proceed with new file registration.",

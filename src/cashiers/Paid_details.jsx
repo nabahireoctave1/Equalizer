@@ -90,7 +90,7 @@ const Paid = () => {
 
    const FormatedDate= (date)=>{
     if(!date) return null;
-    return date.split('T')[0].split('-').reverse().join('-')
+    return date.split('T')[0].split('-').reverse().join('/')
    }
 
 

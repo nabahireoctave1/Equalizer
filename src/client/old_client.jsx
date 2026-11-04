@@ -20,7 +20,7 @@ const Old_client = () => {
   const [currentPage,setCurrentPage]=useState(1);
   const [SearchTerms,setSearchTerm]=useState("")
   const [debounceSearch,setDebounceSearch]=useState(null);
-  const loanPerPage=2;
+  const loanPerPage=15;
   const [totalpage,setTotalpage]=useState(0);
   const [totalRecord,settotalRecord]=useState(null);
 
@@ -59,7 +59,7 @@ setTotalpage(res.data?.totalPage);
 
   const FormatDate= (date)=>{
     if(!date) return;
-    return date.split('T')[0].split('-').reverse().join('-'); 
+    return date.split('T')[0].split('-').reverse().join('/'); 
 
   }
 
@@ -193,7 +193,7 @@ const HandlePrevious= ()=>{
                         <button
                          onClick={()=>{OpenViewModel(Loan)}}
                         className="flex gap-1 whitespace-nowrap bg-gray-200 py-1.5 px-3 
-                        text-[15px] items-center rounded-sm outline-none cursor-pointer">
+                        text-[14px] items-center border rounded-sm outline-none cursor-pointer">
                           <span>
                             <Eye size={18}></Eye>
                             </span>
@@ -202,7 +202,7 @@ const HandlePrevious= ()=>{
                         <button 
                           onClick={() => setIsNewClientModalOpen(true)}
                           className="px-4 py-1.5 whitespace-nowrap bg-blue-500 
-                           text-white text-[15px]  rounded-sm transition-colors shadow-sm cursor-pointer"
+                           text-white text-[14px] border-2 border-blue-300   rounded-sm transition-colors shadow-sm cursor-pointer"
                         >
                           Apply Loan
                         </button>
@@ -254,13 +254,13 @@ const HandlePrevious= ()=>{
           <table className="w-full border-collapse border border-gray-200">
             <thead>
             <tr className="bg-gray-50">
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">No</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">loan ID</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">Loan Amount</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">Loan status</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">Overdue Window</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">Partial window</th>
-              <th className="text-[13px] text-gray-800 uppercase tracking-wide font-semibold py-3 border border-gray-300">view history</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">No</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">loan ID</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">Loan Amount</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">Loan status</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">Overdue Window</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">Partial window</th>
+              <th className="text-[12px] text-gray-700 uppercase tracking-wide font-bold py-3 border border-gray-300">view history</th>
                
             </tr>
             </thead>
@@ -272,7 +272,8 @@ const HandlePrevious= ()=>{
            <td className="px-6 text-center  whitespace-nowrap border-b border-gray-200 py-2 text-[15px] text-gray-800 capitalize  ">{loan.loanId}</td>
            <td className="px-6 text-center  whitespace-nowrap border-b border-gray-200 py-2 text-[18px] font-semibold text-gray-800 capitalize  ">{Number(loan.Loanamount).toFixed(2)}</td>
            <td className="px-6 text-center  whitespace-nowrap border-b border-gray-200 py-2 text-[13px] text-gray-800 capitalize  ">
-            <span className={loan.loanstatus?.toLowerCase()==='paid'? 'bg-blue-500 px-4 py-1 text-white rounded-sm'
+            <span className={loan.loanstatus?.toLowerCase()==='paid'? 
+            'bg-blue-500 px-4  text-white rounded-sm'
               :'bg-gray-400 text-gray-800 rounded-md py-1.5'}>{loan.loanstatus}</span></td>
            <td className="px-6 text-center  whitespace-nowrap border-b border-gray-200 py-2 text-[15px] text-gray-800 capitalize">
             <span className="bg-red-100  py-1 rounded-full border animate-pulse
@@ -326,13 +327,13 @@ const HandlePrevious= ()=>{
               
                 <thead>
                   <tr className="bg-gray-50 border-b border-gray-200">
-                  <th className="py-2 text-[14px] uppercase  font-semibold">No</th>
-                   <th className="py-2 text-[14px] uppercase  font-semibold">Due Date </th>
-                   <th className="py-2 text-[14px] uppercase  font-semibold">amount expected</th>
+                  <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">No</th>
+                   <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">Due Date </th>
+                   <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">amount expected</th>
 
-                   <th className="py-2 text-[14px] uppercase  font-semibold">Amount Paid</th>
-                   <th className="py-2 text-[14px] uppercase  font-semibold">status history</th>
-                   <th className="py-2 text-[14px] uppercase  font-semibold">payment status</th>
+                   <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">Amount Paid</th>
+                   <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">status history</th>
+                   <th className="py-2 text-[12px] text-gray-700 uppercase  font-bold">payment status</th>
                    </tr>
                 </thead>
                 <tbody>

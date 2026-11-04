@@ -67,7 +67,7 @@ const Field = () => {
 
   const FormatDate= (date)=>{
     if(!date) return;
-    return date.split('T')[0].split('-').reverse().join('-')
+    return date.split('T')[0].split('-').reverse().join('/')
   }
 
    const StatusBadge=(status)=>{

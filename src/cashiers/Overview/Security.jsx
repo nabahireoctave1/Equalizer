@@ -10,7 +10,7 @@ const Stock = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
   const [debounceSearch,setDebounceSearch]=useState(null);
-  const rowsPerPage = 2;
+  const rowsPerPage = 15;
 
   const [totalPage,settotalPage]=useState(0);
   const [TotalRecord,settotalRecord]=useState(null);
@@ -49,7 +49,7 @@ const Stock = () => {
   const FormDate= (date)=>{
     if(!date) return
 
-    return date.split('T')[0].split('-').reverse().join('-');
+    return date.split('T')[0].split('-').reverse().join('/');
   }
  
 

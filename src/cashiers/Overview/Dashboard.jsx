@@ -5,6 +5,7 @@ import Defaulters from "../../client/Defaulter";
 import UnpaidComponent from "../Unpaid"; 
 import Old_client from "../../client/old_client";
 import Other_loan from "../../client/Other_Loan";
+import Oparations from "./Oparations";
 import Stock from "./Security";
 import Search from "./User_Search";
 import { Wallet, X,ClipboardList,ChartNoAxesCombined,CalendarClock,Target, Users, UserCheck, UserRoundX, CircleAlert } from 'lucide-react';
@@ -111,8 +112,9 @@ const Modal = ({ isOpen, onClose, title, children }) => {
       <div className="bg-white rounded-md w-full max-h-[95vh] overflow-y-auto shadow-md border border-slate-200">
         <div className="flex items-center justify-between p-5 border-b border-slate-100 sticky top-0 bg-white z-10">
           <h3 className="text-2xl font-bold text-gray-700 uppercase tracking-tight">{title}</h3>
-          <button onClick={onClose} className="p-1.5 rounded-full text-white bg-red-500 cursor-pointer transition-colors">
-            <X strokeWidth={3} className="w-5 h-5" />
+          <button onClick={onClose} className="p-1.5 rounded-full text-gray-700 bg-gray-100
+           cursor-pointer transition-colors">
+            <X  size={18} className="w-5 h-5" />
           </button>
         </div>
         <div className="p-6">{children}</div>
@@ -157,13 +159,13 @@ const {t} = useTranslation();
 
   const renderActiveView = () => {
     switch (activeTab) {
-      case "Add Payables": return <AddPayable />;
-      case "Add Receivable": return <AddReceivable />;
+   
       case "Cash on Hand": return <Demand />;
       case "Old_client": return <Old_client />;
       case "Support": return <Support />;
       case "Search": return <Search />;
       case "Stock": return <Stock />;
+      case'oparations': return <Oparations/>;
       case "Office Overview":
       default: return renderOverviewGrid();
     }

@@ -107,7 +107,7 @@ const [totalLoan,settotalLoan]=useState(null)
     const Formatdate= (date)=>{
         if(!date) return null;
 
-        return date.split('T')[0].split('-').reverse().join('-')
+        return date.split('T')[0].split('-').reverse().join('/')
 
     }
 

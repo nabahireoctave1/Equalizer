@@ -3,6 +3,9 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Search } from 'lucide-react';
+import soket from  '../socket'
+import socket from '../socket';
+import { useEffect } from 'react';
 const Notification = () => {
 
   const {t} = useTranslation();
@@ -40,11 +43,19 @@ const Notification = () => {
 
 
   const FetchCurrentNotification=()=>{
-         
- 
+         socket.on('branch_notification',(data)=>{
+          console.log(data);
+         })
+      
+  
+         return ()=>socket.off();
 
   }
 
+
+  useEffect(()=>{
+  FetchCurrentNotification();
+  },[])
   const filteredStock = stockSecurityLogs.filter(log =>
     log.client.toLowerCase().includes(searchQuery.toLowerCase())
   );

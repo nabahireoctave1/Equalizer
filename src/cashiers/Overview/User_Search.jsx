@@ -12,8 +12,9 @@ const Search = () => {
   const [searchedUsers, setSearchedUsers] = useState([]);
   const [hasRecord,setHasRecord]=useState([]);
  const [OpenHasRecordModel,setHasRecordModel]=useState(null);
-  const CloseModel=()=>setHasRecordModel(false);
-
+  const CloseModel=()=>{setHasRecord(null),setHasRecordModel(false)};
+const [searchNotfound,setsearchNotfound]=useState(null);
+const [MessageKey,setMessageKey]=useState(null);
 
   const [Error,setError]=useState({});
   const [Loading,setLoading]= useState(null);
@@ -22,11 +23,12 @@ const Search = () => {
 
 
 
-
   const HandleSearch= async (e)=>{
     e.preventDefault();
     try{
        setLoading(true);
+       setMessageKey(null);
+       setsearchNotfound(false);
       const res= await api.post(`/search-borrower-Record?searchQuery=${encodeURIComponent(query)}`);
       setHasRecord(res.data);
        setHasRecordModel(true);
@@ -35,9 +37,11 @@ const Search = () => {
       const data= err.response.data;
     if(data?.error){
       setError(data.error);
-      return
+          return
     }
 
+     setsearchNotfound(data?.isSearchFound);
+     setMessageKey(data.messagekey);
 
 
     }
@@ -69,8 +73,11 @@ const Search = () => {
               <input
                 type="text"
                 value={query}
-                onChange={(e) => {setQuery(e.target.value)
+                onChange={(e) => {
+                  setQuery(e.target.value)
                   setError({});
+                  setMessageKey(null);
+                  setsearchNotfound(null)
                 }}
                 placeholder={t("enterNinPhoneNames")}
                 className={`${Error['query']? 'bg-red-50 border border-red-500'
@@ -105,16 +112,21 @@ const Search = () => {
       
       }
         
-              {/* <div className="bg-white rounded-md shadow-sm border border-gray-200 p-8 text-center space-y-4 animate-in fade-in zoom-in-95 duration-200">
+        {MessageKey&&searchNotfound===false ? 
+         <div className="bg-white rounded-md shadow-sm border border-gray-200 p-8 text-center space-y-4 animate-in fade-in zoom-in-95 duration-200">
                 <div className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-red-50 text-red-500 mx-auto">
                   <UserX size={24} />
                 </div>
-                <h3 className="text-lg font-bold text-gray-900">{t("noExistingRecordFound")}</h3>
+                <h3 className="text-lg font-bold text-gray-900">{t(MessageKey)}</h3>
                 <p className="text-sm text-gray-500 max-w-sm mx-auto">
-                  {t("noMatchingClient")} <span className="font-semibold text-gray-700">"{query}"</span> {t("inOtherDatabase")}
+                  {t("noMatchingClient")} <span className="font-semibold text-gray-700">"{query}"</span>
+                   {t("inOtherDatabase")}
                 </p>
                
-              </div> */}
+              </div>
+        
+        :''} 
+             
             
           </div>
         

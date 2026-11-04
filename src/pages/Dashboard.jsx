@@ -243,7 +243,7 @@ const FetchDashboard = async () => {
     }
 
   } catch(err){
-    console.error('ERROR OCCURRED',err)
+    console.error(`API ERROR:${err}`);
   } finally{
     setLoading({
       grobalDashLoading:false,
