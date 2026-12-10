@@ -1,0 +1,1164 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "borrowers": "Borrowers",
+    "loans": "Loans",
+    "repayments": "Repayments",
+    "cashiers": "Cashiers",
+    "reports": "Reports",
+    "settings": "Settings",
+    "billing": "Billing",
+    "messages": "Messages",
+    "borrowers_flag": "Borrowers Flag",
+    "logout": "Logout"
+  },
+
+  "topbar": {
+    "welcome_back": "Welcome back, Admin",
+    "today_summary": "Here's what's happening with your company today.",
+     "about_equalizer": "About Equalizer",
+    "field_officers": "Field Officers"
+  },
+
+  "cards": {
+    "outstanding_balance": "Outstanding Balance",
+    "collected_today": "Collected Today",
+    "pending_loans": "Pending Loans",
+    "overdue_loans": "Overdue Loans",
+    "percentage_rate": "Percentage rate",
+    "current_loaned": "Current Loaned",
+    "total_collections_today": "Total collections today",
+    "running_loans": "Current Running loans",
+    "loans_past_due": "Loans past due date"
+  },
+
+  "chart": {
+    "currency_tracking": "Currency Tracking",
+    "loaned": "Loaned",
+    "collected": "Collected",
+    "overdue": "Overdue"
+  },
+
+  "cashier": {
+    "top_performer": "Top Performer",
+    "top_cashier_today": "Top Cashier Today by collection",
+    "loans_issued": "Loans Issued",
+    "loans_added_today": "Loans added today",
+
+    "issued_by_cashier": "Loan issued by cashiers"
+
+  },
+
+  "repayments":{
+    "repayment_rate": "Repayment Rate",
+    "repayment_progress": "Repayment % progress"
+  },
+
+  "activity": {
+    "recent_activity": "Recent Activity",
+    "recent_loans": "Recent Loans",
+    "repayments": "Repayments",
+    "overdue": "Overdue"
+  },
+
+  "t": {
+    "borrower": "Borrower",
+    "cash": "Cash",
+    "cashier": "Cashier",
+    "date": "Date",
+    "due_date": "Due Date",
+    "status": "Status",
+    "penalties": "Penalties",
+    "payer": "Payer"
+  },
+
+  "status": {
+    "pending": "Pending",
+    "overdue": "Overdue"
+  },
+
+  "help": {
+    "need_help": "Need Help?",
+    "contact_support": "Contact Support",
+    "help_text": "Contact our support team"
+  },
+
+  "b":{
+ "title": "Borrowers",
+    "subtitle": "Manage all active borrowers",
+    "search_placeholder": "Search borrowers..."
+  }
+   ,
+
+  "tb": {
+      "no": "No",
+      "bnid": "B N ID",
+      "names": "Names",
+      "branch_name": "Branch Name",
+      "phone_no": "Phone No",
+      "location": "Location",
+      "actions": "Actions"
+    },
+
+    "btn": {
+      "suspend": "Suspend Borrower",
+      "reactivate": "Reactivate Borrower"
+    },
+  
+
+  "loan": {
+    "title": "Branch Loans",
+   "search_placeholder": "Search...",
+    "table": {
+      "client_id": "Client ID",
+      "client_name": "Client Name",
+      "status": "Status",
+      "total_pay": "Total Pay",
+      "fees": "Fees",
+      "guarantor_name": "Guarantor Name",
+       "guarantor_contacts": "Guarantor Contacts",
+          "guarantor_address": "Guarantor Address",
+            "payment_frequency": "Payment Frequency",
+              "amount_given": "Amount Given",
+             "amount_received": "Amount Received",
+                    "security": "collateral",
+                    "approved_by": "Approved By"
+    },
+    "summary": {
+      "total_loaned": "Total Loaned",
+      "total_unpaid": "Total Unpaid",
+       "total_loans": "Total Loans",
+       "loans":"loans"
+
+    },
+    "status": {
+      "paid": "Paid",
+      "active": "Active"
+    }
+  },
+
+
+
+   "rpt": {
+    "title": "Company Report Overview",
+    "date": "Date",
+    "report_type": "Report Type",
+    "branch": "Branch",
+    "export": "Export",
+    "all_reports": "All Reports",
+    "branch_report": "Branch Report",
+
+    "total_loans": "Total Loans",
+    "total_repayments": "Total Repayments",
+    "total_borrowers": "Total Borrowers",
+    "overdue_amount": "Overdue Amount",
+
+    "detailed_summary": "Detailed Summary",
+    "metric": "Metric",
+    "today": "Today",
+    "this_week": "This Week",
+    "this_month": "This Month",
+    "this_year": "This Year",
+  "metrics":{
+    "Loans Issued": "Loan Issued",
+    "Repayments": "Repayments",
+    "Penalties": "Penalties",
+    "Overdue Amount":"Overdue Amount"
+},
+    "top_branch_collections": "Top Branch by Collections",
+    "recent_transactions": "Recent Transactions",
+   "trans":{
+      "Loan Issued": "Loan Issued",
+    "Payment Received": "Payment Received",
+    "Penalty Added": "Penalty Added"
+   }
+   
+  },
+
+
+
+   "rp": {
+    "title": "Review Loan Payback",
+    "subtitle": "Monitor all loan repayments",
+    "filter": "Filter",
+    "all": "All",
+    "export": "Export",
+
+    "details_title": "Repayment Details",
+
+    "table": {
+      "no": "No",
+      "payer_names": "Payer Names",
+      "loan_id": "Loan ID",
+      "amount": "Amount",
+      "cashier": "Cashier",
+      "date": "Date",
+      "status": "Status"
+    },
+
+    "status": {
+      "done": "Done"
+    },
+
+    
+
+    "trends_title": "Repayment Trends",
+    "repaid_currency": "Repaid Currency"
+  }
+,
+
+  "ads": {
+    "manage_company_activity": "Manage Company Activity",
+    "disable_loans_application": "Disable Loans Application",
+    "disable": "Disable",
+    "enable": "Enable",
+     "loan_is_disabled": "Loan application is currently disabled",
+
+
+    "company_entity": "Company Entity",
+
+    "workspace_configuration": "Workspace Configuration",
+    "report_generation_time": "Report Generation Time",
+    "enable_notification": "Enable Notification",
+    "enable_incoming_notifications": "Enable Incoming Notifications",
+    "add_branch": "Add Branch",
+    "branch": "Branch",
+
+    "terms_penalties": "Terms & Penalties",
+    "office_name": "Office Name",
+    "default_interest_rate": "Default Interest Rate %",
+    "grace_period": "Grace Period (Days)",
+
+    "notifications": "Notifications",
+    "auto_notify": "Auto Notify",
+    "reminder_message": "Reminder Message",
+    "overdue_message": "Overdue Message",
+    "manual_notify": "Manual Notify",
+
+    "enter_text": "Enter message...",
+
+    "send_all": "Send All",
+    "specific_user": "Specific User",
+
+    "set_office_charge": "Set Office Charge",
+    "configure_office_charge_ranges": "Configure office charge ranges",
+
+    "off": "Off",
+    "on": "On",
+
+    "startup_cash": "Startup Cash",
+    "ending_cash": "Ending Cash",
+
+    "new": "New",
+    "choose_branch": "Choose Branch",
+
+
+    "office_charge_disabled": "Office charge is currently disabled",
+
+
+    "payment_frequency": "Payment Frequency",
+     "set_payment_frequency": "Set Payment Frequency",
+
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+
+    "save_all": "Save All",
+    "saving":"saving...",
+
+
+    "inputs":{
+       "report_generation_time_required": "Report generation time need to be configured !",
+      "default_profit_interest_required": "Default profit interest rate need to be configured !",
+      "grace_period_required": "Grace period need to be configured!",
+      "reminder_message_required": "Reminder message need to be configured !",
+      "overdue_message_required": "Overdue message need to be configured !",
+      "configuration": "Configuration",
+      "no_branch_configured": "No branch has configured office charge",
+      "no_office_chosen": "No office choosen",
+      "startup_amount_required": "Startup amount need to be configured !",
+      "ending_amount_required": "Ending amount need to be configured !",
+      "office_interest": "Office Interest %",
+      "office_interest_required": "Office charge interest needs to be configured!",
+      "branch_name": "Branch Name"
+    },
+
+
+
+      "validation": {
+    "officecharge": {
+      "ending": "Ending cash required!",
+      "office_interest": "Interest ratio required!",
+      "start_up": "Start up cash required!"
+    },
+    "setting": {
+      "grace_period": "Grace period required!",
+      "interest_percentage": "Company profit interest required!",
+      "overdue": "Overdue message required!",
+      "reminder": "Reminder message required!",
+      "report_generetion_time": "Report generation time format is HH:MM:SS ! ",
+      "payment_frequency":"Please choose payment frequency"
+    }
+  
+  
+
+
+  }
+
+    
+  },
+
+   "billing": {
+    "title": "Billing & Instant Activation",
+    "subtitle": "Pay for account activation & company activation",
+
+    "billing_summary": "Billing Summary",
+    "payment_information": "Payment Information",
+
+    "service": "Service",
+    "company_activation": "Company Activation",
+
+    "description": "Description",
+    "activation_description": "Unlock premium business features & secure services",
+
+    "monthly_activation_fee": "Monthly Activation Fee",
+    "total": "Total",
+
+    "instant_receipt": "Instant Receipt",
+    "receipt_description": "Download your receipt instantly after successful payment verification.",
+    "get_receipt": "Get Receipt Now",
+
+    "payment_methods": "Payment Methods",
+    "choose_payment_method": "Choose your preferred payment option",
+
+    "pay_with_crypto": "Pay with Crypto",
+    "crypto_description": "Secure payment using USDT on Binance Smart Chain",
+    "currency_usdt": "Currency: USDT",
+    "network_bsc": "Network: BSC",
+    "instant_verification": "Instant Verification",
+    "fast_secure_transaction": "Fast & Secure Transaction",
+
+    "other_method": "Other Method",
+    "other_method_description": "Pay using MTN MoMo, Airtel Money, Visa Card and more",
+    "mtn_momo": "MTN Mobile Money",
+    "airtel_money": "Airtel Money",
+    "visa_card": "Visa Card",
+    "bank_transfer": "Bank Transfer",
+
+    "pay_now": "Pay Now",
+
+    "permanent_activation": "Permanent Activation",
+    "permanent_activation_description": "Upgrade to lifetime activation and eliminate recurring charges. This one-time payment permanently registers your company on our secure network.",
+    "permanent_activation_fees": "Permanent Activation Fees",
+
+    "receipt": "Receipt",
+
+  "subscription": {
+  "error_occurred": "Error Occurred",
+  "subscription_expired": "Subscription expired",
+  "company_subscription": "Company subscription",
+  "subscription_expired_message": "Your subscription has expired. Activation is required!",
+  "subscription_active_message": "Your company subscription is active now",
+  "count_down": "Count Down",
+  "days": "Days",
+  "hours": "Hours",
+  "minutes": "Min",
+  "seconds": "Sec"
+}
+  },
+
+
+    "sms": {
+    "title": "Monitor & Buy SMS",
+    "current_sms": "Current SMS",
+    "available_sms_remaining": "Available SMS Remaining",
+
+    "total_purchased": "Total Purchased",
+    "sms_package_usage": "SMS Package Usage",
+    "usage": "Usage",
+
+    "daily_usage": "Daily Usage",
+    "today_message_used": "Today's Messages Used",
+
+    "purchase_sms": "Purchase SMS",
+    "enter_payment_details": "Enter Payment Details",
+
+    "sms_package": "SMS Package",
+    "enter_sms_amount": "Enter SMS Amount",
+
+    "phone_number": "Phone Number",
+
+    "purchase": "Purchase",
+
+    "transaction_history": "Transaction History",
+    "recent_sms_purchase_records": "Recent SMS Purchase Records",
+    "t":{
+    "date": "Date",
+    "transaction_id": "Transaction ID",
+    
+    "amount": "Amount",
+    "status": "Status"
+    },
+   
+   
+"sts":{
+    "success": "Success",
+    "failed": "failed"
+    }
+
+   
+  },
+
+   
+
+    "rptb":{
+  "reportedBorrowers": "Reported Borrowers",
+  "filter": "Filter",
+  "decisionTitle":"Review this flagged borrower and make the appropriate decision",
+  "all": "All",
+  "borrowerNames": "Borrower Names",
+  "reportedBy": "Reported by (Cashier)",
+  "reason": "Reason",
+  "reportedDate": "Reported Date",
+  "status": "Status",
+  "decision": "Decision",
+  "approve": "Approve",
+  "reject": "Reject",
+  "pending": "Pending",
+  "approved": "Approved",
+  "rejected": "Rejected",
+  "aprove":{
+     "success": "Request has been approved",
+     "failed": "An error occurred"
+  },
+
+  "reject_":{
+      "success": "Request has been rejected",
+    "failed": "An error occurred"
+  }
+ 
+}
+,
+
+"c":{
+  "cashiers": "Cashiers",
+  "manageCashiers": "Manage all cashiers easily",
+  "searchCashier": "Search cashier...",
+    "field_officers": "field officers",
+  "manage_field_officers_activity": "Here you can manage and view the field officer activity",
+    "activity": "activity",
+  "cashier": "Cashier",
+  "no": "No",
+  "names": "Names",
+  "email": "Email",
+  "phone": "Phone",
+  "branch": "Branch",
+  "status": "Status",
+  "manage": "Manage",
+  "active": "Active",
+  "suspended": "Suspended",
+  "edit": "Edit",
+  "remove": "Remove",
+  "burn": "Suspend",
+  "reactivate": "Reactivate",
+  "already_suspended": "Already suspended",
+"already_activated": "Already active",
+ "cashier_deleted": "Cashier deleted",
+  "delete_failed": "Delete failed"
+},
+
+  "about": "About",
+  "equalizer": "Equalizer",
+  "aboutDescription": "Equalizer is a robust loan management system engineered by. ",
+  "aboutnextdesc":"We provide cutting-edge digital infrastructure to empower lending institutions and their branches.",
+
+  "whyChoose": "Why Choose Equalizer?",
+  "feature1": "Comprehensive client relationship management",
+  "feature2": "Advanced data encryption and security measures",
+  "feature3": "Automated staff and role management",
+  "feature4": "Real-time cash flow monitoring (Inflow/Outflow)",
+  "feature5": "Streamlined operational efficiency",
+
+  "ourMission": "Our Mission",
+  "missionDescription": "To revolutionize the lending industry by providing transparent, scalable, and secure technological solutions that bridge the gap between financial institutions and their clients.",
+
+  "meetOurTeam": "Meet Our Team",
+
+  "preciousName": "Ishimwe Precious",
+  "preciousRole": "Fullstack Developer",
+  "preciousBio": "A passionate developer dedicated to transforming complex ideas into seamless real-world solutions across the entire stack.",
+
+  "octaveName": "Nabahire Octave",
+  "octaveRole": "Fullstack Developer",
+  "octaveBio": "Focused on building scalable backend architectures and intuitive frontend experiences that drive business growth.",
+
+  "getInTouch": "Get In Touch",
+  "emailUs": "Email Us",
+  "callUs": "Call Us",
+  "location": "Location",
+
+ "prl":{
+  "adminRole": "System Administrator",
+  "adminId": "Admin ID",
+  "memberSince": "Member Since",
+  "personalInfo": "Personal Information",
+  "fullName": "Full Name",
+  "role": "Role",
+  "company": "Company",
+  "loc": "Location",
+  "accountDetails": "Account Details",
+  "createdAt": "Created At",
+  "sts": "Company Status",
+  "contactInfo": "Contact Information",
+  "email": "Email",
+  "phone": "Phone",
+  "adminRoleTitle": "Admin Role",
+  "adminRoleDesc": "Responsible for managing system users, monitoring platform activity, handling security permissions, and ensuring smooth operation of company digital services.",
+  "editProfile": "Edit Profile"
+},
+  
+
+ "adp": {
+  "editProfile": "Edit Profile",
+  "updateInfo": "Update your personal information",
+
+  "fullName": "Full Name",
+  "email": "Email Address",
+  "phone": "Phone Number",
+  "location": "Location",
+  "company": "Company",
+      "cancel": "Cancel",
+  "save": "Save",
+  "saving":"saving...",
+  "validationErrorMessage":{
+    "phone_required":"Please enter phone number !",
+    "name_required":"Please enter names !",
+    "nid_required":"Please national id required !",
+    "nid_length_is":"National id must contain 16 digits !",
+    "phone_length_is":"Phone number must contain 10 digits !",
+    "phone_numerical_only":"Phone number must be number only !",
+    "nid_is_numerical":"National id must be number only !"
+  }
+},
+
+   "nc": {
+    "title": "Add New Cashier",
+     "editCashier": "Edit Cashier",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "location": "Location",
+    "gender": "Gender",
+    "branch": "Branch",
+
+    "fullNamePlaceholder": "John Doe",
+    "emailPlaceholder": "Cashier@company.com",
+    "phonePlaceholder": "26555 000 0000",
+    "locationPlaceholder": "Nyagatare",
+    "branchPlaceholder": "Rubavu Tech",
+
+    "male": "Male",
+    "female": "Female",
+
+    "cancel": "Cancel",
+    "add": "Add",
+    "save": "Save Changes",
+     
+    "validationMessage":{
+      "names_require":"Name is required !",
+      "location_required":"Cashier operating location is required !",
+      "phone_number_required":"Please enter phone number !",
+      "branch_required":"Please choose branch !",
+      "phone_is_numeric": "Phone number must be a number !",
+       "phone_length": "Phone number must be 10 digits !"
+    }
+
+  },
+
+   "bu": {
+    "title": "Burn Borrower",
+    "message": "Are you absolutely sure you want to burn this borrower from the company?",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+    "bc": {
+    "title": "Burn Cashier",
+    "message": "Are you absolutely sure you want to deny this cashier access to the system?",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "loading":"Loading…",
+    "success": "Cashier suspended",
+    "failed": "Burn cashier failed",
+    "ok":"ok"
+
+  },
+   "rb": {
+    "title": "Reactivate Borrower",
+    "message": "Are you absolutely sure you want to reactivate this borrower?",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "loading":"Loading…"
+
+
+  },
+   "rc": {
+    "title": "Reactivate Cashier",
+    "message": "Are you absolutely sure you want to reactivate this cashier?",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "loading":"Loading…",
+       "success": "Cashier reactivated",
+    "failed": "Failed to reactivate cashier",
+  "ok":"ok"
+  },
+  
+ 
+  "success":{
+    "cpinfo_saved": "Company information has been saved ",
+   "save_cashier_changes":"Cashier has been  updated",
+   "cashier_del_success":"Cashier has been deleted",
+   "suspend_cashier_complete":"cashier has been suspended",
+   "reactivate_cashier_complete":"cashier has been reactivated"
+    ,"reject_success":"Request rejected",
+    "approval_success":"Request approved",
+    "update_profile_done":"Profile has been updated successfully",
+    "cashier_added": "Cashier has been added successfully"
+
+  },
+  
+
+  "errors":{
+  "server_error": "Server error occurred. Please try again",
+  "cashier_phone_exists":"cashier contact already taken, Please try again",
+  "error_desc":"If a server error occurs, please retry. If the error persists, contact support for assistance.",
+  "errorTitle":"Error occurred",
+  "retry":"Retry",
+  "cashiers_not_found":"No cashiers found.",
+  "cashiers_not_found_desc":"There are no cashiers available yet. Add a cashier to start managing your cashier records.",
+  "repayment_not_found":"There is no repayment found",
+  "repayment_not_found_desc":"There are no repayment records to display at the moment . New payments will automatically appear here once recorded.",
+  "repaynt_graph_error_desc":"Repayment trends and visual analytics will appear here as soon as payment transaction are processed when repaymet recorded",
+  "graph_server_error_desc":"Server error occurred. The graph will appear once the issue has been resolved",
+  "loans_error_title":"No branch loans yet",
+   "loans_not_found":"No branch has recorded any loans yet. new loans will appear here once branches start creating records",
+  "borrowers_not_found":"No borrowers found",
+   "borrowers_not_found_desc":"There are currently no borrower accounts to display , new borrowers will appear here once there are registered ",
+   "sms_not_found":"No sms transaction found",
+   "sms_not_sms_transaction_found_desc":"You haven't made any SMS purchases yet. Your transaction history will appear here once you complete your first purchase.",
+   "low_sms_credits": "Low SMS credits",
+  "low_sms_credits_desc": "Add more credits to keep using messaging services without interruption.",
+  "low_sms_credits_warning": "Your remaining credits are running low. Add credits now to ensure you can continue sending important messages without any service disruption.",
+    "no_sms_credits": "No SMS credits",
+    "no_sms_credits_message": "You have no SMS credits remaining. Purchase more SMS to continue using messaging service"  ,
+    "no_flagged_borrowers":"No flagged borrowers",
+    "flaged_borrowers_desc":"There are currently no borrowers requiring review. All borrowers are clear at this time"
+    ,"setting_required_title":"Please configure your company settings",
+    "setting_required_desc":"Settings are not configured yet , configure required settings",
+    "admin_id_exist":"Admin national ID must be unique",
+    "phone_exist":"Phone number already taken",
+    "email_exist":"Email already  taken try again",
+    "profile_server_error":"We can’t Load profile information due to"
+  },
+
+  "search_result":{
+    "NoResult_found":"No matching results found",
+    "Nomatches":"We couldn't find any matches for your search. Check your spelling or try a different keyword."
+    
+  },
+  
+
+  "Equalizer": "Equalizer",
+  "Dashboard": "Dashboard",
+  "Client": "Client",
+  "Unpaid": "Unpaid",
+  "Paid Details": "Paid Details",
+  "Field Payment": "Field Payment",
+  "Profile": "Profile",
+  "Notification": "Notification",
+  "Report": "Report",
+  "Logout": "Logout",
+  "Company Title": "Akea Financial Service",
+  "Toggle Theme": "Toggle Theme Mode",
+  
+  "logo": "Cashier Hub",
+  "live": "Live Data",
+  "overview": "Office Overview",
+  "payables": "Add Payables",
+  "receivables": "Add Receivable",
+  "demand": "Demand",
+  "overLoaned": "Over Loaned",
+  "support": "Support",
+  "stock": "Stock",
+  "searchUser": "Search User",
+
+  "registeredUsers": "Registered Users",
+  "paidUsers": "Paid Users",
+  "unpaidUsers": "Unpaid Users",
+
+  "demandSummary": "Demand Summary",
+  "totalDemand": "Total Demand",
+  "approvedDemand": "Approved Demand",
+  "pendingDemand": "Pending Demand",
+
+  "loanPerformance": "Loan Performance",
+  "loaned": "Loaned",
+  "collected": "Collected",
+  "outstanding": "Outstanding",
+
+  "paymentDueToday": "Payment Due Today",
+  "clientsDueToday": "Clients Due Today",
+  "expectedCollection": "Expected Collection",
+  "paidToday": "Paid Today",
+
+  "collectionTarget": "Collection Target",
+  "remaining": "Remaining",
+
+  "viewUnpaid": "View Unpaid",
+  "viewDefaulters": "View Defaulters",
+
+  "loanMatrix": "External Loan Matrix",
+  "loanSub": "Active profiles cross-borrowed elsewhere",
+  "totalCrossLoaned": "Total Cross-Loaned Users",
+
+  "hideLedger": "Hide Extended Ledger",
+  "viewMore": "Toggle to View More",
+
+  "loanedUsers": "Loaned Users List",
+  "no": "No",
+  "clients": "Clients",
+  "dayPayments": "Day Payments",
+  "balance": "Balance",
+  "action": "Action",
+  "viewRecord": "View Record",
+
+  "analytics": "Analytics Section",
+  "loanAnalysis": "Loans Analysis",
+  "repaidAmount": "Repaid Amount",
+
+  "payments": "Payments",
+  "overdue": "Overdue",
+
+  "smsSystem": "Total SMS System",
+  "usedMessages": "Used Up Messages",
+  "leftMessages": "Remaining Messages",
+
+  "equalizerAnalysis": "Equalizer Analysis",
+
+  "copyright": "Equalizer IT Problem Solvers",
+  "call": "Call Us",
+  "rights": "All Rights Reserved",
+  "clickView": "Click to View Equalizer",
+  "dailyFinancialReport": "Daily Financial Report",
+
+  "openingStock": "Opening Stock",
+  "cashReceived": "Cash Received",
+  "cashIn": "Cash In",
+  "totalCash": "Total Cash",
+  "closingBalance": "Closing Balance",
+
+  "cashOutDetails": "Cash Out Details",
+  "cashOut": "Cash Out",
+
+  "expenseDetails": "Expense Details",
+  "addExpense": "Add Expense",
+  "expenses": "Expenses",
+  "amount": "Amount",
+  "actions": "Actions",
+  "editExpense": "Edit Expense",
+  "deleteExpense": "Delete Expense",
+  "cancelEdit": "Cancel Edit",
+
+  "noExpenses": "No expenses recorded. Click \"Add Expense\" to add entries.",
+  "totalExpenses": "Total Expenses",
+
+  "summaryOverview": "Summary Overview",
+  "numberClients": "No CLTs", 
+  "advance": "ADV",
+  "new": "New",
+  "total": "Total",
+
+  "addNewExpense": "Add New Expense",
+  "expenseDescription": "Expense Description",
+  "fillExpenseDetails": "Fill in the details to append directly to the list.",
+  "expensePlaceholder": "e.g., Office Catering, Travel Allowances",
+  "valueAmount": "Value Amount",
+  "cancel": "Cancel",
+  "saveEntry": "Save Entry",
+  "portalName": "Akea Financial Portal",
+
+  "title": "Notification Control Center",
+  "subtitle": "Monitor system infrastructure alerts, branch cash directives, and client security stock operations.",
+
+  "systemNotifications": "System & Account Notifications",
+  "branchOperations": "Branch Cash Payables & Operations",
+
+  "securityMonitor": "Security Stock Monitor",
+  "securityMonitorDescription": "Track client physical assets entering or leaving vault storage.",
+
+  "searchPlaceholder": "Search client security profile...",
+  "noLogsFound": "No security logs found matching",
+
+  "schedule": "Schedule",
+  "actionRequired": "Action Required",
+
+  "lowMessageBalance": "Low Message Balance Alert",
+  "lowMessageBalanceDescription": "Your SMS/Message allocation is about to run out. Please contact your administrator or manager immediately to purchase additional units.",
+  "remainingMessages": "Remaining Balance",
+
+  "officeReportDeadline": "Office Performance Report Deadline",
+  "officeReportDescription": "The end-of-period Office Report is ready for final verification and is about to be auto-submitted.",
+
+
+  "released": "Released",
+  "received": "Received",
+  "outOfStock": "Out of Stock",
+  "inStock": "In Stock",
+
+  "nationalId": "National ID / Security Collateral",
+  "assetDeed": "Asset Deed / Security Entry",
+
+  "high": "High",
+  "medium": "Medium",
+  "critical": "Critical",
+  "selectlanguage" : "change language",
+
+  "id": "ID",
+  "companyName": "Akea Service",
+  "creditBookTitle": "Credit Book & Client Payment Ledger",
+  "supportBusinesses": "Support Other Businesses",
+  "applyNewLoan": "Apply New Loan",
+  "logout": "Logout",
+
+  "clientInformation": "Client Information",
+  "guarantor": "Guarantor",
+  "from": "From",
+  
+  "loanStructure": "Loan Structure",
+  "finesPenalties": "Fines / Penalties",
+
+  "paid": "Paid",
+
+
+
+  "pdf": "PDF",
+
+  "applyLoanTitle": "Apply For New Loan",
+  "supportBusinessTitle": "Support Other Businesses",
+
+  "preparingPdf": "Preparing PDF download... Please select 'Save as PDF' in the print dialog.",
+  "loggedOut": "Logged out successfully.",
+      "panel": "Loan Management Panel",
+    "loanpanelDesc": "Use this panel to manage loans, view loan details, and check outstanding loan balances.",
+    "CurrentLoans": "Current active Loans",
+    "newLoan": "addNew Loan",
+    "captureBorrowerLocation": "Capture Borrower Location",
+
+      "number": "No",
+    "amountGiven": "Amount Given",
+    "closingDate": "Closing Date",
+    "phone": "Phone",
+    "payLoan": "Pay Loan",
+    "addPicture": "Add Picture",
+    "addPics": "Add Pics",
+
+    "showing": "Showing",
+    "to": "to",
+    "clientsWord": "clients",
+
+
+    "loanPaymentProcessing": "Loan Payment Processing",
+    "creditHistoryRecord": "Credit History Record",
+  "reportTitle": "Field Payment Report",  "clientFieldCollections": "Client Field Collections",
+
+  "entries": "Entries",
+   "loanApplicationPortal": "Loan Application Portal",
+  "step": "Step",
+
+  "nextStep": "Next Step",
+  "submitForm": "Submit Form",
+  "formSubmitted": "Form Submitted Successfully!",
+
+  "particularApplicants": "Particular of Applicants",
+  "idNumber": "ID Number",
+
+   "businessDetails": "Type of Business Details",
+  "businessType": "Business Type",
+  "businessLocation": "Business Location",
+  "businessName":"Business Name",
+   
+  "loanDetails": "Particular of the Loan",
+  "amountApplied": "Amount Applied (Digits)",
+  "amountWords": "UGX in Words",
+  "convertedWords": "Converted words will appear here...",
+  "placeholderAmount": "150000",
+  "placeholderAmountWords": "One Hundred Fifty Thousand Uganda Shillings Only",
+
+
+
+  "interest": "Interest",
+  "placeholderInterest": "20%",
+
+  "securityDetails": "Security Details",
+  "securityName": "Security Name",
+
+
+  "placeholderSecurity": "Television",
+
+  "guarantorDetails": "Guarantor Details",
+  "guarantorName": "Guarantor's Name",
+
+    "terms": "Terms and Conditions",
+     "term1": "Loan payments shall be made according to the company’s payment frequency.",
+    "term2": "Office charges may be applied to the loan according to the company’s requirements.",
+    "term3": "Failure to make payment for two consecutive days will activate the default procedures.",
+    "term4": "The guarantor becomes liable if the borrower defaults.",
+    "term5": "Late payment penalties depend on the company’s profit interest rate.",
+
+
+  "agreeTerms": "I have carefully read and understood the terms and conditions.",
+
+  "loanApproval": "Loan Approval",
+
+  "approvedBy": "Approved By",
+  "installment": "Client daily installment",
+
+  "cashierName": "Cashier's Name",
+  "titleUnpaid": "Unpaid Accounts Ledger",
+    "subtitleunpaid": "Real-time tracking of outstanding balances and client metrics.",
+
+ 
+  
+
+      "contactDetails": "Contact Details",
+      "unpaidWindow": "Unpaid Window",
+      "outstandingBalance": "Outstanding Balance",
+      "completeLoanForm": "Complete the form to request your new loan",
+      "requestLoan": "Requesting Loan (UGX)",
+      "guarantorContact": "Guarantor's Contact",
+      "submitApplication": "Submit Application",
+
+  "clientProfile": "Client Details Profile",
+  "overviewInformation": "Overview of personal, financial and loan information.",
+
+  "personalInfo": "Personal & Contact Information",
+  "name": "Name",
+  "address": "Address",
+
+  "guarantorInformation": "Guarantor Details",
+
+  "financialStatus": "Financial Status",
+  "amountEarned": "Amount Earned",
+  "loanBalance": "Loan Balance",
+  "timeRemaining": "Time Remaining",
+  "daysLeft": "Days Left",
+
+  "compliance": "Compliance & Administration",
+  "penalties": "Penalties",
+  "none": "None",
+  "officerSigned": "Officer Signed",
+
+  "totalLoanPrincipal": "Total Loan Principal",
+  "dailyInstallment": "Daily Installment",
+  "remainingBalance": "Remaining Balance",
+  "unpaid": "Unpaid",
+  "paymentCollectionHistory": "Payment Collection History",
+
+  "paymentDate": "Payment Date",
+  "amountPaid": "Amount Paid",
+  "resultingBalance": "Resulting Balance",
+  "accountOfficer": "Account Officer",
+
+  "excel": "Excel",
+  "downloadExport": "Download & Export",
+  "downloadExcel": "Download Excel",
+  "downloadPDF": "Download PDF",
+  "downloadRawData": "Download Raw Data",
+  "printDocument": "Print Document",
+  "print": "Print",
+
+  "defaulters": "Defaulters",
+  "defaultersDescription": "This is the list of clients at risk",
+  "totalRecords": "Total Records",
+  "security": "Security",
+  "gContact": "Guarantor Contact",
+  "endDate": "End Date",
+  "creditBook": "Credit Book",
+  "credit": "Credit",
+  "closeWindow": "Close Window",
+
+  "oldClients": "Over Loaned Clients",
+  "oldClientsDescription": "List of users who previously took loans",
+  "search": "Search",
+  "loansTaken": "Loans Taken",
+  "lastPaymentDate": "Last Payment Date",
+  "lastLoanAmount": "Last Loan Amount",
+  "unpaidDays": "Unpaid Days",
+  "reasoned": "Reasoned",
+  "applyLoan": "Apply Loan",
+  "newLoanApplication": "New Loan Application",
+
+  "otherLoans": "Other Loans",
+  "officeNumber": "Office Number",
+  "loanAmount": "Loan Amount",
+  "lastPayingDate": "Last Paying Date",
+  "confirm": "Confirm",
+  "submit": "Submit",
+
+  "paymentPortal": "Payment Portal",
+  "clientsName": "Client's Name",
+  "paymentNow": "Payment Now",
+  "officePaymentDetails": "Office Payment Details On:",
+  "todayClients": "These are the clients who have paid today at the office and in the field.",
+  "modifyPayments": "You can modify and correct incorrect payments before the reporting window closes.",
+  "noModification": "After reports are sent, no modification access will be allowed.",
+
+  "searchPlaceholderP": "Enter the client name",
+
+  
+
+    "titleP": "Credit Book Details",
+    "closeRecords": "Close Records",
+
+
+ 
+
+  "credentialsAssignment": "Credentials & Assignment",
+  "fullName": "Full Name",
+  "phoneNumber": "Phone Number",
+  "officeLocation": "Office Location",
+  "lastUpdated": "Last Updated",
+  "saveChanges": "Save Changes",
+
+
+   " branch": "Gassani Branch",
+   " toLabel": "To:",
+    "selectBranch": "Select the Branch",
+    "amountLabel": "Amount",
+    "amountPlaceholder": "12,000,000",
+    "wordsLabel": "Amount In Words",
+    "wordsPlaceholder": "Twelve Million Shillings Only",
+    "submitBtn": "Submit Receivable",
+    
+    "moneyReceivedFromAnotherBranch": "Money Received from Another Branch",
+    "moneySentToAnotherBranch": "Money Sent to Another Branch",
+    "branch": "Branch",
+    "kyenjojo": "Kyenjojo",
+    "gassani": "Gassani",
+    "shs": "Shs",
+    "amountInWords": "Amount in Words",
+    "twelveMillionShillingsOnly": "Twelve Million Shillings Only",
+    "submitReceivable": "Submit Receivable",
+    "submitPayable": "Submit Payable",
+    "storedSecurities": "Stored collaterals",
+    "searchByClientName": "Search by client name...",
+    "clientName": "Client Name",
+    "picture": "Picture",
+    "operations": "Operations",
+    "release": "Release",
+    "page": "Page",
+    "of": "of",
+    "securityPicture": "collateral Picture",
+
+    "names": "Names",
+    "contact": "Contact",
+    "business": "Business",
+    "existingLoan": "Existing Loan",
+    "existingLoans": "Existing Loans",
+    "loanAccount": "Loan Account",
+    "loanAccounts": "Loan Accounts",
+    "status": "Status",
+    "operation": "Operation",
+    "records": "Records",
+    "approve": "Approve",
+    "reject": "Reject",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "yes": "Yes",
+    "dateRegistered": "Date Registered",
+    "demandAmount": "Demand Amount",
+    "sortBy": "Sort By",
+    "demandListForClients": "Demand List for Clients",
+    "allOfficeAndFieldDemands": "All Office Demands and Field Demand Lists combined.",
+    "sortRiskMetrics": "Sort by date, demand amount, or track historical risk metrics instantly.",
+    "demandAmountHighToLow": "Demand Amount (High to Low)",
+    "demandAmountLowToHigh": "Demand Amount (Low to High)",
+    "goodPayingLowUnpaidDays": "Good Paying (Low Unpaid Days)",
+    "existingLoansCounter": "Existing Loans Counter",
+
+
+    "openingFinancialRecords": "Opening financial and background logs for: {{name}}",
+    "clientPicture": "Client Picture",
+    "guarantorPicture": "Guarantor Picture",
+
+    "save": "Save",
+    "supportHub": "Equalizer Support Hub",
+    "howCanWeHelp": "How can we help you today?",
+    "supportDescription": "Get instant guidance, explore intuitive workflows, or reach out directly to the Akea Financial system administrators.",
+    "searchGuides": "Search guides, errors, or keywords...",
+    "clear": "Clear",
+    "howEqualizerWorks": "How the Equalizer Works",
+    "equalizerSystem": "Equalizer System",
+    "anotherBranch": "another Branch",
+    "systemParts": "System Parts",
+    "systemPartsDescription": "The system consists of two menu bars: the side bar menu related to payments and the top menu related to transactions, support, and demands.",
+    "reports": "Reports",
+    "reportsDescription": "Reports are automatically sent by the system at the set time. Nothing can be modified after the report is sent.",
+    "notifications": "Notifications",
+    "notificationsDescription": "Notifications are categorized into three ways: System, Administration, and Office notification messages.",
+    "frequentlyAskedQuestions": "Frequently Asked Questions",
+    "faqDescription": "Quickly resolve operational queries or view pipeline documentation updates.",
+    "noMatchesFound": "No matches found for \"{{query}}\"",
+    "directAssistance": "Direct Assistance",
+    "assistanceDescription": "Can't find what you need? Reach out directly via localized corporate lines.",
+    "itDeskHelplines": "IT Desk Helplines",
+    "mondayToFriday": "Mon - Fri • 8:00 AM - 5:00 PM",
+      "systemEmailLogs": "System Email Logs",
+    "twentyFourHourResponse": "24-hour response turnaround time",
+    "hqHubLocation": "HQ Hub Location",
+    "mainAdministrationOffice": "Main Administration Office",
+    "kampalaHubCompound": "Kampala Hub Compound, Level 2",
+    "systemNotice": "System Notice",
+    "dailySettlementNotice": "Daily settlement reconciliation logs are finalized automatically at exactly {{time}}. Make sure all branch entries are pushed into the Equalizer queue before the system lock sequence triggers.",
+    "crossCheckClientRecords": "Cross-Check Client Records",
+    "searchExistingLoansDescription": "Search if the user exists in other active or past loan portfolios by entering their NIN, Phone Number, or Names and pressing Enter.",
+    "enterNinPhoneNames": "Enter NIN /Names",
+    "searchRecord": "Search Record",
+    "searchResults": "Search Results  entries found)",
+    "userFoundInSystemRecord": "User Found in System Record",
+    "appearsTimes": "Appears  time(s)",
+    "phoneContact": "Phone Contact",
+    "locationBranch": "Location / Branch",
+    "activeLoanAccounts": "Active Loan Accounts",
+    "account": "Account",
+    "totalBorrowedPortfolio": "Total Borrowed Portfolio",
+    "lastTransactionDate": "Last transaction date",
+    "noMatchingClient": "No matching client was found with ",
+    "inOtherDatabase":"in other loan databases. This client appears to be completely new.",
+    "safeToProceed": "Safe to proceed with new file registration.",
+    "activeBorrower": "Active Borrower",
+    "completedClosed": "Completed / Closed",
+    "pendingClearance": "Pending Clearance",
+    "completedEligible": "Completed / Eligible",
+    "lowRisk": "Low Risk",
+    "mediumRisk": "Medium Risk",
+    "goodStanding": "Good Standing",
+    "office": "Office",
+    "field": "Field",
+    "softwareDeveloper": "Software Developer",
+    "retailShop": "Retail Shop",
+    "hardwareStore": "Hardware Store",
+    "loanApplication": "Loan Application"
+
+
+
+
+
+}
+
+
+
+
+
+
+

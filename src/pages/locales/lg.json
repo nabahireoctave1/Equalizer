@@ -1,0 +1,1168 @@
+{
+  "nav": {
+    "dashboard": "Ddashiboodi",
+    "borrowers": "Abborrowa",
+    "loans": "Ebbwere",
+    "repayments": "Okuzzaayo ssente",
+    "cashiers": "Abakasiya",
+    "reports": "Rapooti",
+    "settings": "Enteekateeka",
+    "billing": "Okulipirisa",
+    "messages": "Obubaka",
+    "borrowers_flag": "Abborrowa abalagiddwa",
+    "logout": "Fuluma"
+  },
+
+  "topbar": {
+    "welcome_back": "Tusanyuse okukulaba, Admin",
+    "today_summary": "Bino bye bibaawo mu kkampuni yo leero.",
+        "about_equalizer": "Ebikwata ku Equalizer",
+    "field_officers": "Abakozi b'omu nnimiro"
+  },
+
+  "cards": {
+    "outstanding_balance": "Ssente ezitannasasulwa",
+    "collected_today": "Ssente ezifuniddwa leero",
+    "pending_loans": "Ebbwere eziri mu kulindirira",
+    "overdue_loans": "Ebbwere ezisobeddwa",
+    "percentage_rate": "Ebitundu ku kikumi",
+    "current_loaned": "Ssente eziwereddwa kati",
+    "total_collections_today": "Omugatte ogukunguddwa leero",
+    "running_loans": "Ebbwere ezikyagenda mu maaso",
+    "loans_past_due": "Ebbwere ezivudde ku budde"
+  },
+
+  "chart": {
+    "currency_tracking": "Okulondoola ssente",
+    "loaned": "Eziweeredwa",
+    "collected": "Ezifuniddwa",
+    "overdue": "Ezisobeddwa"
+  },
+
+  "cashier": {
+    "top_performer": "Asinga okukola obulungi",
+    "top_cashier_today": "Akasiya asingidde leero",
+    "loans_issued": "Ebbwere eziweereddwa",
+    "loans_added_today": "Ebbwere ezaayongeddwa leero",
+   
+      "issued_by_cashier": "Emyenda eyaweereddwa abasaasaanya ensimbi"
+  },
+
+ "repayments":{
+ "repayment_rate": "Ekipimo ky’okuzzaayo",
+    "repayment_progress": "Embeera y’okuzzaayo"
+ },
+
+  "activity": {
+    "recent_activity": "Ebyakolebwa ebisembyeyo",
+    "recent_loans": "Ebbwere ezaakavaayo",
+    "repayments": "Okuzzaayo",
+    "overdue": "Ezisobeddwa"
+  },
+
+  "t": {
+    "borrower": "Omborrowa",
+    "cash": "Ssente",
+    "cashier": "Akasiya",
+    "date": "Olunaku",
+    "due_date": "Olunaku lw’okumalirako",
+    "status": "Embeera",
+    "penalties": "Ebibonerezo",
+    "payer": "Asasula"
+  },
+
+  "status": {
+    "pending": "Kigenda",
+    "overdue": "Kiyise obudde"
+  },
+
+  "help": {
+    "need_help": "Oyagala obuyambi?",
+    "contact_support": "Tuukirira support",
+    "help_text": "Tuukirira ttiimu yaffe ey’obuyambi"
+  },
+
+"b": {
+    "title": "Abeewola",
+    "subtitle": "Ddukanya abeewola bonna abakola",
+    "search_placeholder": "Noonya omweewola..."
+},
+    "tb": {
+      "no": "No",
+      "bnid": "Namba y'Omweewola",
+      "names": "Amannya",
+      "branch_name": "Erinnya ly'Ettabi",
+      "phone_no": "Namba y'Essimu",
+      "location": "Ekifo",
+      "actions": "Ebikolwa"
+    },
+    "btn": {
+      "suspend": "Yimiriza Omweewola",
+      "reactivate": "Zzaawo Omweewola"
+    
+  },
+
+   "loan": {
+    "title": "Emisolo gy'amabanja g'amatabi",
+    "search_placeholder": "Noonya...",
+    "table": {
+      "client_id": "Namba y'Omukasitoma",
+      "client_name": "Erinnya ly'Omukasitoma",
+      "company_id": "Namba ya Kkampuni",
+      "amount": "Ssente",
+      "status": "Embeera",
+      "total_pay": "Ssente Zonna Ezokusasula",
+      "fees": "Ssente z'obuweereza",
+      "guarantor_name": "Erinnya ly'omweyimirizi",
+  "guarantor_contacts": "Ensimbi z'omweyimirizi",
+  "guarantor_address": "Endagiriro y'omweyimirizi",
+  "payment_frequency": "Enkola y'okusasula",
+  "amount_given": "Omuwendo oguweereddwa",
+  "amount_received": "Omuwendo ogufuna",
+  "business_type": "Ekika ky'obusuubuzi",
+  "business_location": "Ekifo ky'obusuubuzi",
+  "security": "Omusingo",
+  "security_number": "Namba y'omusingo",
+  "approved_by": "Kikkiriziddwa ne"
+
+       
+    },
+    "summary": {
+      "total_loaned": "Zonna Ezaweebwa",
+      "total_unpaid": "Ezitanasasulwa",
+        "total_loans": "Omuwendo gwonna ogw'amabanja",
+          "loans": "Amabanja"
+
+      
+    },
+    
+    "status": {
+      "paid": "Yasasuddwa",
+      "active": "Akola"
+    }
+  },
+
+
+  "rpt": {
+    "title": "Okulaba mu bujjuvu alipoota y'ekitongole",
+    "date": "Olunaku",
+    "report_type": "Ekika kya alipoota",
+    "branch": "Etabi",
+    "export": "Fulumya",
+    "all_reports": "Alipoota zonna",
+    "branch_report": "Alipoota y'etabi",
+
+    "total_loans": "Amabanja gonna",
+    "total_repayments": "Zonna ezazziddwayo",
+    "total_borrowers": "Omuwendo gw'abawola",
+    "overdue_amount": "Ssente ezisusseeko ekiseera",
+
+    "detailed_summary": "Mu bufunze obulambulukufu",
+    "metric": "Ekipimo",
+    "today": "Leero",
+    "this_week": "Wiiki eno",
+    "this_month": "Omwezi guno",
+    "this_year": "Omwaka guno",
+    "metrics":{
+    "Loans Issued": "Amabanja agaweereddwa",
+    "Repayments": "Okusasula amabanja",
+    "Penalties": "Ebibonerezo",
+      "Overdue Amount": "Ssente ezitalisasulwa mu budde"
+},
+    "top_branch_collections": "Etabi erisinga okukungaanya ssente",
+    "recent_transactions": "Enkolagana ezisembyeyo",
+ "trans":{
+ "Loan Issued": "Bbanja liweereddwa",
+    "Payment Received": "Okusasula kufuniddwa",
+    "Penalty Added": "Ekibonerezo kyongeddwako"
+ }
+   
+  }
+    ,
+ "rp": {
+    "title": "Okukebera okusasula amabanja",
+    "subtitle": "Londoola okusasula kw'amabanja kwonna",
+    "filter": "Sengejja",
+    "all": "Byonna",
+    "export": "Fulumya",
+
+    "details_title": "Ebikwata ku kusasula amabanja",
+
+    "table": {
+      "no": "No",
+      "payer_names": "Amannya g'abasasula",
+      "loan_id": "Namba y'ebbanga",
+      "amount": "Ssente",
+      "cashier": "Kasooli",
+      "date": "Olunaku",
+      "status": "Embeera"
+    },
+
+    "status": {
+      "done": "Kiwedde"
+    },
+
+    "trends_title": "Enkola y'okusasula amabanja",
+    "repaid_currency": "Ssente ezisasuddwa"
+  },
+
+   "ads": {
+    "manage_company_activity": "Ddukanya emirimu gy'ekitongole",
+    "disable_loans_application": "Ziyiza okusaba amabanja",
+    "disable": "Ziyiza",
+    "enable": "Ssobozesa",
+    "loan_is_disabled": "Okusaba loan mu kiseera kino kuganiddwa",
+
+
+    "company_entity": "Ekitongole",
+
+    "workspace_configuration": "Enteekateeka y'ekifo ky'omulimu",
+    "report_generation_time": "Obudde bw'okukola alipoota",
+    "enable_notification": "Ssobozesa obubaka",
+    "enable_incoming_notifications": "Ssobozesa obubaka obuyingira",
+    "add_branch": "Yongeraako ettabi",
+    "branch": "Ettabi",
+
+    "terms_penalties": "Amateeka n'ebibonerezo",
+    "office_name": "Erinnya ly'ofiisi",
+    "default_interest_rate": "Omuwendo gw'amagoba ogusookerwako %",
+    "grace_period": "Ennaku z'okusaasira",
+
+    "notifications": "Obubaka",
+    "auto_notify": "Okutumira mu bwangu",
+    "reminder_message": "Obubaka obujjukiza",
+    "overdue_message": "Obubaka bw'okulwawo okusasula",
+    "manual_notify": "Kutumira n'omukono",
+
+    "enter_text": "Wandiika wano...",
+    
+
+    "send_all": "Sindika eri bonna",
+    "specific_user": "Omukozesa omu",
+
+    "set_office_charge": "Teekawo ssente z'ofiisi",
+    "configure_office_charge_ranges": "Tegeka emitendera gy'ensimbi z'ofiisi",
+
+    "off": "Gyako",
+    "on": "Ssobozesa",
+
+    "startup_cash": "Ssente ezisookerako",
+    "ending_cash": "Ssente ezikoma",
+
+    "new": "Kipya",
+    "choose_branch": "Londa Ettabi",
+
+    "office_charge_disabled": "Ssente z'ofiisi ziggiddwako kati",
+
+    "payment_frequency": "Obudde bw’okusasula",
+    "set_payment_frequency": "Teekawo obudde bw’okusasula",
+
+    "daily": "Buli lunaku",
+    "weekly": "Buli wiiki",
+    "monthly": "Buli mwezi",
+
+    "save_all": "Tereka byonna",
+    "saving":"Okutereka...",
+
+    "inputs": {
+  "report_generation_time_required": "Obudde bw'okukola alipoota bulina okutegekebwa !",
+  "default_profit_interest_required": "Ekipimo ky'amagoba ag'obuwumbi kirina okutegekebwa !",
+  "grace_period_required": "Ekiseera ky'obugumiikiriza kirina okutegekebwa !",
+  "reminder_message_required": "Obubaka bw'okujjukiza bulina okutegekebwa !",
+  "overdue_message_required": "Obubaka obw'obutasasula ku budde bulina okutegekebwa !",
+  "configuration": "Enteekateeka",
+  "no_branch_configured": "Tewali ettabi etegeese Ensimbi z'ettabi",
+  "no_office_chosen": "Tewali woofiisi erondeddwa",
+  "startup_amount_required": "Omuwendo gw'ensimbi ezitandikibwako gulina okutegekebwa !",
+  "ending_amount_required": "Omuwendo gw'ensimbi ogusembayo gulina okutegekebwa!",
+  "office_interest": "Ekipimo ky'amagoba ga woofiisi %",
+  "office_interest_required": "Amagoba ga Ensimbi z'ettabi galina okutegekebwa !",
+  "branch_name": "Erinnya ly'ettabi"
+},
+
+"validation": {
+  "officecharge": {
+    "ending": "Omuwendo gw'ensimbi ogusembayo gwetaagisa !",
+    "office_interest": "Ekipimo ky'amagoba kyetaagisa !",
+    "start_up": "Omuwendo gw'ensimbi ezitandikibwako gwetaagisa !"
+  },
+  "setting": {
+    "grace_period": "Ekiseera ky'obugumiikiriza kyetaagisa!",
+    "interest_percentage": "Ekipimo ky'amagoba g'ekitongole kyetaagisa !",
+    "overdue": "Obubaka obw'obutasasula ku budde bwetaagisa !",
+    "reminder": "Obubaka bw'okujjukiza bwetaagisa !",
+    "report_generetion_time": "Enkola y'obudde bw'okukola alipoota erina okuba HH:MM:SS !",
+    "payment_frequency": "Nsaba olonde emirundi gy'okusasula"
+  }
+}
+
+ 
+  },
+
+  "billing": {
+    "title": "Okusasula n'Okukola Akawunti Mangu",
+    "subtitle": "Sasula okukola akawunti n'okukola kampuni",
+
+    "billing_summary": "Muŋŋengeza y'Okusasula",
+    "payment_information": "Amawulire g'Okusasula",
+
+    "service": "Obuweereza",
+    "company_activation": "Okukola Kampuni",
+
+    "description": "Ennyonyola",
+    "activation_description": "Ggulawo eby'obusuubuzi eby'omulembe n'obuweereza obukuumibwa",
+
+    "monthly_activation_fee": "Ssente z'Okukola Buli Mwezi",
+    "total": "Omugatte",
+
+    "instant_receipt": "Lisiiti Mangu",
+    "receipt_description": "Funa lisiiti yo mangu nga okusasula kukakasiddwa.",
+    "get_receipt": "Funa Lisiiti",
+
+    "payment_methods": "Enkola z'Okusasula",
+    "choose_payment_method": "Londa enkola gy'oyagala okukozesa okusasula",
+
+    "pay_with_crypto": "Sasula ne Crypto",
+    "crypto_description": "Okusasula okw'obukuumi nga okozesa USDT ku Binance Smart Chain",
+    "currency_usdt": "Ssente: USDT",
+    "network_bsc": "Omukutu: BSC",
+    "instant_verification": "Okukakasa Mangu",
+    "fast_secure_transaction": "Okutambuza Ssente Mangu era mu Bukuumi",
+
+    "other_method": "Enkola Endala",
+    "other_method_description": "Sasula ng'okozesa MTN MoMo, Airtel Money, Kaadi ya Visa n'endala",
+    "mtn_momo": "MTN Mobile Money",
+    "airtel_money": "Airtel Money",
+    "visa_card": "Kaadi ya Visa",
+    "bank_transfer": "Okuweereza Ssente mu Bbanka",
+
+    "pay_now": "Sasula Kati",
+
+    "permanent_activation": "Okukola Okutaggwaawo",
+    "permanent_activation_description": "Funa okukola okutaggwaawo era olekere awo okusasula buli kiseera. Okusasula kuno okw'omulundi gumu kuwandiisa kampuni yo olubeerera ku mutimbagano gwaffe ogukuumibwa.",
+    "permanent_activation_fees": "Ssente z'Okukola Okutaggwaawo",
+
+    "receipt": "Lisiiti",
+
+  "subscription": {
+  "error_occurred": "Ensobi ezzeewo",
+  "subscription_expired": "Obuwagizi bw'obuwandiike buweddeko",
+  "company_subscription": "Obuwagizi bw'obuwandiike bw'ekitongole",
+  "subscription_expired_message": "Obuwagizi bw'obuwandiike bwo buweddeko. Okuddamu okubukola kwetaagisa!",
+  "subscription_active_message": "Obuwagizi bw'obuwandiike bw'ekitongole bwo bukyakola",
+  "count_down": "Okubala obudde obusigadde",
+  "days": "Nnaku",
+  "hours": "Ssaawa",
+  "minutes": "Dakika",
+  "seconds": "Sekondi"
+}
+  }
+,
+"sms": {
+    "title": "Londoola era Gula SMS",
+    "current_sms": "SMS Eziriwo Kati",
+    "available_sms_remaining": "SMS Ezikyasigadde",
+
+    "total_purchased": "SMS Zonna Eziguliddwa",
+    "sms_package_usage": "Enkozesa ya Paket ya SMS",
+    "usage": "Enkozesa",
+
+    "daily_usage": "Enkozesa eya Buli Lunaku",
+    "today_message_used": "Obubaka Obukozeseddwa Leero",
+
+    "purchase_sms": "Gula SMS",
+    "enter_payment_details": "Teeka Ebikwata ku Kusasula",
+
+    "sms_package": "Paket ya SMS",
+    "enter_sms_amount": "Teeka Omuwendo gwa SMS",
+
+    "phone_number": "Namba y'Essimu",
+
+    "purchase": "Gula",
+
+    "transaction_history": "Ebyafaayo by'Emisasule",
+    "recent_sms_purchase_records": "Ebyafaayo by'Okugula SMS Ebyasembyeyo",
+ "t":{
+   "date": "Olunaku",
+    "transaction_id": "Namba y'Ensimbi",
+    "amount": "Omuwendo",
+    "status": "Embeera"
+},
+  "sts": {
+    "success": "Kituuse Bulungi",
+    "failed": "Kigudde"
+    }
+  }
+
+  ,
+  "rptb":{
+  "reportedBorrowers": "Abawolekedwa Abaaloopeddwa",
+  "filter": "Sengejja",
+  "decisionTitle":"Kebera omubanja ono alagiddwa, okole ekisalawo ekituufu.",
+  "all": "Bonna",
+  "borrowerNames": "Amannya g'Abawolekedwa",
+  "reportedBy": "Yaloopeddwa (Kasasiro)",
+  "reason": "Ensonga",
+  "reportedDate": "Olunaku lw'Okuloopa",
+  "status": "Embeera",
+  "decision": "Okusalawo",
+  "approve": "Kkiriza",
+  "reject": "Gaana",
+  "pending": "Kikyali mu kulindirirwa",
+  "approved": "Kikkiriziddwa",
+  "rejected": "Kigaaniddwa",
+    "aprove":{
+      "success": "Okusaba kukkiriziddwa",
+    "failed": "Wabaddewo ensobi"
+  },
+  "reject_":{
+     "success": "Okusaba kugaaniddwa",
+    "failed": "Wabaddewo ensobi"
+  }
+
+}
+
+,
+
+"c":{
+  "cashiers": "Abakungaanya Ssente",
+  "manageCashiers": "Ddukanya abakungaanya ssente bonna mu ngeri ennyangu",
+  "searchCashier": "Noonya omukungaanya ssente...",
+   "field_officers": "abakozi b'oku ttaka",
+  "manage_field_officers_activity": "Wano osobola okuddukanya n'okulaba emirimu gy'abakozi b'oku ttaka",
+    "activity": "emirimu",
+  "cashier": "Omukungaanya Ssente",
+  "no": "Namba",
+  "names": "Amannya",
+  "email": "Email",
+  "phone": "Essimu",
+  "branch": "Ttabi",
+  "status": "Embeera",
+  "manage": "Ddukanya",
+  "active": "Akola",
+  "suspended": "Ayimiriziddwa",
+  "edit": "Kyusa",
+  "remove": "Ggyawo",
+  "burn": "Yimiriza",
+  "reactivate": "Ddamu Okumukola",
+  "already_suspended": "Yasaziddwako dda",
+"already_activated": "Akola dda",
+ "cashier_deleted": "Omukozi wa kasasiro asaziddwamu",
+  "delete_failed": "Okusazaamu kulemye"
+
+  
+},
+
+
+
+  "about": "Ebikwata Ku",
+  "equalizer": "Equalizer",
+  "aboutDescription": "Equalizer nkola ya maanyi ey'okuddukanya amabanja eyakolebwa.",
+  "aboutnextdesc":" Tuwa ebyuma n'obukodyo bwa digito obuyamba ebitongole by'ensimbi n'amatabi gaabyo.",
+
+  "whyChoose": "Lwaki Olonda Equalizer?",
+  "feature1": "Okuddukanya obulungi enkolagana n'abakasitoma",
+  "feature2": "Okukuuma data n'okugisiba mu ngeri ey'omulembe",
+  "feature3": "Okuddukanya abakozi n'obuvunaanyizibwa mu ngeri ey'otoma",
+  "feature4": "Okulondoola ensimbi eziyingira n'ezifuluma mu kiseera ekituufu",
+  "feature5": "Okwongera ku bulungibwansi bw'emirimu",
+
+  "ourMission": "Obuvunaanyizibwa Bwaffe",
+  "missionDescription": "Okukyusa omulimu gw'okuwola nga tuwa eby'okugonjoola bya tekinologiya ebyesigika, eby'obwerufu era ebigazi.",
+
+  "meetOurTeam": "Mumanye Ttiimu Yaffe",
+
+  "preciousName": "Ishimwe Precious",
+  "preciousRole": "Fullstack Developer",
+  "preciousBio": "Omukugu ayagala okukyusa ebirowoozo ebizibu okubifuula eby'okugonjoola eby'omugaso.",
+
+  "octaveName": "Nabahire Octave",
+  "octaveRole": "Fullstack Developer",
+  "octaveBio": "Akola ku kuzimba backend ezisobola okugaziwa n'enkolagana ennungi ku frontend.",
+
+  "getInTouch": "Tukwatagane",
+  "emailUs": "Tuwe Email",
+  "callUs": "Tukubire Essimu",
+  "location": "Ekifo",
+
+"prl":{
+
+  "adminRole": "Omuddukanya System",
+  "adminId": "ID ya Admin",
+  "memberSince": "Yatandika mu",
+  "personalInfo": "Ebikwata ku muntu",
+  "fullName": "Erinnya erijjuvu",
+  "role": "Omulimu",
+  "company": "Kampuni",
+  "loc": "Ekifo",
+  "accountDetails": "Ebikwata ku akawunti",
+  "createdAt": "Yakolebwa",
+  "stt": "Embeera",
+  "contactInfo": "Ebikwata ku kutuukirira",
+  "email": "Email",
+  "phone": "Essimu",
+  "adminRoleTitle": "Omulimu gwa Admin",
+  "adminRoleDesc": "Avunaanyizibwa ku kuddukanya bakozesa, okulondoola system, n’okukuuma obukuumi bwa platform.",
+  "editProfile": "Kyusa Profile"
+  },
+
+ "adp": {
+    "editProfile": "Kyusa Profile",
+    "updateInfo": "Yongera ku bikwata ku muntu",
+
+    "fullName": "Erinnya erijjuvu",
+    "email": "Email",
+    "phone": "Essimu",
+    "location": "Ekifo",
+    "company": "Kampuni",
+    "cancel": "Sazaamu",
+    "save": "Tereka enkyukakyuka",
+    "saving":"Okutereka..."
+    ,
+    "validationErrorMessage": {
+  "phone_required": "Singa namba y’essimu !",
+  "name_required": "Singa amannya !",
+  "nid_required": "Singa nnamba y’endagamuntu !",
+  "nid_length_is": "Nnamba y’endagamuntu erina okubaamu digito 16 !",
+  "phone_length_is": "Namba y’essimu erina okubaamu digito 10 !",
+  "phone_numerical_only": "Namba y’essimu erina okubaamu nnamba zokka !",
+  "nid_is_numerical": "Nnamba y’endagamuntu erina okubaamu nnamba zokka !"
+}
+  },
+
+  "nc": {
+    "title": "Yongerako Cashier Omupya",
+     "editCashier": "Kyusa omuwandiisi wa ssente",
+    "fullName": "Erinnya erijjuvu",
+    "email": "Email",
+    "phone": "Essimu",
+    "location": "Ekifo",
+    "gender": "Omusajja/Omukazi",
+    "branch": "ETTabi",
+
+    "fullNamePlaceholder": "John Doe",
+    "emailPlaceholder": "cashier@company.com",
+    "phonePlaceholder": "26 555 000 000",
+    "locationPlaceholder": "Nyagatare",
+    "branchPlaceholder": "Rubavu Tech",
+
+    "male": "Omusajja",
+    "female": "Omukazi",
+
+    "cancel": "Sazaamu",
+    "add": "Yongerako",
+      "save": "Tereka enkyukakyuka",
+      "validationMessage": {
+  "names_require": "Erinnya lyetaagisa!",
+  "location_required": "Ekifo omukozi wa kasasiro w’akolera kyetaagisa!",
+  "phone_number_required": "Nsaba oteekemu ennamba y’essimu",
+  "branch_required": "Nsaba olonde ettabi",
+   "phone_is_numeric": "Ennamba y’essimu erina okuba ennamba",
+  "phone_length": "Ennamba y’essimu erina okuba n’obubonero 10"
+}
+  },
+
+    "bu": {
+    "title": "Gyawo Omwewola",
+    "message": "Okakasa ddala nti oyagala okugyawo omwewola ono okuva mu kampuni?",
+    "cancel": "Sazaamu",
+    "confirm": "Kakasa"
+  },
+    "bc": {
+    "title": "Ggala Omukunguzi w'Ebyensimbi",
+    "message": "Okakasa ddala nti oyagala okuggyako omukunguzi w'ebyensimbi ono obuyinza okukozesa sisitemu?",
+    "cancel": "Sazaamu",
+    "yes": "Yee",
+    "loading":"Kiteekateeka…",
+    "success": "Omukasi w’ensimbi ayimiriziddwa",
+    "failed": "Okuyimiriza omukasi w’ensimbi kulemedde",
+    "ok":"kale"
+
+  },
+   "rb": {
+    "title": "Ddamu Okukiriza Omwewola",
+    "message": "Okakasa ddala nti oyagala okuddamu okukiriza omwewola ono?",
+    "cancel": "Sazaamu",
+    "yes": "Yee",
+    "loading":"Kiteekateeka…"
+
+  },
+    "rc": {
+    "title": "Ddamu Okukiriza Omukunguzi w'Ebyensimbi",
+    "message": "Okakasa ddala nti oyagala okuddamu okukiriza omukunguzi w'ebyensimbi ono?",
+    "cancel": "Sazaamu",
+    "yes": "Yee",
+    "loading":"Kiteekateeka…",
+      "success": "Omukasi w’ensimbi azzeemu okukola",
+    "failed": "Okuzza omukasi w’ensimbi okukola kulemedde",
+    "ok":"kale"
+
+  },
+
+
+  "success": {
+  "cpinfo_saved": "Amawulire g’ekitongole gaterekeddwa",
+  "save_cashier_changes": "Omubalirizi atereezezza",
+  "cashier_del_success": "Omubalirizi asanguddwa",
+  "suspend_cashier_complete": "Omubalirizi ayimiriziddwa",
+  "reactivate_cashier_complete": "Omubalirizi addiziddwa okukola",
+   "reject_success": "Okusaba kugaaniddwa",
+  "approval_success": "Okusaba kukkiriziddwa",
+  "cashier_added": "Omukozi wa kasasiro ayongezeddwa bulungi"
+},
+
+"errors": {
+  "server_error": "Waliwo ensobi ku seva. Ddamu ogezeeko",
+  "cashier_phone_exists": "Enamba y’essimu y’omubalirizi ekozesebwa dda. Ddamu ogezeeko",
+  "error_desc": "Singa wabaawo ensobi ku seva, ddamu ogezeeko. Singa ensobi egenda mu maaso, tuukirira obuyambi okufuna obuyambi.",
+  "errorTitle": "Waliwo ensobi",
+  "retry":"Ddamu ogezeeko",
+  "cashiers_not_found":"Tewali babalirizi bazuuliddwa",
+  "repayment_not_found":"Tewali kusasula kuzuuliddwa.",
+  "cashiers_not_found_desc":"Tewali babalirizi abaliwo kati.Yongerako omubalirizi okutandika okuddukanya ebikwata ku babalirizi bo.",
+  "repayment_not_found_desc":"Tewali biwandiiko bya kusasula biragibwa mu kiseera kino . Okusasula okupya kujja kulabika wano mu ngeri ey’otomatiki nga kumaze okuwandiikibwa.",
+  "repaynt_graph_error_desc":"Enkula y’okusasula n’okwekenneenya ebikwata ku kusasula bijja kulabika wano amangu ddala nga emirimu gy’okusasula gimaze okukolebwa era okusasula kumaze okuwandiikibwa.",
+  "graph_server_error_desc":"Waliwo ensobi ku seva. Graph ejja kulabika ng’ekizibu kimaze okutereezebwa.",
+  "loans_error_title":"Tewali looni za Ettabi n’okutuusa kati",
+  "loans_not_found": "Tewali ssekitundu kyaterekanga looni yonna. Looni empya zijja kulabika wano ng’amasekkitundu gatandika okuwandiika ebiwandiiko.",
+  "borrowers_not_found": "Tewali basaba looni bazuuliddwa",
+"borrowers_not_found_desc": "Kati tewali akawunti z’abasaba looni ziragibwa. Abasaba looni abapya bajja kulabika wano nga bamaze okuwandiisibwa.",
+"sms_not_found": "Tewali nkolagana ya SMS esangiddwa ",
+"sms_not_sms_transaction_found_desc": "Tonnagula bubaka bwonna. Ebyafaayo by’okugula kwo bijja kulabika wano ng’omala okugula obubaka bwo obusooka.",  
+  "low_sms_credits": "Obubaka obusigadde butono",
+  "low_sms_credits_desc": "Yongerako obubaka osobole okugenda mu maaso n'okukozesa obuweereza bw'obubaka awatali kukyankalana.",
+  "low_sms_credits_warning": "Obubaka bwo obusigadde butandise okukendeera. Yongerako credits kati osobole okugenda mu maaso n'okuweereza obubaka obukulu awatali kukyankalana kwa buweereza.",
+  "no_sms_credits": "Tewali nsimbi za bubaka zisigadde",
+  "no_sms_credits_message": "Tolina nsimbi za bubaka zisigadde. Gula ensimbi endala ez’obubaka osobole okwongera okukozesa empeereza y’okuweereza obubaka.",
+   "no_flagged_borrowers":"Tewali babanja balagiddwa",
+    "flaged_borrowers_desc":"Kati tewali babanja beetaaga okwekebejjebwa. Mu kiseera kino, tewali kibazo kibalagiddwa.",
+   "setting_required_title": "Nsaba oteeketeeke ensengeka z'ekitongole kyo",
+  "setting_required_desc": "Ensengeka tezinnategekebwa, nsaba oteeketeeke ensengeka ezetaagisa",
+      "admin_id_exist": "Namba y’endagamuntu y’omuddukanya erina okuba ey’enjawulo",
+    "phone_exist": "Namba y’essimu ekozesebwa dda",
+    "email_exist": "Email ekozesebwa dda, ddamu ogezeeko",
+    "profile_server_error": "Tetuyinza kutikka mawulire ga pulofayiro olw’obutakola bulungi kwa"
+},
+
+"search_result":{
+    "NoResult_found":"Tewali bivudde mu kunoonya ebikwatagana.",
+    "Nomatches":"Tetuzudde kintu kikwatagana n’okunoonya kwo. Kebera empandiika oba ogezeeko ekigambo ekirala."
+  }
+
+  ,
+  
+  "Dashboard": "Awasookerwako",
+  "Client": "Abakozesa",
+  "Unpaid": "Abatasasudde",
+  "Paid Details": "Ebikwata ku Bisasuddwako",
+  "Field Payment": "Okusasula mu field",
+  "Profile": "Ebikwata ku Nze",
+  "Notification": "Obubaka",
+  "Report": "Lipooti",
+  "Logout": "Fuluma",
+  "Company Title": "Empeereza z'Ensibe eza Akea",
+  "Toggle Theme": "Kyusa Enkula",
+  
+  "logo": "Cashier Hub",
+  "live": "Amawulire Agaliwo",
+  "overview": "Okulaba Emirimu",
+  "payables": "Yongera Ebyokusasula",
+  "receivables": "Yongera Ebyokufuna",
+  "demand": "Ebwetaavu",
+  "overLoaned": "Abawola Ebisusse",
+  "support": "Obuyambi",
+  "stock": "Sitooko",
+  "searchUser": "Noonya Omukozesa",
+
+  "registeredUsers": "Abakozesa Abawandiikiddwa",
+  "paidUsers": "Abasasudde",
+  "unpaidUsers": "Abatanasasula",
+  "defaulters": "Abalemeddwa Okusasula",
+
+  "demandSummary": "Okufunza Ebwetaavu",
+  "totalDemand": "Obwetaavu Bwonna",
+  "approvedDemand": "Obwetaavu Obukkiriziddwa",
+  "pendingDemand": "Obwetaavu Obulindiriddwa",
+
+  "loanPerformance": "Enkola y'Emisolo",
+  "loaned": "Ebyawolebwa",
+  "collected": "Ebyakusanyizibwa",
+  "outstanding": "Ebisigadde",
+
+  "paymentDueToday": "Okusasula Olwaleero",
+  "clientsDueToday": "Bakasitoma Abalina Okusasula",
+  "expectedCollection": "Ebisuubirwa Okukunganyizibwa",
+  "paidToday": "Abasasudde Leero",
+
+  "collectionTarget": "Ekigendererwa ky'Okukunganya",
+
+  "viewUnpaid": "Laba Abatanasasula",
+  "viewDefaulters": "Laba Abalemeddwa",
+
+  "loanMatrix": "Olukalala lw'Abawola Awalala",
+  "loanSub": "Bakasitoma abalina amabanja awalala",
+  "totalCrossLoaned": "Omuwendo Gwonna",
+
+  "hideLedger": "Kweka Olukalala",
+  "viewMore": "Laga Ebisingawo",
+
+  "loanedUsers": "Olukalala lw'Abawole",
+  "no": "No",
+  "clients": "Bakasitoma",
+  "action": "Ekikolwa",
+  "viewRecord": "Laba Ebikwata Ku Muntu",
+
+  "analytics": "Okwekenneenya",
+  "loanAnalysis": "Okwekenneenya Amabanja",
+  "repaidAmount": "Eyasasuddwa",
+
+
+  "smsSystem": "Enkola ya SMS",
+  "usedMessages": "SMS Ezikozeseddwa",
+  "leftMessages": "SMS Ezisigadde",
+
+  "equalizerAnalysis": "Okwekenneenya kwa Equalizer",
+
+  "copyright": "Equalizer IT Problem Solvers",
+  "callUs": "Tukubire Essimu",
+  "rights": "Eddembe Lyonna Likuumiddwa",
+  "clickView": "Nyiga Olabe Equalizer",
+   "dashboard": "Daasiboodi y'Omukungaanya ssente",
+  "dailyFinancialReport": "Lipoota y'ensimbi eya buli lunaku",
+
+  "openingStock": "Ssente ezasookawo",
+  "cashReceived": "Ssente eziyingidde",
+  "cashIn": "Ssente Ezifunye",
+  "totalCash": "Ssente Zonna",
+  "closingBalance": "Ssente Ezisigadde",
+
+  "cashOutDetails": "Ebikwata ku Ssente Ezifulumye",
+  "cashOut": "Ssente Ezifulumye",
+
+  "expenseDetails": "Ebikozesebwa",
+  "addExpense": "Yongera Ekikozesebwa",
+  "expenses": "Ebikozesebwa",
+  "amount": "Omuwendo",
+  "editExpense": "Kyusa Ekikozesebwa",
+  "deleteExpense": "Gyawo Ekikozesebwa",
+  "cancelEdit": "Sazaamu"
+
+,
+  "noExpenses": "Tewali bikozesebwa. Nyiga ku 'Yongera Ekikozesebwa'.",
+  "totalExpenses": "Omugatte gw'Ebikozesebwa",
+
+  "summaryOverview": "Okufunza",
+  "numberClients": "Omuwendo gwa Bakasitoma",
+  "paid": "Basasudde",
+  "unpaid": "Tebannasasula",
+  "advance": "Advance",
+  "new": "Abapya",
+  "total": "Omugatte",
+
+  "addNewExpense": "Yongera Ekikozesebwa Ekipya",
+  "expenseDescription": "Ennyonyola y'Ekikozesebwa",
+  "fillExpenseDetails": "Jjuza ebikwata ku kikozesebwa.",
+  "expensePlaceholder": "Okugeza: Emmere y'Ofiisi",
+  "valueAmount": "Omuwendo",
+  "cancel": "Sazaamu",
+  "saveEntry": "Tereka",
+    "portalName": "Akea Financial Portal",
+
+  "titleP": "Ekifo ky'Okufuga Ebimanyisibwa",
+  "subtitle": "Londoola ebimanyisibwa bya sisitemu, ebiragiro by'ensimbi n'ebintu bya bakasitoma ebiri mu sitoowa.",
+
+  "systemNotifications": "Ebimanyisibwa bya Sisitemu ne Akawunti",
+  "branchOperations": "Ensimbi n'Emirimu gy'Amatabi",
+
+  "securityMonitor": "Okulondoola Ebintu eby'Obukuumi",
+  "securityMonitorDescription": "Londoola ebintu bya bakasitoma ebiyingira oba okuva mu sitoowa.",
+
+  "searchPlaceholder": "Noonya eby'obukuumi bya kasitoma...",
+  "noLogsFound": "Tewali byafuniddwa ebifaanana",
+
+  "schedule": "Enteekateeka",
+  "actionRequired": "Kikole mangu",
+
+  "lowMessageBalance": "Obubaka Buweddeko",
+  "lowMessageBalanceDescription": "Obubaka bwo bunaatera okuggwaako. Yogera n'omuddukanya.",
+  "remainingMessages": "Obubaka Obusigadde",
+
+  "officeReportDeadline": "Lipoota y'Ofiisi",
+  "officeReportDescription": "Lipoota eyetegefu okusunsulwa.",
+
+  "released": "Kyatwaliddwa",
+  "received": "Kyafuniddwa",
+  "outOfStock": "Tekiri mu Sitoowa",
+  "inStock": "Kiri mu Sitoowa",
+
+  "nationalId": "Endagamuntu",
+  "assetDeed": "Ebbaluwa y'Obwannannyini",
+
+  "high": "Kya Maanyi",
+  "medium": "Ekya Wakati",
+  "critical": "Kikulu Nnyo",
+
+  "id": "Namba",
+  "creditBookTitle": "Ekitabo kya Loan n'Ebyokusaasula bya Kasitoma",
+  "supportBusinesses": "Yamba Bizinensi Endala",
+  "applyNewLoan": "Saba Loan Empya",
+  "logout": "Fuluma",
+
+  "guarantor": "Omweyimirizi",
+
+  "totalLoanPrincipal": "Loan Yonna",
+  "dailyInstallment": "Ensasula eya Buli Lunaku",
+  "finesPenalties": "Engasi",
+
+ 
+
+
+  "pdf": "PDF",
+  "print": "Pulainta",
+
+  "applyLoanTitle": "Saba Loan Empya",
+  "supportBusinessTitle": "Yamba Bizinensi Endala",
+
+  "preparingPdf": "PDF etegekebwa. Londa 'Save as PDF'.",
+  "loggedOut": "Ofulumye bulungi.",
+
+
+    
+   "panel": "Paani y’Okuddukanya Loani",
+    "loanpanelDesc": "Kozesa paani eno okuddukanya loani, okulaba ebikwata ku loani, n’okukebera ssente za loani ezikyasigadde okusasulwa.",
+   "CurrentLoans": "Looni Eziri Mu Kaseera",
+    "newLoan": "Oteekemu Looni Empya",
+  "captureBorrowerLocation": "Kwata Ekifo ky’Omukwata Loani",
+
+    "totalRecords": "Omuwendo Gwonna",
+
+    "amountGiven": "Ssente Ezaweereddwa",
+    "phone": "Essimu",
+    "payLoan": "Sasula Loan",
+    "creditBook": "Ekitabo kya Loan",
+    "addPicture": "Yongera Ekifaananyi",
+    "addPics": "Yongera Ebifaananyi",
+
+    "showing": "Kulaga",
+    "of": "ku",
+    "clientsWord": "bakasitoma",
+
+    "previous": "Emabega",
+    "next": "Munda",
+    "page": "Lupapula",
+
+    "loanPaymentProcessing": "Okusasula Loan",
+    "creditHistoryRecord": "Ebyafaayo bya Loan",
+    "companyName": "Akea Financial",
+  "reportTitle": "Lipoota y'okusasula mu field",
+  
+  "fieldOfficer": "Omukozi wa field",
+  "allOfficers": "Abakozi Bonna",
+
+  "totalAmountEarned": "Ssente zonna Ezifuniddwa",
+
+  "clientFieldCollections": "Okukunganya Ssente okuva eri Bakasitoma",
+
+  "entries": " Ebiwandiiko",
+
+  "number": "No",
+  "names": "Amannya",
+  "payments": "Ensasula", "loanApplicationPortal": "Okusaba Ssente z'Ensimbi",
+  "step": "Omutendera",
+
+  "nextStep": "Omutendera Oguddako",
+  "submitForm": "Weereza Foomu",
+  "formSubmitted": "Foomu Eweerezeddwa Bulungi!",
+
+  "particularApplicants": "Ebikwata ku Musaba",
+
+  "name": "Erinnya",
+  "contact": "Essimu",
+  "idNumber": "Namba y'Endagamuntu",
+
+
+
+  "businessDetails": "Ebikwata ku Busuubuzi",
+  "businessLocation": "Ekifo ky'Obusuubuzi",
+
+  "loanDetails": "Ebikwata ku Ssente Ezisabiddwa",
+
+  "amountApplied": "Omuwendo mu Namba",
+  "amountWords": "Omuwendo mu Bigambo",
+
+  "convertedWords": "Bigenda kulabika wano...",
+  "placeholderAmount": "150000",
+
+  "placeholderAmountWords": "Emitwalo kikumi mu nkumi amakumi ataano za Uganda zokka",
+
+  "duration": "Obudde",
+  "duration0": "Buli Lunaku mu Mwezi",
+  "duration1": "Buli Mwezi",
+  "duration2": "Buli mwezi mu myezi esatu",
+  "duration3": "Buli Mwaka",
+
+  "interest": "Amagoba",
+
+  "securityDetails": "Ebikwata ku Bweyamo",
+  "securityName": "Erinnya ly'Obweyamo",
+  "securityPicture": "Ekifaananyi",
+
+  "guarantorDetails": "Ebikwata ku Mweyimirizi",
+  "guarantorName": "Erinnya ly'Omweyimirizi",
+
+  "terms": "Amateeka n'Obukwakkulizo",
+    "term1": "Okusasula looni kukolebwa okusinziira ku ngeri kampuni gy’etegekamu okusasula.",
+    "term2": "Ensasula z’ofiisi ziyinza okwongerwa ku looni okusinziira ku byetaago bya kampuni.",
+    "term3": "Obutasaasula okumala ennaku bbiri ez’omuddiring’anwa kijja kutandikawo enkola y’obutasaasula.",
+    "term4": "Omukakasa aba avunaanyizibwa singa omukwata looni alemererwa okusasula.",
+    "term5": "Ekibonerezo olw’okulwisa okusasula kisinziira ku magoba ga kampuni.",
+
+  "agreeTerms": "Nsomye era ntegedde amateeka gano.",
+
+  "loanApproval": "Okukkiriza Loan",
+
+  "approvedBy": "Akkiriziddwa",
+  "effectiveDate": "Olunaku Olutandika",
+      "titleUnpaid": "Ekitabo ky'Amabanja Agatasasuddwa",
+    "subtitleUnpaid": "Okulondoola mu kiseera ekituufu amabanja n'ebikwata ku bakasitoma.",
+    "date": "Olunaku",
+
+    "balance": "Ezibanjibwa",
+    "unpaidDays": "Ennaku Ezitasasuddwa",
+
+  
+
+    "paying": "Sasula",
+    "records": "Ebiwandiiko",
+
+    "ledgerHistory": "Ebyafaayo by'Amabanja",
+    "closeWindow": "Galawo",
+
+
+      "contactDetails": "Ebikwata ku Nkwatagana",
+      "unpaidWindow": "Ennaku Ezitasasuddwa",
+      "deadlineSafety": "Obukuumi bw'Ekiseera",
+      "outstandingBalance": "Ssente Ezibanjibwa",
+      "actions": "Ebikolebwa",
+       "loanApplication": "Okusaba Loan",
+  "completeLoanForm": "Jjuza foomu okusaba loan",
+  "requestLoan": "Loan Gy'osaba (UGX)",
+  "amountInWords": "Omuwendo mu Bigambo",
+  "guarantorContact": "Essimu ya Guarantor",
+  "submitApplication": "Weereza Okusaba",
+
+  "clientProfile": "Ebikwata ku Kasitoma",
+  "overviewInformation": "Okulaba ebikwata ku kasitoma n'ensimbi.",
+
+  "personalInfo": "Ebikwata ku Kasitoma",
+  "address": "Endagiriro",
+  "businessType": "Bizinensi",
+
+  "guarantorInformation": "Ebikwata ku Guarantor",
+
+  "financialStatus": "Embeera y'Ensimbi",
+  "amountEarned": "Ssente Ezifuniddwa",
+  "loanBalance": "Ssente Ezikyabanja",
+  "timeRemaining": "Ebiseera Ebisigadde",
+  "daysLeft": "Ennaku Ezisigadde",
+
+  "compliance": "Enkola n'Obuvunaanyizibwa",
+  "penalties": "Ebibonerezo",
+  "none": "Tewali",
+  "officerSigned": "Omukozi Yassa Omukono",
+
+  "clientInformation": "Ebikwata ku Kasitoma",
+  "clientName": "Erinnya lya Kasitoma",
+  "from": "Okuva",
+  "to": "Okutuuka",
+  "loanStructure": "Entegeka ya Loan",
+  "remainingBalance": "Ssente Ezisigadde",
+  "status": "Embeera",
+  "paymentCollectionHistory": "Ebyafaayo by'Okusasula",
+
+  "paymentDate": "Olunaku lw'Okusasula",
+  "amountPaid": "Ssente Ezisasuddwa",
+  "resultingBalance": "Balance Esigadde",
+  "accountOfficer": "Omukozi",
+
+  "excel": "Excel",
+  "downloadExport": "Wanula",
+  "downloadExcel": "Wanula Excel",
+  "downloadPDF": "Wanula PDF",
+  "downloadRawData": "Wanula Data",
+  "printDocument": "Fulumya",
+
+  "defaultersDescription": "Olukalala lw'abakasitoma abalimu akabi",
+  "security": "Obukuumi",
+  "gContact": "Essimu ya Guarantor",
+  "endDate": "Olunaku Olusembayo",
+  "credit": "Credit",
+
+  "oldClients": "Abakasitoma Abaafuna Loan Edda",
+  "oldClientsDescription": "Olukalala lw'abafuna loan emabega",
+  "search": "Noonya",
+  "loansTaken": "Loan Ezatwalibwa",
+  "lastPaymentDate": "Olunaku lw'Okusasula Olusembayo",
+  "lastLoanAmount": "Loan Essembayo",
+  "reasoned": "Yannyonnyola",
+  "operations": "Ebikorwa",
+  "applyLoan": "Saba Loan",
+  "newLoanApplication": "Okusaba Loan Empya",
+
+  "otherLoans": "Loan Endala",
+  "officeNumber": "Namba y'Ofiisi",
+  "loanAmount": "Omuwendo gwa Loan",
+  "lastPayingDate": "Olunaku lw'Okusasula",
+  "reject": "Gaana",
+  "confirm": "Kakasa",
+  "submit": "Weereza",
+
+  "paymentPortal": "Ekifo ky'Okusasulira",
+  "clientsName": "Erinnya lya Kasitoma",
+  "paymentNow": "Sasula Kati",
+   "officePaymentDetails": "Ebisasulo by'Olunaku ku Ofiisi nga:",
+  "todayClients": "Bano be bakasitoma abaasasudde leero ku ofiisi ne mu nnimiro.",
+  "modifyPayments": "Osobola okutereeza oba okukyusa okusasula okutali kutuufu nga lipoota tennasindikibwa.",
+  "noModification": "Lipoota bw'emala okusindikibwa, okukyusa tekikyakkirizibwa.",
+
+
+  
+    "dayPayments": "Ensasula ya Leero",
+    "closingDate": "Olunaku lw'Okuggwaako",
+    "location": "Ekifo",
+  
+    "title": "Ebitabo bya Loan",
+    "closeRecords": "Ggalawo Ebitabo",
+     "managementPortal": "Olukiiko lw'Abaddukanya",
+
+  "teams": "Ttiimu",
+  "agents": "Ba Agent",
+
+  "credentialsAssignment": "Ebikwata ku Muntu n'Obuvunaanyizibwa",
+
+  "fullName": "Erinnya Lijjuvu",
+  "phoneNumber": "Namba y'Essimu",
+  "officeLocation": "Ekifo ky'Ofiisi",
+  "lastUpdated": "Kyasembyeyo Okulongoosebwa",
+  "saveChanges": "Tereka Enkyukakyuka",
+  
+    "moneyReceivedFromAnotherBranch": "Ssente Ezifuniddwa okuva ku Ttabi Lya Buwala",
+    "moneySentToAnotherBranch": "Ssente Ziweerezeddwa ku Ttabi Lya Buwala",
+  
+    "twelveMillionShillingsOnly": "Obukadde Ikumi na Bubiri obwa Shillingi Bokka",
+    "submitReceivable": "Weereza Ebifuniddwa",
+    "submitPayable": "Weereza Ssente",
+    "storedSecurities": "",
+    "searchByClientName": "Noonya erinnya lya kasitoma...",
+
+    
+
+    "clientName": "Erinnya lya Kasitoma",
+    "date": "Olunaku",
+    "security": "Obukuumi",
+    "number": "Namba",
+    "picture": "Ekifaananyi",
+    "release": "Mulule",
+    "page": "Omuko",
+    "of": "ku",
+    "securityPicture": "",
+    "names": "Amannya",
+    "contact": "Essimu",
+    "business": "Bizinensi",
+    "type": "Ekika",
+    "existingLoan": "Loan Eriwo",
+    "existingLoans": "Loan Eziriwo",
+    "loanAccount": "Akawunti ya Loan",
+    "loanAccounts": "Amawunti ga Loan",
+    "location": "Ekifo",
+    "newClient": "Kasitoma Omupya",
+    "status": "Embeera",
+    "operation": "Ekikolwa",
+    "records": "Ebiwandiiko",
+    "approve": "Kakasa",
+    "reject": "Gaana",
+    "pending": "Kyalindiriddwa",
+    "approved": "Kikakasiddwa",
+    "rejected": "Kigaanyiddwa",
+    "yes": "Yee",
+    "no": "Nedda",
+
+    "dateRegistered": "Olunaku lwewandiikiddwa",
+    "demandAmount": "Omuwendo Ogusabiddwa",
+    "sortBy": "Tegeka Okusinziira ku",
+    "demandListForClients": "Olukalala lw'Ebisabiddwa n'Abakasitoma",
+    "allOfficeAndFieldDemands": "Ebisabiddwa by'Ofiisi n'eby'omu Field byonna bigattiddwa.",
+    "sortRiskMetrics": "Tegeka okusinziira ku lunaku, omuwendo ogusabiddwa, oba obulabe bw'okusasula.",
+    "demandAmountHighToLow": "Omuwendo Ogusabiddwa (Omungi okudda ku Mutono)",
+    "demandAmountLowToHigh": "Omuwendo Ogusabiddwa (Omuto okudda ku Mungi)",
+    "existingLoansCounter": "Omuwendo gwa Loan Eziriwo",
+   
+    "openingFinancialRecords": "Eggulawo ebiwandiiko by'ensimbi n'eby'emabega ebya: {{name}}",
+    "clientPicture": "Ekifaananyi kya Kasitoma",
+    "guarantorPicture": "Ekifaananyi ky'Omuwolereza",
+    "save": "Tereka",
+    "supportHub": "Ekifo ky'Obuyambi bwa Equalizer",
+    "howCanWeHelp": "Tuyinza tutya okukuyamba leero?",
+    "supportDescription": "Funa obuyambi amangu, laba engeri y'okukozesaamu enkola, oba tuukirira abatwala enkola ya Akea Financial.",
+    "searchGuides": "Noonya obuyambi, ensobi, oba ebigambo...",
+    "clear": "Gyawo",
+    "howEqualizerWorks": "Equalizer Ekola Etya",
+    "equalizerSystem": "Enkola ya Equalizer",
+    "payables": "Ssente Ezisindikiddwa",
+    "receivables": "Ssente Ezifuniddwa",
+    "anotherBranch": "Ttabi Lya Buwala",
+    "systemParts": "Ebitundu by'Enkola",
+    "systemPartsDescription": "Enkola erina menu bbiri: menu y'oku mabbali ekwatagana n'okusasula, ne menu ey'okungulu ekwatagana n'emitendera gy'emirimu, obuyambi, n'ebisabiddwa.",
+    "reports": "Lipoota",
+    "reportsDescription": "Lipoota ziweerezebwa enkola mu ngeri ey'otoma ku kiseera ekyateekebwawo. Tewali kikyusibwa lipoota nga emaze okuweerezebwa.",
+    "notifications": "Obubaka bw'Okutegeeza",
+    "notificationsDescription": "Obubaka bw'Okutegeeza bugabanyizibwa mu bitundu bisatu: Enkola, Obukulembeze, n'Obubaka bw'Ofiisi.",
+    "frequentlyAskedQuestions": "Ebibuuzo Ebibuuzibwa Ennyo",
+    "faqDescription": "Kola ku bibuzo by'emirimu amangu oba laba enkyukakyuka mu biwandiiko by'enkola.",
+    "noMatchesFound": "Tewali kikwatagana na \"{{query}}\"",
+    "directAssistance": "Obuyambi obw'Amangu",
+    "assistanceDescription": "Bw'otafuna ky'olina, tuukirira abatuyamba okuyita ku nnamba z'ekitongole.",
+    "itDeskHelplines": "Ennamba z'Obuyambi bwa IT",
+    "mondayToFriday": "Mubalde okutuuka ku Lwokutaano • 8:00 AM - 5:00 PM",
+    "systemEmailLogs": "Obubaka bwa Email bw'Enkola",
+    "twentyFourHourResponse": "Okuddamu mu ssaawa 24",
+    "hqHubLocation": "Ekifo kya HQ",
+    "mainAdministrationOffice": "Ofiisi Enkulu ey'Obukulembeze",
+    "kampalaHubCompound": "Kampala Hub Compound, Level 2",
+    "systemNotice": "Okutegeeza kw'Enkola",
+    "dailySettlementNotice": "Ebiwandiiko by'okukakasa ensimbi za buli lunaku bimalirizibwa mu ngeri ey'otoma ku ssaawa {{time}}. Kakasa nti ebikwata ku matabi gonna biteekeddwa mu Equalizer nga enkola tennaggalawo.",
+    "crossCheckClientRecords": "Kebera Ebiwandiiko bya Kasitoma",
+    "searchExistingLoansDescription": "Noonya oba omukozesa ali mu ma portfolio ga loan agakyaliwo oba agaaliwo edda ng'okozesa NIN, essimu, oba amannya n'onyiga Enter.",
+    "enterNinPhoneNames": "Yingiza NIN / Essimu",
+    "searchRecord": "Noonya Ebiwandiiko",
+    "searchResults": "Ebivudde mu Kunoonyereza ({{count}} bifuniddwa)",
+    "userFoundInSystemRecord": "Omukozesa Asangiddwa mu Biwandiiko",
+    "appearsTimes": "Alabise emirundi {{count}}",
+    "phoneContact": "Essimu",
+    "locationBranch": "Ekifo / Ttabi",
+    "activeLoanAccounts": "Amawunti ga Loan Agakola",
+    "account": "Akawunti",
+    "totalBorrowedPortfolio": "Loan Zonna Ezaakolebwa",
+    "lastTransactionDate": "Olunaku lw'Enkolagana Olusembayo",
+    "noMatchingClient": "Tewali kasitoma akwatagana na ",
+     "inOtherDatabase":" mu biwandiiko bya loan endala. Kasitoma ono alinga mupya ddala.",
+    "safeToProceed": "Kikka okukola okuwandiika fayiro empya.",
+    "activeBorrower": "Omuwolombi Akola",
+    "completedClosed": "Kiwedde / Kiggaliddwa",
+    "pendingClearance": "Kyalindiridde Okukakasibwa",
+    "completedEligible": "Kiwedde / Kikkirizibwa",
+    "lowRisk": "Obulabe Butono",
+    "mediumRisk": "Obulabe obw'akati",
+    "goodStanding": "Embeera Nnungi",
+    "office": "Ofiisi",
+    "field": "Field",
+    "softwareDeveloper": "Omukugu wa Software",
+    "retailShop": "Dduuka lya Retail",
+    "hardwareStore": "Dduuka ly'ebikozesebwa",
+    "loanApplication": "Okusaba Loan"
+  
+
+
+
+
+}

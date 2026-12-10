@@ -1,0 +1,1148 @@
+{
+  "nav": {
+    "dashboard": "Tableau de bord",
+    "borrowers": "Emprunteurs",
+    "loans": "Prêts",
+    "repayments": "Remboursements",
+    "cashiers": "Caissiers",
+    "reports": "Rapports",
+    "settings": "Paramètres",
+    "billing": "Facturation",
+    "messages": "Messages",
+    "borrowers_flag": "Signalement des emprunteurs",
+    "logout": "Déconnexion"
+  },
+
+  "topbar": {
+    "welcome_back": "Bon retour, Admin",
+    "today_summary": "Voici ce qui se passe dans votre entreprise aujourd’hui.",
+      "about_equalizer": "À propos d'Equalizer",
+    "field_officers": "Agents de terrain"
+  },
+
+  "cards": {
+    "outstanding_balance": "Solde impayé",
+    "collected_today": "Encaissements du jour",
+    "pending_loans": "Prêts en attente",
+    "overdue_loans": "Prêts en retard",
+    "percentage_rate": "Taux en pourcentage",
+    "current_loaned": "Montant prêté actuel",
+    "total_collections_today": "Total collecté aujourd’hui",
+    "running_loans": "Prêts en cours",
+    "loans_past_due": "Prêts en retard de paiement"
+  },
+
+  "chart": {
+    "currency_tracking": "Suivi des transactions",
+    "loaned": "Prêté",
+    "collected": "Collecté",
+    "overdue": "En retard"
+  },
+
+  "cashier": {
+    "top_performer": "Meilleur employé",
+    "top_cashier_today": "Meilleur caissier du jour",
+    "loans_issued": "Prêts accordés",
+    "loans_added_today": "Prêts ajoutés aujourd’hui",
+   
+      "issued_by_cashier": "Prêts accordés par les caissiers"
+  },
+
+  "repayments":{
+ "repayment_rate": "Taux de remboursement",
+    "repayment_progress": "Progression de remboursement"
+  }
+  ,
+
+  "activity": {
+    "recent_activity": "Activité récente",
+    "recent_loans": "Prêts récents",
+    "repayments": "Remboursements",
+    "overdue": "En retard"
+  },
+
+  "t": {
+    "borrower": "Emprunteur",
+    "cash": "Montant",
+    "cashier": "Caissier",
+    "date": "Date",
+    "due_date": "Date d’échéance",
+    "status": "Statut",
+    "penalties": "Pénalités",
+    "payer": "Payeur"
+  },
+
+  "status": {
+    "pending": "En attente",
+    "overdue": "En retard"
+  },
+
+  "help": {
+    "need_help": "Besoin d’aide ?",
+    "contact_support": "Contacter le support",
+    "help_text": "Contactez notre équipe d’assistance"
+  },
+
+ "b": {
+    "title": "Emprunteurs",
+    "subtitle": "Gérer tous les emprunteurs actifs",
+    "search_placeholder": "Rechercher un emprunteur..."
+ },
+
+    "tb": {
+      "no": "N°",
+      "bnid": "ID Emprunteur",
+      "names": "Noms",
+      "branch_name": "Nom de l'agence",
+      "phone_no": "Téléphone",
+      "location": "Localisation",
+      "actions": "Actions"
+    },
+
+    "btn": {
+      "suspend": "Suspendre l'emprunteur",
+      "reactivate": "Réactiver l'emprunteur"
+    },
+
+
+      "loan": {
+    "title": "Prêts des agences",
+    "search_placeholder": "Rechercher...",
+    "table": {
+      "client_id": "ID Client",
+      "client_name": "Nom du Client",
+      "company_id": "ID Société",
+      "amount": "Montant",
+      "status": "Statut",
+      "total_pay": "Paiement Total",
+      "fees": "Frais",
+      "guarantor_name": "Nom du garant",
+  "guarantor_contacts": "Contacts du garant",
+  "guarantor_address": "Adresse du garant",
+  "payment_frequency": "Fréquence de paiement",
+  "amount_given": "Montant accordé",
+  "amount_received": "Montant reçu",
+  "business_type": "Type d'entreprise",
+  "business_location": "Emplacement de l'entreprise",
+  "security": "Garantie",
+  "security_number": "Numéro de garantie",
+  "approved_by": "Approuvé par"
+
+    },
+    "summary": {
+      "total_loaned": "Total Prêté",
+      "total_unpaid": "Total Impayé",
+       "total_loans": "Total des prêts",
+        "loans": "Prêts"
+    },
+    "status": {
+      "paid": "Payé",
+      "active": "Active"
+    }
+  },
+
+   "rpt": {
+    "title": "Aperçu du rapport de l'entreprise",
+    "date": "Date",
+    "report_type": "Type de rapport",
+    "branch": "Agence",
+    "export": "Exporter",
+    "all_reports": "Tous les rapports",
+    "branch_report": "Rapport d'agence",
+
+    "total_loans": "Total des prêts",
+    "total_repayments": "Total des remboursements",
+    "total_borrowers": "Nombre total d'emprunteurs",
+    "overdue_amount": "Montant en retard",
+
+    "detailed_summary": "Résumé détaillé",
+    "metric": "Indicateur",
+    "today": "Aujourd'hui",
+    "this_week": "Cette semaine",
+    "this_month": "Ce mois-ci",
+    "this_year": "Cette année",
+   "metrics":{
+    "Loans Issued": "Prêts accordés",
+    "Repayments": "Remboursements",
+    "Penalties": "Pénalités",
+      "Overdue Amount": "Montant impayé"
+},
+    "top_branch_collections": "Agence la plus performante en recouvrement",
+    "recent_transactions": "Transactions récentes",
+    
+    "trans":{
+         "Loan Issued": "Prêt accordé",
+    "Payment Received": "Paiement reçu",
+    "Penalty Added": "Pénalité ajoutée"
+    }
+
+  },
+
+   "rp": {
+    "title": "Examen des remboursements de prêts",
+    "subtitle": "Suivre tous les remboursements de prêts",
+    "filter": "Filtrer",
+    "all": "Tous",
+    "export": "Exporter",
+
+    "details_title": "Détails des remboursements",
+
+    "table": {
+      "no": "N°",
+      "payer_names": "Noms des payeurs",
+      "loan_id": "ID du prêt",
+      "amount": "Montant",
+      "cashier": "Caissier",
+      "date": "Date",
+      "status": "Statut"
+    },
+
+    "status": {
+      "done": "Terminé"
+    },
+
+    "trends_title": "Tendances des remboursements",
+    "repaid_currency": "Montant remboursé"
+  },
+
+  "ads": {
+    "manage_company_activity": "Gérer l'activité de l'entreprise",
+    "disable_loans_application": "Désactiver les demandes de prêt",
+    "disable": "Désactiver",
+     "enable": "Activer",
+      "loan_is_disabled": "La demande de prêt est actuellement désactivée",
+    "company_entity": "Entreprise",
+
+    "workspace_configuration": "Configuration de l'espace de travail",
+    "report_generation_time": "Heure de génération des rapports",
+    "enable_notification": "Activer les notifications",
+    "enable_incoming_notifications": "Activer les notifications entrantes",
+    "add_branch": "Ajouter une agence",
+    "branch": "Agence",
+
+    "terms_penalties": "Conditions et pénalités",
+    "office_name": "Nom du bureau",
+    "default_interest_rate": "Taux d'intérêt par défaut %",
+    "grace_period": "Période de grâce (jours)",
+
+    "notifications": "Notifications",
+    "auto_notify": "Notification automatique",
+    "reminder_message": "Message de rappel",
+    "overdue_message": "Message de retard",
+    "manual_notify": "Notification manuelle",
+
+     "enter_text": "Définir le message...",
+
+    "send_all": "Envoyer à tous",
+    "specific_user": "Utilisateur spécifique",
+
+    "set_office_charge": "Définir les frais de bureau",
+    "configure_office_charge_ranges": "Configurer les plages de frais de bureau",
+
+    "off": "Désactivé",
+    "on": "Activé",
+
+    "startup_cash": "Montant minimum",
+    "ending_cash": "Montant maximum",
+
+    "new": "Nouveau",
+     "choose_branch": "Choisir une agence",
+
+    "office_charge_disabled": "Les frais de bureau sont actuellement désactivés",
+
+  "payment_frequency": "Fréquence de paiement",
+    "set_payment_frequency": "Définir la fréquence de paiement",
+
+    "daily": "Quotidien",
+    "weekly": "Hebdomadaire",
+    "monthly": "Mensuel",
+
+    "save_all": "Tout enregistrer",
+    "saving":"Enregistrement..."
+    ,
+    "inputs": {
+  "report_generation_time_required": "L'heure de génération du rapport doit être configurée !",
+  "default_profit_interest_required": "Le taux d'intérêt de profit par défaut doit être configuré !",
+  "grace_period_required": "La période de grâce doit être configurée !",
+  "reminder_message_required": "Le message de rappel doit être configuré !",
+  "overdue_message_required": "Le message de retard doit être configuré !",
+  "configuration": "Configuration",
+  "no_branch_configured": "Aucune agence n'a configuré les frais de bureau",
+  "no_office_chosen": "Aucun bureau sélectionné",
+  "startup_amount_required": "Le montant de départ doit être configuré !",
+  "ending_amount_required": "Le montant final doit être configuré !",
+  "office_interest": "Taux d'intérêt du bureau %",
+  "office_interest_required": "L'intérêt des frais de bureau doit être configuré !",
+  "branch_name": "Nom de l'agence"
+},
+
+"validation": {
+  "officecharge": {
+    "ending": "Le montant final est requis !",
+    "office_interest": "Le taux d'intérêt est requis !",
+    "start_up": "Le montant de départ est requis !"
+  },
+  "setting": {
+    "grace_period": "La période de grâce est requise !",
+    "interest_percentage": "Le taux d'intérêt sur le profit de l'entreprise est requis !",
+    "overdue": "Le message de retard est requis !",
+    "reminder": "Le message de rappel est requis !",
+    "report_generetion_time": "Le format de l'heure de génération du rapport doit être HH:MM:SS !",
+    "payment_frequency": "Veuillez choisir la fréquence de paiement"
+  }
+}
+
+
+    
+  },
+
+  "billing": {
+    "title": "Facturation et Activation Instantanée",
+    "subtitle": "Payez pour l’activation du compte et de l’entreprise",
+
+    "billing_summary": "Résumé de Facturation",
+    "payment_information": "Informations de Paiement",
+
+    "service": "Service",
+    "company_activation": "Activation de l’Entreprise",
+
+    "description": "Description",
+    "activation_description": "Débloquez les fonctionnalités professionnelles premium et les services sécurisés",
+
+    "monthly_activation_fee": "Frais d’Activation Mensuels",
+    "total": "Total",
+
+    "instant_receipt": "Reçu Instantané",
+    "receipt_description": "Téléchargez votre reçu immédiatement après la vérification réussie du paiement.",
+    "get_receipt": "Obtenir le Reçu",
+
+    "payment_methods": "Méthodes de Paiement",
+    "choose_payment_method": "Choisissez votre méthode de paiement préférée",
+
+    "pay_with_crypto": "Payer avec la Crypto",
+    "crypto_description": "Paiement sécurisé en USDT sur Binance Smart Chain",
+    "currency_usdt": "Devise : USDT",
+    "network_bsc": "Réseau : BSC",
+    "instant_verification": "Vérification Instantanée",
+    "fast_secure_transaction": "Transaction Rapide et Sécurisée",
+
+    "other_method": "Autre Méthode",
+    "other_method_description": "Payez avec MTN MoMo, Airtel Money, Carte Visa et plus",
+    "mtn_momo": "MTN Mobile Money",
+    "airtel_money": "Airtel Money",
+    "visa_card": "Carte Visa",
+    "bank_transfer": "Virement Bancaire",
+
+    "pay_now": "Payer Maintenant",
+
+    "permanent_activation": "Activation Permanente",
+    "permanent_activation_description": "Passez à une activation à vie et éliminez les frais récurrents. Ce paiement unique enregistre définitivement votre entreprise sur notre réseau sécurisé.",
+    "permanent_activation_fees": "Frais d’Activation Permanente",
+
+    "receipt": "Reçu",
+
+  "subscription": {
+  "error_occurred": "Une erreur s'est produite",
+  "subscription_expired": "Abonnement expiré",
+  "company_subscription": "Abonnement de l'entreprise",
+  "subscription_expired_message": "Votre abonnement a expiré. Une activation est requise !",
+  "subscription_active_message": "L'abonnement de votre entreprise est actuellement actif",
+  "count_down": "Compte à rebours",
+  "days": "Jours",
+  "hours": "Heures",
+  "minutes": "Min",
+  "seconds": "Sec"
+}
+  },
+   "sms": {
+    "title": "Surveiller et Acheter des SMS",
+    "current_sms": "SMS Actuels",
+    "available_sms_remaining": "SMS Restants Disponibles",
+
+    "total_purchased": "Total Acheté",
+    "sms_package_usage": "Utilisation du Forfait SMS",
+    "usage": "Utilisation",
+
+    "daily_usage": "Utilisation Quotidienne",
+    "today_message_used": "Messages Utilisés Aujourd'hui",
+
+    "purchase_sms": "Acheter des SMS",
+    "enter_payment_details": "Saisir les Détails du Paiement",
+
+    "sms_package": "Forfait SMS",
+    "enter_sms_amount": "Saisir le Nombre de SMS",
+
+    "phone_number": "Numéro de Téléphone",
+
+    "purchase": "Acheter",
+
+    "transaction_history": "Historique des Transactions",
+    "recent_sms_purchase_records": "Historique Récent des Achats de SMS",
+     "t":{
+       "date": "Date",
+    "transaction_id": "ID de Transaction",
+    "amount": "Montant",
+    "status": "Statut"
+     },
+   
+   "sts":  {
+   "success": "Réussi",
+    "failed": "Échoué"
+    }
+
+  
+  
+  },
+
+    "rptb":{
+      "reportedBorrowers": "Emprunteurs Signalés",
+  "filter": "Filtrer",
+  "decisionTitle":"Examinez cet emprunteur signalé et prenez la décision appropriée.",
+  "all": "Tous",
+  "borrowerNames": "Noms des Emprunteurs",
+  "reportedBy": "Signalé par (Caissier)",
+  "reason": "Raison",
+  "reportedDate": "Date du Signalement",
+  "status": "Statut",
+  "decision": "Décision",
+  
+  "approve": "Approuver",
+  "reject": "Rejeter",
+  "pending": "En attente",
+  "approved": "Approuvé",
+  "rejected": "Rejeté",
+   "aprove":{
+    "success": "La demande a été approuvée",
+    "failed": "Une erreur s’est produite"
+  },
+  "reject_":{
+     "success": "La demande a été rejetée",
+    "failed": "Une erreur s’est produite"
+  }
+ 
+}
+ ,
+
+ "c":{
+  "cashiers": "Caissiers",
+  "manageCashiers": "Gérez facilement tous les caissiers",
+  "searchCashier": "Rechercher un caissier...",
+    "field_officers": "agents de terrain",
+  "manage_field_officers_activity": "Ici, vous pouvez gérer et consulter l'activité des agents de terrain",
+    "activity": "activité",
+  "cashier": "Caissier",
+  "no": "N°",
+  "names": "Noms",
+  "email": "E-mail",
+  "phone": "Téléphone",
+  "branch": "Agence",
+  "status": "Statut",
+  "manage": "Gestion",
+  "active": "Actif",
+  "suspended": "Suspendu",
+  "edit": "Modifier",
+  "remove": "Supprimer",
+  "burn": "Suspendre",
+  "reactivate": "Réactiver",
+  "already_suspended": "Déjà suspendu",
+"already_activated": "Déjà actif",
+ "cashier_deleted": "Caissier supprimé",
+  "delete_failed": "Échec de la suppression"
+}
+,
+
+
+  "about": "À Propos",
+  "equalizer": "Equalizer",
+  "aboutDescription": "Equalizer est un système robuste de gestion de prêts développé par ",
+   "aboutnextdesc":" Nous fournissons une infrastructure numérique moderne pour soutenir les institutions de crédit et leurs agences.",
+  "whyChoose": "Pourquoi Choisir Equalizer ?",
+  "feature1": "Gestion complète des relations clients",
+  "feature2": "Mesures avancées de sécurité et de chiffrement des données",
+  "feature3": "Gestion automatisée du personnel et des rôles",
+  "feature4": "Suivi en temps réel des flux de trésorerie (Entrées/Sorties)",
+  "feature5": "Efficacité opérationnelle optimisée",
+
+  "ourMission": "Notre Mission",
+  "missionDescription": "Révolutionner le secteur du crédit grâce à des solutions technologiques transparentes, évolutives et sécurisées reliant les institutions financières à leurs clients.",
+
+  "meetOurTeam": "Notre Équipe",
+
+  "preciousName": "Ishimwe Precious",
+  "preciousRole": "Développeur Full Stack",
+  "preciousBio": "Un développeur passionné qui transforme des idées complexes en solutions concrètes et performantes.",
+
+  "octaveName": "Nabahire Octave",
+  "octaveRole": "Développeur Full Stack",
+  "octaveBio": "Spécialisé dans la création d'architectures backend évolutives et d'expériences frontend intuitives.",
+
+  "getInTouch": "Contactez-Nous",
+  "emailUs": "Envoyez-nous un Email",
+  "callUs": "Appelez-Nous",
+  "location": "Localisation",
+
+
+"prl":{
+  "adminRole": "Administrateur système",
+  "adminId": "ID Admin",
+  "memberSince": "Membre depuis",
+  "personalInfo": "Informations personnelles",
+  "fullName": "Nom complet",
+  "role": "Rôle",
+  "company": "Entreprise",
+  "loc": "Emplacement",
+  "accountDetails": "Détails du compte",
+  "createdAt": "Créé le",
+  "sts": "Statut",
+  "contactInfo": "Informations de contact",
+  "email": "Email",
+  "phone": "Téléphone",
+  "adminRoleTitle": "Rôle administrateur",
+  "adminRoleDesc": "Responsable de la gestion des utilisateurs, du suivi de la plateforme, des permissions de sécurité et du bon fonctionnement des services numériques.",
+  "editProfile": "Modifier le profil"
+},
+
+ "adp": {
+    "editProfile": "Modifier le profil",
+    "updateInfo": "Mettre à jour vos informations personnelles",
+
+    "fullName": "Nom complet",
+    "email": "Adresse email",
+    "phone": "Numéro de téléphone",
+    "location": "Localisation",
+    "company": "Entreprise",
+
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "saving":"Enregistrement...",
+    "validationErrorMessage": {
+  "phone_required": "Veuillez saisir le numéro de téléphone !",
+  "name_required": "Veuillez saisir le nom !",
+  "nid_required": "Veuillez saisir le numéro d'identification nationale !",
+  "nid_length_is": "Le numéro d'identification nationale doit contenir 16 chiffres !",
+  "phone_length_is": "Le numéro de téléphone doit contenir 10 chiffres !",
+  "phone_numerical_only": "Le numéro de téléphone doit contenir uniquement des chiffres !",
+  "nid_is_numerical": "Le numéro d'identification nationale doit contenir uniquement des chiffres !"
+}
+  },
+  
+"nc":{
+   "title": "Ajouter un caissier",
+    "editCashier": "Modifier le caissier",
+    "fullName": "Nom complet",
+    "email": "Adresse email",
+    "phone": "Numéro de téléphone",
+    "location": "Localisation",
+    "gender": "Genre",
+    "branch": "Agence",
+
+    "fullNamePlaceholder": "Jean Dupont",
+    "emailPlaceholder": "caissier@entreprise.com",
+    "phonePlaceholder": "26 555 000 000",
+    "locationPlaceholder": "Nyagatare",
+    "branchPlaceholder": "Rubavu Tech",
+
+    "male": "Homme",
+    "female": "Femme",
+
+    "cancel": "Annuler",
+    "add": "Ajouter",
+     "save": "Enregistrer les modifications",
+
+     "validationMessage": {
+  "names_require": "Le nom est obligatoire !",
+  "location_required": "Le lieu de travail du caissier est obligatoire !",
+  "phone_number_required": "Veuillez saisir le numéro de téléphone",
+  "branch_required": "Veuillez choisir une agence",
+    "phone_is_numeric": "Le numéro de téléphone doit être un nombre",
+  "phone_length": "Le numéro de téléphone doit comporter 10 chiffres"
+}
+  },
+
+    "bu": {
+    "title": "Supprimer l'emprunteur",
+    "message": "Êtes-vous absolument sûr de vouloir supprimer cet emprunteur de l'entreprise ?",
+    "cancel": "Annuler",
+    "confirm": "Confirmer"
+  },
+   "bc": {
+    "title": "Désactiver le caissier",
+    "message": "Êtes-vous absolument sûr de vouloir refuser l'accès de ce caissier au système ?",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "loading":"Chargement…",
+     "success": "Caissier suspendu",
+    "failed": "Échec de la suspension du caissier",
+    "ok":"ok"
+
+  },
+   "rb": {
+    "title": "Réactiver l'emprunteur",
+    "message": "Êtes-vous absolument sûr de vouloir réactiver cet emprunteur ?",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "loading":"Chargement…"
+
+  }
+  ,
+   "rc": {
+    "title": "Réactiver le caissier",
+    "message": "Êtes-vous absolument sûr de vouloir réactiver ce caissier ?",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "loading":"Chargement…",
+      "success": "Caissier réactivé",
+    "failed": "Échec de la réactivation du caissier",
+    "ok":"ok"
+
+  }
+  ,
+  "success": {
+  "cpinfo_saved": "Les informations de l’entreprise ont été enregistrées",
+  "save_cashier_changes": "Le caissier a été mis à jour",
+  "cashier_del_success": "Le caissier a été supprimé",
+  "suspend_cashier_complete": "Le caissier a été suspendu",
+  "reactivate_cashier_complete": "Le caissier a été réactivé",
+    "reject_success": "Demande rejetée",
+  "approval_success": "Demande approuvée",
+  "cashier_added": "Le caissier a été ajouté avec succès"
+},
+
+"errors": {
+  "server_error": "Une erreur du serveur s’est produite. Veuillez réessayer",
+  "cashier_phone_exists": "Le contact du caissier est déjà utilisé. Veuillez réessayer",
+  "error_desc": "Si une erreur du serveur se produit, veuillez réessayer. Si l’erreur persiste, contactez le support pour obtenir de l’aide.",
+  "errorTitle": "Une erreur s’est produite",
+  "retry":"Réessayer",
+  "cashiers_not_found":"Aucun caissier trouvé.",
+  "repayment_not_found":"Aucun remboursement trouvé",
+  "cashiers_not_found_desc":"Aucun caissier n’est encore disponible. Ajoutez un caissier pour commencer à gérer vos informations de caissier.",
+  "repayment_not_found_desc":"Aucun enregistrement de remboursement à afficher pour le moment . Les nouveaux paiements apparaîtront automatiquement ici une fois enregistrés.",
+  "repaynt_graph_error_desc":"Les tendances des remboursements et les analyses visuelles apparaîtront ici dès que les transactions de paiement seront traitées et que les remboursements seront enregistrés.",
+  "graph_server_error_desc":"Impossible de charger le graphique. Veuillez réessayer plus tard",
+  "loans_error_title":"Aucun prêt d’agence pour le moment",
+
+  "loans_not_found": "Aucune agence n’a encore enregistré de prêt. Les nouveaux prêts apparaîtront ici dès que les agences commenceront à créer des enregistrements.",
+  "borrowers_not_found": "Aucun emprunteur trouvé",
+"borrowers_not_found_desc": "Aucun compte d’emprunteur n’est actuellement disponible. Les nouveaux emprunteurs apparaîtront ici dès qu’ils seront enregistrés.",
+"sms_not_found": "Aucune transaction SMS trouvée",
+"sms_not_sms_transaction_found_desc": "Vous n’avez encore effectué aucun achat de SMS. Votre historique de transactions apparaîtra ici dès que vous aurez effectué votre premier achat",
+  "low_sms_credits": "Crédits SMS faibles",
+  "low_sms_credits_desc": "Ajoutez des crédits pour continuer à utiliser les services de messagerie sans interruption.",
+  "low_sms_credits_warning": "Vos crédits restants sont faibles. Ajoutez des crédits maintenant pour continuer à envoyer des messages importants sans interruption du service.",
+  "no_sms_credits": "Aucun crédit SMS",
+  "no_sms_credits_message": "Vous n’avez plus de crédits SMS. Achetez des crédits SMS supplémentaires pour continuer à utiliser le service de messagerie",
+  "no_flagged_borrowers":"Aucun emprunteur signalé",
+   "flaged_borrowers_desc":"Aucun emprunteur ne nécessite actuellement de vérification. Tous les emprunteurs sont en règle pour le moment",
+    "setting_required_title": "Veuillez configurer les paramètres de votre entreprise",
+  "setting_required_desc": "Les paramètres ne sont pas encore configurés, veuillez configurer les paramètres requis",
+      "admin_id_exist": "Le numéro d’identification nationale de l’administrateur doit être unique",
+    "phone_exist": "Le numéro de téléphone est déjà utilisé",
+    "email_exist": "L’adresse e-mail est déjà utilisée, veuillez réessayer",
+    "profile_server_error": "Nous ne pouvons pas charger les informations du profil en raison de"
+
+},
+
+  "search_result":{
+    "NoResult_found":"Aucun résultat correspondant trouvé.",
+    "Nomatches":"Nous n’avons trouvé aucun résultat correspondant à votre recherche. Vérifiez l’orthographe ou essayez un."
+  },
+
+
+
+ 
+ "Equalizer": "Equalizer",
+ "Dashboard": "Tableau de bord",
+ "Client": "Client",
+ "Unpaid": "Impayé",
+ "Paid Details": "Détails des paiements",
+ "Field Payment": "Paiement terrain",
+ "Profile": "Profil",
+ "Notification": "Notification",
+ "Report": "Rapport",
+ "Logout": "Déconnexion",
+ "Company Title": "Akea Financial Service",
+ "Toggle Theme": "Changer le mode du thème",
+
+ "logo": "Cashier Hub",
+ "live": "Données en direct",
+ "overview": "Aperçu du bureau",
+ "payables": "Ajouter un payable",
+ "receivables": "Ajouter une créance",
+ "demand": "Demandes",
+ "overLoaned": "Surendettés",
+ "support": "Support",
+ "stock": "Stock",
+ "searchUser": "Rechercher un utilisateur",
+
+ "registeredUsers": "Utilisateurs enregistrés",
+ "paidUsers": "Utilisateurs ayant payé",
+ "unpaidUsers": "Utilisateurs impayés",
+
+ "demandSummary": "Résumé des demandes",
+ "totalDemand": "Demandes totales",
+ "approvedDemand": "Demandes approuvées",
+ "pendingDemand": "Demandes en attente",
+
+ "loanPerformance": "Performance des prêts",
+ "loaned": "Prêté",
+ "collected": "Recouvré",
+ "outstanding": "En attente",
+
+ "paymentDueToday": "Paiements dus aujourd'hui",
+ "clientsDueToday": "Clients dus aujourd'hui",
+ "expectedCollection": "Recouvrement prévu",
+ "paidToday": "Payé aujourd'hui",
+
+ "collectionTarget": "Objectif de recouvrement",
+ "remaining": "Restant",
+
+ "viewUnpaid": "Voir les impayés",
+ "viewDefaulters": "Voir les défaillants",
+
+ "loanMatrix": "Matrice des prêts externes",
+ "loanSub": "Profils actifs ayant emprunté ailleurs",
+ "totalCrossLoaned": "Total des utilisateurs ayant des prêts externes",
+
+ "hideLedger": "Masquer le registre détaillé",
+ "viewMore": "Afficher plus",
+
+ "loanedUsers": "Liste des utilisateurs ayant un prêt",
+ "no": "N°",
+ "clients": "Clients",
+ "dayPayments": "Paiements journaliers",
+ "balance": "Solde",
+ "action": "Action",
+ "viewRecord": "Voir le dossier",
+
+ "analytics": "Section analytique",
+ "loanAnalysis": "Analyse des prêts",
+ "repaidAmount": "Montant remboursé",
+
+ "payments": "Paiements",
+ "overdue": "En retard",
+
+ "smsSystem": "Système SMS total",
+ "usedMessages": "Messages utilisés",
+ "leftMessages": "Messages restants",
+
+ "equalizerAnalysis": "Analyse de l'Égaliseur",
+
+ "copyright": "Equalizer IT Problem Solvers",
+ "call": "Appelez-nous",
+ "rights": "Tous droits réservés",
+ "clickView": "Cliquer pour voir l'Égaliseur",
+ "dailyFinancialReport": "Rapport financier quotidien",
+
+ "openingStock": "Solde d'ouverture",
+ "cashReceived": "Espèces reçues",
+ "cashIn": "Entrées de caisse",
+ "totalCash": "Total des espèces",
+ "closingBalance": "Solde de clôture",
+
+ "cashOutDetails": "Détails des sorties de caisse",
+ "cashOut": "Sortie de caisse",
+
+ "expenseDetails": "Détails des dépenses",
+ "addExpense": "Ajouter une dépense",
+ "expenses": "Dépenses",
+ "amount": "Montant",
+ "actions": "Actions",
+ "editExpense": "Modifier la dépense",
+ "deleteExpense": "Supprimer la dépense",
+ "cancelEdit": "Annuler la modification",
+
+ "noExpenses": "Aucune dépense enregistrée. Cliquez sur « Ajouter une dépense » pour ajouter des entrées.",
+ "totalExpenses": "Total des dépenses",
+
+ "summaryOverview": "Résumé général",
+ "numberClients": "Nombre de CLTs",
+ "advance": "AVANCE",
+ "new": "Nouveau",
+ "total": "Total",
+
+ "addNewExpense": "Ajouter une nouvelle dépense",
+ "expenseDescription": "Description de la dépense",
+ "fillExpenseDetails": "Remplissez les détails pour les ajouter directement à la liste.",
+ "expensePlaceholder": "ex. Restauration du bureau, frais de déplacement",
+  "valueAmount": "Montant",
+ "cancel": "Annuler",
+ "saveEntry": "Enregistrer",
+ "portalName": "Portail financier Akea",
+
+ "title": "Centre de contrôle des notifications",
+ "subtitle": "Surveillez les alertes de l'infrastructure système, les directives de trésorerie des agences et les opérations de sécurité des biens des clients.",
+
+ "systemNotifications": "Notifications système et compte",
+ "branchOperations": "Paiements et opérations de trésorerie des agences",
+
+ "securityMonitor": "Suivi des biens de sécurité",
+ "securityMonitorDescription": "Suivez les biens physiques des clients entrant ou sortant du stockage sécurisé.",
+
+ "searchPlaceholder": "Rechercher un profil de sécurité client...",
+ "noLogsFound": "Aucun journal de sécurité correspondant trouvé",
+
+ "schedule": "Planification",
+ "actionRequired": "Action requise",
+
+ 
+ "lowMessageBalance": "Alerte de solde de messages faible",
+ "lowMessageBalanceDescription": "Votre allocation de SMS/messages est presque épuisée. Veuillez contacter immédiatement votre administrateur ou votre responsable pour acheter des unités supplémentaires.",
+ "remainingMessages": "Solde restant",
+
+ "officeReportDeadline": "Date limite du rapport de performance du bureau",
+ "officeReportDescription": "Le rapport de fin de période du bureau est prêt pour la vérification finale et sera bientôt soumis automatiquement.",
+
+
+ "released": "Libéré",
+ "received": "Reçu",
+ "outOfStock": "En rupture de stock",
+ "inStock": "En stock",
+
+ "nationalId": "Carte d'identité nationale / Garantie",
+ "assetDeed": "Titre de propriété / Entrée de garantie",
+
+ "high": "Élevé",
+ "medium": "Moyen",
+ "critical": "Critique",
+ "selectlanguage": "Changer de langue",
+
+ "id": "ID",
+ "companyName": "Akea Service",
+ "creditBookTitle": "Carnet de crédit et registre des paiements clients",
+ "supportBusinesses": "Soutenir d'autres entreprises",
+ "applyNewLoan": "Demander un nouveau prêt",
+ "logout": "Déconnexion",
+
+ "clientInformation": "Informations sur le client",
+ "guarantor": "Garant",
+ "from": "De",
+
+ "loanStructure": "Structure du prêt",
+ "finesPenalties": "Amendes / Pénalités",
+
+ "paid": "Payé",
+
+ "pdf": "PDF",
+
+ "applyLoanTitle": "Demander un nouveau prêt",
+ "supportBusinessTitle": "Soutenir d'autres entreprises",
+
+ "preparingPdf": "Préparation du téléchargement PDF... Veuillez sélectionner  Enregistrer au format PDF dans la boîte de dialogue d'impression.",
+ "loggedOut": "Déconnexion réussie.",
+"panel": "Panneau de gestion des prêts",
+"loanpanelDesc": "Utilisez ce panneau pour gérer les prêts, consulter les détails des prêts et vérifier les soldes des prêts impayés.",
+
+ "CurrentLoans": "Prêts actifs en cours",
+"newLoan": "Ajouter un nouveau prêt",
+ "captureBorrowerLocation": "Enregistrer la localisation de l’emprunteur",
+  
+
+ "number": "N°",
+ "amountGiven": "Montant accordé",
+ "closingDate": "Date de clôture",
+ "phone": "Téléphone",
+ "payLoan": "Payer le prêt",
+ "addPicture": "Ajouter une photo",
+ "addPics": "Ajouter des photos",
+
+ "showing": "Affichage de",
+ "to": "à",
+ "clientsWord": "clients",
+
+ "loanPaymentProcessing": "Traitement du paiement du prêt",
+ "creditHistoryRecord": "Historique du crédit",
+ "reportTitle": "Rapport des paiements terrain",
+
+ "fieldOfficer": "Agent terrain",
+ "allOfficers": "Tous les agents",
+
+ "date": "Date",
+ "totalAmountEarned": "Montant total encaissé",
+
+ "clientFieldCollections": "Recouvrements clients sur le terrain",
+
+ "entries": "Entrées",
+ "loanApplicationPortal": "Portail de demande de prêt",
+ "step": "Étape",
+
+ "nextStep": "Étape suivante",
+ "submitForm": "Soumettre le formulaire",
+ "formSubmitted": "Formulaire soumis avec succès !",
+
+ "particularApplicants": "Informations sur les demandeurs",
+
+ "idNumber": "Numéro d'identification",
+
+
+ "businessDetails": "Détails de l'activité commerciale",
+ "businessType": "Type d'activité",
+ "businessLocation": "Lieu de l'activité",
+
+ "loanDetails": "Informations sur le prêt",
+ "amountApplied": "Montant demandé (chiffres)",
+ "amountWords": "UGX en lettres",
+ "convertedWords": "La conversion en lettres apparaîtra ici...",
+ "placeholderAmount": "150000",
+ "placeholderAmountWords": "Cent cinquante mille shillings ougandais seulement",
+
+
+
+ "interest": "Intérêt",
+ "placeholderInterest": "20%",
+
+ "securityDetails": "Détails de la garantie",
+ "securityName": "Nom de la garantie",
+
+ "placeholderSecurity": "Téléviseur",
+
+ "guarantorDetails": "Informations sur le garant",
+ "guarantorName": "Nom du garant",
+
+ "terms": "Conditions générales",
+   "term1": "Les remboursements du prêt doivent être effectués selon la fréquence de paiement de l’entreprise.",
+    "term2": "Des frais de bureau peuvent être appliqués au prêt selon les exigences de l’entreprise.",
+    "term3": "Le non-paiement pendant deux jours consécutifs entraînera l’activation de la procédure de défaut de paiement.",
+    "term4": "Le garant devient responsable si l’emprunteur est en défaut de paiement.",
+    "term5": "Les pénalités de retard dépendent du taux d’intérêt sur les bénéfices de l’entreprise.",
+
+ "agreeTerms": "J'ai attentivement lu et compris les conditions générales.",
+
+ "loanApproval": "Approbation du prêt",
+
+ "approvedBy": "Approuvé par",
+ "effectiveDate": "Date d'effet",
+
+ "cashierName": "Nom du caissier",
+ "titleUnpaid": "Registre des comptes impayés",
+ "subtitleunpaid": "Suivi en temps réel des soldes impayés et des indicateurs clients.",
+
+
+ "ledgerHistory": "Historique du registre",
+
+ "contactDetails": "Coordonnées",
+ "unpaidWindow": "Période d'impayé",
+ "deadlineSafety": "Sécurité de l'échéance",
+ "outstandingBalance": "Solde impayé",
+ "completeLoanForm": "Remplissez le formulaire pour demander votre nouveau prêt",
+ "requestLoan": "Montant du prêt demandé (UGX)",
+ "guarantorContact": "Contact du garant",
+ "submitApplication": "Soumettre la demande",
+
+ "clientProfile": "Profil détaillé du client",
+ "overviewInformation": "Vue d'ensemble des informations personnelles, financières et de prêt.",
+
+ "personalInfo": "Informations personnelles et coordonnées",
+ "name": "Nom",
+ "address": "Adresse",
+
+ "guarantorInformation": "Informations sur le garant",
+
+ "financialStatus": "Situation financière",
+ "amountEarned": "Montant encaissé",
+ "loanBalance": "Solde du prêt",
+ "timeRemaining": "Temps restant",
+ "daysLeft": "Jours restants",
+
+ "compliance": "Conformité et administration",
+ "penalties": "Pénalités",
+ "none": "Aucune",
+ "officerSigned": "Signé par l'agent",
+
+ "totalLoanPrincipal": "Principal total du prêt",
+ "dailyInstallment": "Échéance quotidienne",
+ "remainingBalance": "Solde restant",
+ "unpaid": "Impayé",
+ "paymentCollectionHistory": "Historique des recouvrements",
+
+ "paymentDate": "Date du paiement",
+ "amountPaid": "Montant payé",
+ "resultingBalance": "Solde restant après paiement",
+ "accountOfficer": "Agent chargé du compte",
+
+ "excel": "Excel",
+ "downloadExport": "Télécharger et exporter",
+ "downloadExcel": "Télécharger Excel",
+ "downloadPDF": "Télécharger PDF",
+ "downloadRawData": "Télécharger les données brutes",
+ "printDocument": "Imprimer le document",
+ "print": "Imprimer",
+
+ "defaulters": "Défaillants",
+ "defaultersDescription": "Voici la liste des clients à risque",
+ "totalRecords": "Nombre total d'enregistrements",
+ "security": "Garantie",
+ "gContact": "Contact du garant",
+ "endDate": "Date de fin",
+ "creditBook": "Carnet de crédit",
+ "credit": "Crédit",
+ "closeWindow": "Fermer la fenêtre",
+
+ "oldClients": "Clients ayant déjà emprunté",
+ "oldClientsDescription": "Liste des utilisateurs ayant déjà contracté des prêts",
+ "search": "Rechercher",
+ "loansTaken": "Prêts contractés",
+ "lastPaymentDate": "Date du dernier paiement",
+ "lastLoanAmount": "Montant du dernier prêt",
+ "unpaidDays": "Jours d'impayé",
+ "reasoned": "Motif",
+ "applyLoan": "Demander un prêt",
+ "newLoanApplication": "Nouvelle demande de prêt",
+
+ "otherLoans": "Autres prêts",
+ "officeNumber": "Numéro du bureau",
+ "loanAmount": "Montant du prêt",
+ "lastPayingDate": "Date du dernier paiement",
+ "confirm": "Confirmer",
+ "submit": "Soumettre",
+
+ "paymentPortal": "Portail de paiement",
+ "clientsName": "Nom du client",
+ "paymentNow": "Payer maintenant",
+ "officePaymentDetails": "Détails des paiements au bureau du :",
+ "todayClients": "Voici les clients qui ont payé aujourd'hui au bureau et sur le terrain.",
+ "modifyPayments": "Vous pouvez modifier et corriger les paiements incorrects avant la fermeture de la période de rapport.",
+ "noModification": "Après l'envoi des rapports, aucune modification ne sera autorisée.",
+
+ "searchPlaceholderP": "Entrez le nom du client",
+
+ "titleP": "Détails du carnet de crédit",
+ "closeRecords": "Fermer les dossiers",
+ "managementPortal": "Portail de gestion",
+
+ "teams": "Équipes",
+ "agents": "Agents",
+
+ "credentialsAssignment": "Identifiants et affectation",
+
+ "fullName": "Nom complet",
+ "phoneNumber": "Numéro de téléphone",
+ "officeLocation": "Emplacement du bureau",
+
+
+
+ "lastUpdated": "Dernière mise à jour",
+ "saveChanges": "Enregistrer les modifications",
+ " branch": "Agence de Gassani",
+ " toLabel": "À :",
+ "selectBranch": "Sélectionner l'agence",
+ "amountLabel": "Montant",
+ "amountPlaceholder": "12 000 000",
+ "wordsLabel": "Montant en lettres",
+ "wordsPlaceholder": "Douze millions de shillings seulement",
+ "submitBtn": "Soumettre la créance",
+
+ "moneyReceivedFromAnotherBranch": "Argent reçu d'une autre agence",
+ "moneySentToAnotherBranch": "Argent envoyé à une autre agence",
+ "branch": "Agence",
+ "kyenjojo": "Kyenjojo",
+ "gassani": "Gassani",
+ "shs": "Shs",
+ "amountInWords": "Montant en lettres",
+ "twelveMillionShillingsOnly": "Douze millions de shillings seulement",
+ "submitReceivable": "Soumettre la créance",
+ "submitPayable": "Soumettre le payable",
+ "storedSecurities": "",
+ "searchByClientName": "Rechercher par nom du client...",
+ "clientName": "Nom du client",
+ "picture": "Photo",
+ "operations": "Opérations",
+ "release": "Libérer",
+ "page": "Page",
+ "of": "sur",
+ "securityPicture": "Photo de la garantie",
+ 
+ "names": "Noms",
+ "contact": "Contact",
+ "business": "Activité",
+ "type": "Type",
+ "existingLoan": "Prêt existant",
+ "existingLoans": "Prêts existants",
+ "loanAccount": "Compte de prêt",
+ "loanAccounts": "Comptes de prêt",
+ "location": "Emplacement",
+ "status": "Statut",
+ "operation": "Opération",
+ "records": "Dossiers",
+ "approve": "Approuver",
+ "reject": "Rejeter",
+ "pending": "En attente",
+ "approved": "Approuvé",
+ "rejected": "Rejeté",
+ "dateRegistered": "Date d'enregistrement",
+ "demandAmount": "Montant demandé",
+
+ "sortBy": "Trier par",
+ "demandListForClients": "Liste des demandes des clients",
+ "allOfficeAndFieldDemands": "Toutes les demandes du bureau et du terrain combinées.",
+ "sortRiskMetrics": "Triez instantanément par date, montant demandé ou indicateurs de risque historiques.",
+ "demandAmountHighToLow": "Montant demandé (du plus élevé au plus faible)",
+ "demandAmountLowToHigh": "Montant demandé (du plus faible au plus élevé)",
+ "existingLoansCounter": "Compteur des prêts existants",
+
+ "openingFinancialRecords": "Ouverture des dossiers financiers et historiques pour : {{name}}",
+ "clientPicture": "Photo du client",
+ "guarantorPicture": "Photo du garant",
+ "save": "Enregistrer",
+
+ "supportHub": "Centre de support Equalizer",
+ "howCanWeHelp": "Comment pouvons-nous vous aider aujourd'hui ?",
+ "supportDescription": "Obtenez des conseils instantanés, explorez des procédures intuitives ou contactez directement les administrateurs du système financier Akea.",
+ "searchGuides": "Rechercher des guides, erreurs ou mots-clés...",
+ "clear": "Effacer",
+ "howEqualizerWorks": "Comment fonctionne Equalizer",
+ "equalizerSystem": "Système Equalizer",
+ "anotherBranch": "une autre agence",
+ "systemParts": "Composants du système",
+ "systemPartsDescription": "Le système se compose de deux barres de menu : la barre latérale liée aux paiements et la barre supérieure liée aux transactions, au support et aux demandes.",
+ "reports": "Rapports",
+ "reportsDescription": "Les rapports sont automatiquement envoyés par le système à l'heure définie. Aucune modification n'est possible après l'envoi du rapport.",
+ "notifications": "Notifications",
+ "notificationsDescription": "Les notifications sont réparties en trois catégories : messages système, messages administratifs et messages du bureau.",
+ "frequentlyAskedQuestions": "Foire aux questions",
+ "faqDescription": "Résolvez rapidement les questions opérationnelles ou consultez  les mises à jour de la documentation du système.",
+ "noMatchesFound": "Aucun résultat trouvé pour « {{query}} »",
+ "directAssistance": "Assistance directe",
+ "assistanceDescription": "Vous ne trouvez pas ce dont vous avez besoin ? Contactez directement les lignes de l'entreprise de votre région.",
+ "itDeskHelplines": "Lignes d'assistance du service informatique",
+ "mondayToFriday": "Lun  Ven • 8h00 - 17h00",
+ "systemEmailLogs": "Journaux des e-mails système",
+ "twentyFourHourResponse": "Délai de réponse de 24 heures",
+ "hqHubLocation": "Emplacement du siège principal",
+ "mainAdministrationOffice": "Bureau principal de l'administration",
+ "kampalaHubCompound": "Complexe du Hub de Kampala, niveau 2",
+ "systemNotice": "Avis système",
+ "dailySettlementNotice": "Les journaux de rapprochement quotidien sont finalisés  automatiquement à exactement {{time}}. Assurez-vous que toutes les entrées des agences sont transmises dans la file Equalizer avant le déclenchement de la procédure de verrouillage du système.",
+ "crossCheckClientRecords": "Vérifier les dossiers clients",
+ "searchExistingLoansDescription": "Vérifiez si l'utilisateur existe dans d'autres portefeuilles de prêts actifs ou anciens en saisissant son NIN, son numéro de téléphone ou son nom, puis en appuyant sur Entrée.",
+ "enterNinPhoneNames": "Entrez le NIN / noms",
+ "searchRecord": "Rechercher le dossier",
+ "searchResults": "Résultats de recherche (entrées trouvées)",
+ "userFoundInSystemRecord": "Utilisateur trouvé dans le système",
+ "appearsTimes": "Apparaît {{count}} fois",
+ "phoneContact": "Contact téléphonique",
+ "locationBranch": "Emplacement / Agence",
+ "activeLoanAccounts": "Comptes de prêts actifs",
+ "account": "Compte",
+ "totalBorrowedPortfolio": "Portefeuille total emprunté",
+ "lastTransactionDate": "Date de la dernière transaction",
+ "noMatchingClient": "Aucun client correspondant n'a été trouvé avec ",
+ "inOtherDatabase": "dans d'autres bases de données de prêts. Ce client semble être complètement nouveau.",
+ "safeToProceed": "Vous pouvez procéder en toute sécurité à l'enregistrement d'un nouveau dossier.",
+ "activeBorrower": "Emprunteur actif",
+ "completedClosed": "Terminé / Clôturé",
+ "pendingClearance": "En attente de régularisation",
+ "completedEligible": "Terminé / Éligible",
+ "lowRisk": "Risque faible",
+ "mediumRisk": "Risque moyen",
+ "goodStanding": "En règle",
+ "office": "Bureau",
+ "field": "Terrain",
+ "softwareDeveloper": "Développeur logiciel",
+ "retailShop": "Commerce de détail",
+ "hardwareStore": "Quincaillerie",
+ "loanApplication": "Demande de prêt"
+ 
+
+}
+
