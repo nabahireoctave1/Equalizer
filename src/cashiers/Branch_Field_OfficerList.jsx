@@ -170,7 +170,7 @@ const  Branch_Field_OfficerList =() =>{
           </span>
           <input type="text"
           placeholder="search"
-          className="border w-full max-w-5xl py-2 border-gray-300 rounded-sm text-gray-800 
+          className="border w-full max-w-sm py-2 border-blue-400 rounded-sm text-gray-800 
           text-[15px] focus:ring-2 focus:ring-blue-500 bg-gray-50 outline-0 pl-7 "/>
          </div>
 
@@ -229,12 +229,12 @@ const  Branch_Field_OfficerList =() =>{
       }
 
       {isViewAssignedModelOpen&& 
-      <div className="fixed inset-0 flex z-60 justify-center bg-black/50 p-8">
+      <div className="fixed inset-0 flex z-60 justify-center bg-black/50 p-6 min-h-screen">
          <div className="bg-white w-full max-w-7xl rounded-sm">
           <div className="flex justify-between bg-gray-200 border-b border-gray-300 py-3 px-2 
           items-center rounded-t-sm">
             <span>
-              <h2 className="text-[25px] text-gray-800 capitalize">{selectedFieldOfficer.names}</h2>
+              <h2 className="text-xl font-extrabold uppercase text-gray-800 ">{selectedFieldOfficer.names}</h2>
             </span>
             <span>
               <button className="
@@ -270,11 +270,30 @@ const  Branch_Field_OfficerList =() =>{
                 <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor</th>
                 <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor contact</th>
                 <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor address</th>
-                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">action</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">Manage</th>
               </tr>
             </thead>
             <tbody>
+             {Array.from({length:8}).map((cl,idx)=>(
+              <tr>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap">{idx+1}</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap">nkaka rogers</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap">678937345488</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap">Rwamagana</td>
+                <td className="text-[18px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap font-semibold">100000.00</td>
+                <td className="text-[18px] text-red-500 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap font-semibold">70000.00</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center">12/10/2026</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap">Monthly</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap">01/01/2026</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap">cyusa Dan</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap">678990474847</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200 capitalize text-center whitespace-nowrap">Nyagatare</td>
+                <td className="text-[15px] text-gray-800 py-3 border-b border-gray-200  text-center whitespace-nowrap">
+                  <button className="bg-red-50 py-1 border border-red-500 rounded-sm px-1.5 text-red-600" >Remove</button>
+                </td>
 
+              </tr>
+             ))}
             </tbody>
            </table>
           </div>
