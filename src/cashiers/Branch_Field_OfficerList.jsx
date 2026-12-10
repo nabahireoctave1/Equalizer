@@ -1,4 +1,4 @@
-import { ChevronLeft, ChevronRight, Search, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Download, Printer, Search, X } from "lucide-react";
 import { useState } from "react"
 
 const  Branch_Field_OfficerList =() =>{
@@ -22,6 +22,9 @@ const  Branch_Field_OfficerList =() =>{
       {clientId:456456,names:'mugabo edison',contact:'678854343',location:'mubende'} ,
       {ClientId:678475,names:'mugisha valantin',contact:'67679485',location:'hoima'} 
     ]
+
+
+
       
       const [currentPage,setCurrentPage]=useState(1);
       const officerPerpage=8;
@@ -68,9 +71,11 @@ const  Branch_Field_OfficerList =() =>{
       setAssignModelOpen(false);
      }
 
-     const OpenviewAssignedModel= (e)=>{
+     const OpenviewAssignedModel= (e,officer)=>{
       e.preventDefault();
       setAssignedModelOpen(true);
+      setSelectedFieldOfficer(officer);
+
      }
 
 
@@ -112,7 +117,7 @@ const  Branch_Field_OfficerList =() =>{
                     <td className={`px-4 text-center py-3  text-[15px] text-gray-800 
                         capitalize flex gap-2 items-center whitespace-nowrap`}>
                         <button 
-                         onClick={OpenviewAssignedModel}
+                         onClick={(e)=>OpenviewAssignedModel(e,officer)}
                         className="border px-3 py-1.5 rounded-sm border-blue-400 bg-blue-500 text-white
                           cursor-pointer hover:bg-blue-600 outline-none capitalize ">assigned</button>
                         <button 
@@ -224,8 +229,58 @@ const  Branch_Field_OfficerList =() =>{
       }
 
       {isViewAssignedModelOpen&& 
-      <div className="fixed inset-0 flex z-60 justify-center bg-black/50 items-center">
-         <div>hhhhhhhh</div>
+      <div className="fixed inset-0 flex z-60 justify-center bg-black/50 p-8">
+         <div className="bg-white w-full max-w-7xl rounded-sm">
+          <div className="flex justify-between bg-gray-200 border-b border-gray-300 py-3 px-2 
+          items-center rounded-t-sm">
+            <span>
+              <h2 className="text-[25px] text-gray-800 capitalize">{selectedFieldOfficer.names}</h2>
+            </span>
+            <span>
+              <button className="
+              text-gray-700 cursor-pointer" onClick={closeViewAssignedModel}><X size={20}/></button>
+            </span>
+          </div>
+          <div>
+
+            <div className="flex flex-col sm:flex-row px-2 border-b pb-2 pt-1  justify-between border-gray-200">
+              <span>
+              <h2 className="text-[15px] font-semibold text-gray-800 capitalize">Current assigned borrowers list</h2>
+              </span>
+              <div className="flex items-center gap-2">
+               <span className="text-gray-700 hover:text-blue-500 cursor-pointer"> <Download size={18}/></span>
+               <span className="text-gray-700 hover:text-blue-500 cursor-pointer"> <Printer size={18}/></span>
+              </div>
+            </div>
+          
+          <div className="border px-3  rounded-sm border-gray-200 overflow-auto">
+           <table>
+            <thead> 
+              <tr>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">No <sup>-</sup></th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">client name</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">contact</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">location</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">Loan amount</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">balance</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">due date</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">payment frequency</th>
+                
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">closing Date</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor contact</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">guarantor address</th>
+                <th className="text-[12px] uppercase font-semibold px-4 whitespace-nowrap py-2 text-gray-800 border-b border-gray-200  ">action</th>
+              </tr>
+            </thead>
+            <tbody>
+
+            </tbody>
+           </table>
+          </div>
+
+         </div>
+         </div>
         </div>}
 
    </div>
