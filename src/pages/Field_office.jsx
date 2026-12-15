@@ -1,15 +1,57 @@
-import { Eye, Plus, UserCog, X } from 'lucide-react'
+import { AppleIcon, ChevronLeft, ChevronRight, Eye, LoaderCircle, Plus, UserCog, X } from 'lucide-react'
 import { Ban, Pencil, Trash } from "lucide-react";
-import React, { useState } from 'react'
+import React, { use, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next';
 import Field_officers_Activity from './Field_officers_Activity';
-
+import api from '../api';
 function Field_office() {
 
   const [openactivity,setOpenactivity]=useState(false)
 
   const [selectedOfficer,setSelectedOfficer]=useState(null)
   const [IsaddOfficerOpened,setIsaddAddofficerOpened]=useState(null);
+   const [currentbranches,setcurrentbranches]=useState([]);
+   const [CurrentOfficers,setCurrentOfficers]=useState([])
+  const [officerInfo,setofficerInfo]=useState({
+    field_officer_name:null,
+    location:null,
+    contact:null,
+    office:null,
+    field_location:null
+  })
+ 
+  const [Errors,setError]=useState({});
+  const [CatchUpdateError,setCatchupdateError]=useState({})
+  const [loading,setloading]=useState({
+    registerLoading:null,
+    fetchLoading:null,
+    updateLoading:null
+  });
+
+
+  const [fetchDataErrors,setfetchDataError]=useState({
+    currentBranchError:null,
+    fieldOfficerListError:null
+  })
+
+
+  const [FetchDataErrorsize,setFetchDataErrorSize]=useState({
+    branchErrorSize:null,
+    fieldOfficerListErrorSize:null
+  })
+
+  const HandleInputChanges= (e)=>{
+   const {name,value}=e.target;
+   setofficerInfo((prev)=>({
+    ...prev,
+    [name]:value
+  }));
+
+  setError((prev)=>({...prev,[name]:''}))
+
+  }
+
+
 
 
 
@@ -33,15 +75,6 @@ function Field_office() {
 
   const {t}=useTranslation()
 
-
-
-  const [data,setData]=useState([
-    {id:1,officer_id:23456,names:'John Doe',location:'Bunyoro',phone:'250 788 000 000',branch:'Rubavu live stock Hub',field_location:'Kampala' ,status:'active'},
-    {id:2,officer_id:54656,names:'Alice Smith',location:'hoyima',phone:'250 789 000 000',branch:'akea service',field_location:'Hoima' ,status:'suspended'},
-    {id:3,officer_id:23424,names:'cyusa Eddy',location:'kampala',phone:'26078453566467',branch:'kigali tech',field_location:'Mubende' ,status:'active'},
-    {id:4,officer_id:90545,names:'steven lorence',location:'mubende',phone:'26078596564754',branch:'Alpha tech01',field_location:'Ankole' ,status:'active'},
-  ])
-
   const [indexinEdit,setIndexInedit]=useState(null);
   const [FormData,setformData]=useState({});
 
@@ -59,38 +92,184 @@ function Field_office() {
         return 'bg-gray-100 text-gray-700'
 
     }
-
   }
 
 
 
 
   const startEdit=(row)=>{
-    setIndexInedit(row.officer_id)
-    setformData({...row});
-
+    setIndexInedit(row.officer_id);
+    setformData({...row,
+      office:row.branch_id ?? row.branch_id ?? ""});
   }
 
   const HandleChange= (e)=>{
     const {name,value}=e.target;
-    setformData({...FormData,[name]:value})
+    setformData({...FormData,[name]:value});
+    setCatchupdateError({})
   }
 
 
 
 
-  const HandleSave= ()=>{
-    alert('req submitted')
+  const HandleSave= async(officerId)=>{
+
+   setloading({
+    fetchLoading:null,
+    registerLoading:null,
+    LoadingIdInupdate:officerId
+   })
+   setCatchupdateError({});
+   setError({});
+    try{
+      const res= await api.put(`/update-field-officer-Info/${officerId}`,FormData);
+      console.log(res)
+    
+
+    }
+
+    catch(err){
+   const data=err.response?.data;
+    if(data?.errors){
+      setCatchupdateError(data.errors);
+      return
+    }
+    }finally{
+      setloading({
+        fetchLoading:null,
+        registerLoading:null,
+        updateLoading:null
+      })
+    }
+
   }
 
 
+  const HandleRegisterNewOfficer= async(e)=>{
+    e.preventDefault();
+    setError({})
+    setCatchupdateError({});
+    setloading({fetchLoading:null,registerLoading:true,LoadingIdInupdate:null});
+    try{
+        
+     const res= await api.post('/save-field-officer-info',officerInfo);
+    console.log(res);
+
+
+    }
+
+    catch(err){
+          const data= err.response?.data
+
+      if(data?.errors){
+        setError(data?.errors);
+        return
+      }
+
+    }
+    finally{
+      setloading({fetchLoading:null,registerLoading:null,LoadingIdInupdate:null})
+    }
+  }
+
+
+  const FetchInformation= async()=>{
+
+    setloading({
+      fetchLoading:true,
+      registerLoading:null,LoadingIdInupdate:null
+    })
+    try{
+      
+      const result= await Promise.allSettled([
+        api.get('/current-branch'),
+        api.get('/fetch-field-officer-list')
+      ])
+
+      const [branch,officerList]= result;
+      if(branch.status==='fulfilled'){
+        setcurrentbranches(branch.value.data);
+      } else{
+        const err= branch.reason;
+         setFetchDataErrorSize((prev)=>({...prev,branchErrorSize:err.response?.data.size}));
+         setfetchDataError((prev)=>({...prev,currentBranchError:err.response?.data.messagekey}));
+      }
+
+       if(officerList.status==='fulfilled'){
+        setCurrentOfficers(officerList.value.data);
+       }
+
+       else{
+        const err=officerList.reason;
+         setFetchDataErrorSize((prev)=>({...prev,fieldOfficerListErrorSize:err.response?.data?.size}));
+         setfetchDataError((prev)=>({...prev,fieldOfficerListError:err.response?.data?.messagekey}))
+
+       }
+
+    }
+    catch(err){
+      console.log(`API ERROR:${err}`)
+    }finally{
+      setloading({
+        fetchLoading:null,
+      registerLoading:null,
+      LoadingIdInupdate:null 
+         })
+    }
+
+
+  }
+
+
+  useEffect(()=>{
+   FetchInformation();
+  },[])
+
+
+  useEffect(()=>{
+   if(currentbranches?.length>0){
+    setofficerInfo((prev)=>({...prev,office:currentbranches[0].branch_id}))
+   }
+   
+    
+  },[loading.fetchLoading])
+  
+  const [currentPage,setcurrentPage]=useState(1);
+   
+  const OfficerPerPage=8;
+  
+  const start=(currentPage-1)*OfficerPerPage;
+  const end= start+OfficerPerPage;
+  
+  const totalPages= Math.ceil(CurrentOfficers.length/OfficerPerPage);
+  const paginatedData= CurrentOfficers.slice(start,end);
+
+  
+ const NextPage= ()=>{
+  if(currentPage<totalPages) setcurrentPage(currentPage+1);
+ }
+
+ const PreviousPage= ()=>{
+  if(currentPage>1) setcurrentPage(currentPage-1);
+ }
 
 
 
-  const InputBorderSwitcher= (field)=>`border w-full py-1.5 rounded-sm border-gray-200 
-  bg-gray-50 text-gray-800 text-[15px] focus:ring-1 focus:ring-blue-600 outline-none px-2`
 
 
+
+
+  const InputBorderSwitcher= (field)=>`
+  ${Errors[field] ? 'focus:ring-red-500 bg-red-50 border-red-500'
+    :'focus:ring-blue-600 bg-gray-50 border-gray-200'}
+  border w-full py-1.5 rounded-sm  focus:ring-1
+   text-gray-800 text-[15px]  outline-none px-2`
+
+const UpdateRowInputBorderSwitcher= (field)=>`
+  ${CatchUpdateError[field] ? 'focus:ring-red-500 bg-red-50 border-red-500'
+    :'focus:ring-blue-600 bg-gray-50 border-gray-200'}
+  border w-full py-1.5 rounded-sm  focus:ring-1
+   text-gray-800 text-[15px]  outline-none px-2`
 
 
 
@@ -123,7 +302,7 @@ return (
   text-white bg-blue-500 px-4 py-2 rounded-sm cursor-pointer
    hover:bg-blue-600'>
   <Plus/>
-  <p onClick={()=>setIsaddAddofficerOpened(true)}>
+  <p onClick={()=>{setIsaddAddofficerOpened(true)}}>
     Register Officer</p></button>
 
 </div>
@@ -138,6 +317,7 @@ return (
 
 
 
+<div>
 <div className="mt-6 px-4 overflow-x-auto w-full">
 
 <table className="w-full border-collapse whitespace-nowrap">
@@ -168,15 +348,20 @@ return (
 <tbody>
 
 
-{data.map((c,idx)=>(
+{paginatedData.map((c,idx)=>(
 <tr key={idx} className="border-t  text-sm border-gray-100 hover:bg-gray-50 transition">
 
-<td className="p-3">{idx+1}</td>
+<td className="p-3">{start+idx+1}</td>
 <td className="p-3 capitalize whitespace-nowrap text-[15px] text-gray-800" >
 {indexinEdit===c.officer_id ?
- <input value={FormData.names} type='text' name='names' onChange={HandleChange} 
- className={InputBorderSwitcher('names')}/>
-:c.names
+<div className='flex flex-col'>
+ <input value={FormData.field_officer_name} type='text'
+  name='field_officer_name'
+   onChange={HandleChange} 
+ className={UpdateRowInputBorderSwitcher('field_officer_name')}/>
+ <span className='text-[12px] text-red-500 font-semibold'>{CatchUpdateError.field_officer_name}</span>
+ </div>
+:c.field_officer_name
 
 }
 
@@ -185,8 +370,12 @@ return (
 
 <td className="p-3 capitalize whitespace-nowrap text-[15px] text-gray-800">
   {indexinEdit ===c.officer_id ?
-  <input value={FormData.location} type='text' name='location' onChange={HandleChange} 
-  className={InputBorderSwitcher('location')}/> :
+  <div className='flex flex-col'> 
+     <input value={FormData.location} type='text' name='location' onChange={HandleChange} 
+  className={UpdateRowInputBorderSwitcher('location')}/> 
+  <span className='text-[12px] font-semibold text-red-500'>{CatchUpdateError.location}</span>
+  </div>
+:
 c.location
 
 }
@@ -194,20 +383,32 @@ c.location
 
 <td className="p-3 whitespace-nowrap text-[15px] text-gray-800">
 {indexinEdit===c.officer_id ? 
-<input value={FormData.phone} type='text' name='phone' onChange={HandleChange} 
-className={InputBorderSwitcher('phone')}/>
-:c.phone
+<div className='flex flex-col'>
+<input value={FormData.contact} type='text' name='contact' onChange={HandleChange} 
+className={UpdateRowInputBorderSwitcher('contact')}/>
+<span className='text-[12px] font-semibold text-red-500'>{CatchUpdateError.contact}</span>
+</div>
+:c.contact
 }
 
 </td>
 
 <td className="py-3 capitalize whitespace-nowrap text-[15px] text-gray-800">
 {
-indexinEdit===c.officer_id ?  <select name='branch' className={InputBorderSwitcher('branch')}>
- <option value="Gungu">Gungu</option>
- <option value="Rugano">Rugano</option>
-</select> :
-c.branch
+indexinEdit===c.officer_id ? 
+<div>
+  {currentbranches.length>0 &&
+   <select name='office'
+   onChange={HandleChange}
+    className={`${UpdateRowInputBorderSwitcher('office')} capitalize`}>
+    {currentbranches.map((b,idx)=>(
+      <option key={idx} value={b.branch_id}>{b.branch_name}</option>
+    ))}
+</select>
+  }
+<p className='text-[12px] font-semibold text-red-500'>{CatchUpdateError.office}</p>
+</div> :
+c.branch_name
 }
 
 
@@ -222,9 +423,12 @@ c.branch
 </td>
 
 <td className='py-3 capitalize whitespace-nowrap text-[15px] text-gray-800'> {
-   indexinEdit===c.officer_id ? 
+   indexinEdit===c.officer_id? 
+   <div className='flex flex-col'>
    <input value={FormData.field_location} type='text' name='field_location' onChange={HandleChange} 
-className={InputBorderSwitcher('field_location')}/>
+className={UpdateRowInputBorderSwitcher('field_location')}/>
+  <span className='text-[12px] font-semibold text-red-500'>{CatchUpdateError.field_location}</span>
+</div>
    :
    c.field_location
   }</td>
@@ -250,13 +454,12 @@ onClick={()=>openactivitymodel(c)}
 
 
 <td className="p-3 flex gap-2">
-  {indexinEdit===c.officer_id  ? 
-   
-   <button 
-    onClick={HandleSave}
+  {indexinEdit===c.officer_id ? 
+      <button 
+    onClick={()=>HandleSave(c.officer_id)}
    className='bg-green-500 px-3 py-1 border-none outline-0
     cursor-pointer text-white  rounded-sm capitalize hover:bg-green-600' >
-    save
+    {loading.LoadingIdInupdate===c.officer_id ? <span><LoaderCircle size={18} className='animate-spin'/></span>:'save'}
    </button>
   :
 
@@ -311,6 +514,27 @@ className="p-1 cursor-pointer bg-blue-50 rounded"
 
 </table>
 
+</div>
+
+<div className='px-1.5 mx-2 flex justify-between border-t border-gray-300 mt-2 py-4'>
+ <button 
+ onClick={PreviousPage}
+ disabled={currentPage==1}
+ className='bg-gray-300 p-1.5 rounded-sm text-gray-700 border border-gray-200 outline-0 cursor-pointer
+ disabled:cursor-not-allowed disabled:opacity-45'>
+  <ChevronLeft/>
+ </button>
+ <div className='flex gap-2  capitalize text-[15px] '>
+  <p>showing: {start+1}</p>
+  <p>To: {Math.min(end,CurrentOfficers?.length)}</p>
+  <p>of: {CurrentOfficers.length} officer{`${CurrentOfficers.length>1 && 's'}`} </p>
+ </div>
+ <button 
+ onClick={NextPage}
+ disabled={currentPage===totalPages}
+ className='bg-gray-300 p-1.5 rounded-sm text-gray-700 border border-gray-200 outline-0 cursor-pointer
+ disabled:cursor-not-allowed disabled:opacity-45'><ChevronRight/></button>
+</div>
 
 </div>
 
@@ -343,7 +567,7 @@ branch={selectedOfficer.branch}
 <div className='fixed inset-0 z-50 bg-black/50 flex py-6  justify-center'>
 <div className='flex  flex-col w-full max-w-3xl bg-white  h-fit p-6 rounded-sm shadow-2xl border border-gray-200'>
  <div className='flex justify-end '>
-     <span onClick={CloseOpenedOfficerModel}><X size={20}/></span>
+     <span className='cursor-pointer text-gray-700' onClick={CloseOpenedOfficerModel}><X size={20}/></span>
  </div>
   <div className='py-2'>
     <h1 className='text-lg font-black text-gray-800 uppercase'>
@@ -351,26 +575,70 @@ branch={selectedOfficer.branch}
   </div>
    <div>
     <form>
+      <div>
       <label htmlFor="" className='capitalize text-gray-800 text-[15px]'> full Names</label><br></br>
-      <input type="text"  name= 'names' className={InputBorderSwitcher('names')} 
+      <input type="text"  name= 'field_officer_name' 
+      onChange={HandleInputChanges}
+      className={InputBorderSwitcher('field_officer_name')} 
       placeholder='Kampire joy'/><br></br>
-      <label htmlFor="location" className='capitalize text-gray-800 text-[15px]'>location</label><br></br>
-      <input type="text" name='location' className={InputBorderSwitcher('location')} 
+      <p className='text-red-500 text-[14px]'>{Errors.field_officer_name}</p>
+      </div>
+      <div>
+          <label htmlFor="location" className='capitalize text-gray-800 text-[15px]'>location</label><br></br>
+      <input type="text" name='location'
+      onChange={HandleInputChanges}
+      className={InputBorderSwitcher('location')} 
       placeholder='Hoima'/><br></br>
+      <p className='text-red-500 text-[14px]'>{Errors.location}</p>
+      </div>
+   <div>
        <label htmlFor="" className='capitalize text-gray-800 text-[15px]'>phone</label><br></br>
-       <input type="text" name='phone' className={InputBorderSwitcher('phone')} 
+       <input type="text" name='contact' 
+       onChange={HandleInputChanges}
+       className={InputBorderSwitcher('contact')} 
        placeholder='6798724546'/><br></br>
-       <label htmlFor="branch" className='capitalize text-gray-800 text-[15px]'>choose branch</label><br></br>
-       <select type="text" name='branch' className={InputBorderSwitcher('branch')} >
-        <option value="">Gungu</option>
-        <option value="">Rugano</option>
+       <p className='text-red-500 text-[14px]'>{Errors.contact}</p>
+       </div>
+       <div>
+       <label htmlFor="branch" className='capitalize text-gray-800 text-[15px]'>choose office</label><br></br>
+      {currentbranches.length===0 ?
+        <input type="text" defaultValue='Office Not found' />
+      :<div>
+        <select type="text" name='office' 
+       onChange={HandleInputChanges}
+       className={`${InputBorderSwitcher('office')} capitalize`} >
+        {currentbranches.map((b,idx)=>(
+          <option value={b.branch_id}>{b.branch_name}</option>
+        ))}
        </select><br></br> 
-      <label htmlFor="fieldlocation" className='capitalize text-gray-800 text-[15px]'>field</label><br></br>
-         <input type="text" name='field_location' className={InputBorderSwitcher('phone')} 
+      
+       </div>
+      
+      }
+       <p className='text-red-500 text-[14px]'>{Errors.office}</p>
+
+      </div>
+
+      <div>
+      <label htmlFor="field_location" 
+       className='capitalize text-gray-800 text-[15px]'>field</label><br></br>
+         <input type="text" 
+           onChange={HandleInputChanges}
+          name='field_location' 
+         className={InputBorderSwitcher('field_location')} 
        placeholder='Hoima'/><br></br>
+       <p className='text-red-500 text-[14px]'>{Errors.field_location}</p>
+       </div>
       
        <div className='flex justify-end'>     
-          <button className='px-3 py-2 bg-blue-500 my-2 rounded-sm text-white text-[15px]'>Register</button>
+          <button 
+          onClick={HandleRegisterNewOfficer}
+          disabled={loading.registerLoading}
+          className='px-3 py-2 bg-blue-500 my-2 rounded-sm text-white text-[15px] disabled:cursor-not-allowed disabled:opacity-45'>
+           {loading.registerLoading ? <span className='flex items-center justify-center gap-1'>
+            <LoaderCircle size={18} className='animate-spin'/>
+            <p>Registering...</p>
+           </span>:'Register'} </button>
 
         </div>
 

@@ -44,7 +44,7 @@ function RedirectIfLoggedIn() {
 
       case "cashier":
         return <Navigate to="/Csh-dashboard" replace />;
-      case "field" :
+      case "field_officer" :
           return <Navigate to='/Field-officer-Dash' />
 
       default:
@@ -88,7 +88,7 @@ function ProtectedRoutes({ allowedRole }) {
 
         case "cashier":
           return <Navigate to="/Csh-dashboard" replace />;
-         case 'field':
+         case 'field_officer':
           return <Navigate to='/Field-officer-Dash' />              
         default:
           localStorage.removeItem("token");

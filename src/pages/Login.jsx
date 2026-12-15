@@ -46,6 +46,7 @@ export default function Login() {
          localStorage.setItem('token',res.data?.tkn)
          const token= localStorage.getItem('token')
          const {role}= jwtDecode(token)
+
           connectsocket();
 
 
@@ -54,8 +55,8 @@ export default function Login() {
           case 'superadmin' :navigate('/sp-Dashboard');break;
           case 'subadmin' : navigate('/sb-Dashboard');break;
           case 'cashier' :navigate('/Csh-dashboard');break;
-          case 'field':navigate('/Field-officer-Dash')
-          case 'client':navigate('/borrowerDash')
+          case 'field_officer':navigate('/Field-officer-Dash');
+          break;
           default:navigate('/');
 
          }

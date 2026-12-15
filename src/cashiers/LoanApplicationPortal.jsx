@@ -881,7 +881,9 @@ const closereportModel= ()=>{
                 <label className="flex items-start space-x-3 cursor-pointer">
                   <input type="checkbox"
                    checked={acceptterms}
-                   onChange={(e)=>{setaccepted(e.target.checked),setacceptTermsmessage(null)}}
+                   onChange={(e)=>{
+                    setaccepted(e.target.checked),
+                    setacceptTermsmessage(null)}}
                   className={`mt-1 h-4 w-4 rounded text-blue-600 border-gray-300`}/>
                   <span className="text-sm text-gray-600 font-medium">
                    {t("agreeTerms")}

@@ -97,7 +97,7 @@ const Report = () => {
               <FileSpreadsheet size={35} />
             </div>
             <div>
-              <p className="text-sm text-gray-700 font-medium">{t("dashboard")}</p>
+              <p className="text-sm text-gray-700 font-medium uppercase">{t("dashboard")}</p>
               <h2 className="text-2xl font-extrabold uppercase text-gray-700 flex items-center gap-2">
                 {t("dailyFinancialReport")}
               </h2>
