@@ -2,8 +2,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import api from "../../api";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, LoaderCircle, X } from "lucide-react";
 import Credit_Record from "../../client/Client_record";
+import SkeletonCellLoader from "../../pages/SkeletonCellLoader";
 const Demand = () => {
  const [currentPage,setCurrentPage]=useState(1);
  const [totalPages,setTotalPage]=useState(0)
@@ -13,6 +14,12 @@ const [currentDemand,setCurrentDemand]=useState([]);
 const [totalRecord,setTotalRecord]=useState(null);
 const [OpenRecordModel,setOpenRecordModel]=useState(null);
 const [selectedClient,setselectedClient]=useState(null);
+ const [Loading,setLoading]=useState({
+  FetchDemandLoading:null,
+  DemandApprovedIdInLoading:null,
+  DemandRejectedIdInLoading:null
+ });
+
 
 const DemandPerPage=15;
 const [sortBy, setSortBy] = useState("");
@@ -24,7 +31,7 @@ const [sortBy, setSortBy] = useState("");
 
 
 const FetchCurrentDemands= async()=>{
-
+  setLoading((prev)=>({...prev,FetchDemandLoading:true}))
    try{
      const res= await api.get(`/current-Demand?limit=${DemandPerPage}&page=${currentPage}`);
      setCurrentDemand(res.data?.demand);
@@ -35,6 +42,8 @@ const FetchCurrentDemands= async()=>{
    }
    catch(err){
 
+   }finally{
+    setLoading((prev)=>({...prev,FetchDemandLoading:null}))
    }
 
 
@@ -80,31 +89,37 @@ useEffect(()=>{
   }
 
 
- const HandleApproveDemand= async (clientId)=>{
+ const HandleApproveDemand= async (id,clientId)=>{
+  setLoading((prev)=>({...prev,DemandApprovedIdInLoading:id}))
    try{
-    const res= await api.put(`/approve-demand-req?clientId=${clientId}`);
+    const res= await api.put(`/approve-demand-req?clientId=${clientId}&&id=${id}`);
     console.log(res);
 
    }
 
    catch(err){
 
+   } finally{
+    setLoading((prev)=>({...prev,DemandApprovedIdInLoading:null}))
    }
 
  }
 
 
 
- const HandleRejectDemandReq= async(clientId)=>{
+ const HandleRejectDemandReq= async(id,clientId)=>{
+  setLoading((prev)=>({...prev,DemandRejectedIdInLoading:id}))
     try{
    
-      const res= await api.put(`/reject-demand-req?clientId=${clientId}`);
+      const res= await api.put(`/reject-demand-req?clientId=${clientId}&&id=${id}`);
       console.log(res);
 
     }
 
     catch(err){
 
+    } finally{
+      setLoading((prev)=>({...prev,DemandRejectedIdInLoading:null}))
     }
  }
 
@@ -169,24 +184,42 @@ useEffect(()=>{
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-100 text-[15px]">
-              {SortedDemands?.map((client,_idx) => (
+              {Loading.FetchDemandLoading ? Array.from({length:5}).map((idx)=>(
+                <tr key={idx}>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                </tr>
+              )) 
+                :SortedDemands?.map((client,_idx) => (
                 <tr key={_idx} className="hover:bg-gray-50/70 transition-colors">
                   <td className="px-4 py-2 text-[15px] text-gray-800 whitespace-nowrap">{(currentPage-1)*DemandPerPage+_idx+1}</td>
                   <td className="px-4 py-2 text-[15px] text-gray-800 whitespace-nowrap capitalize">{client?.client_name}</td>
                   
                   <td className="px-4 py-2 text-gray-800 text-[15px] whitespace-nowrap">{client?.contact}</td>
                   
-                  <td className="px-4 py-2 font-semibold text-[18px] text-gray-800 whitespace-nowrap">
+                  <td className="px-4 py-2  text-[18px]  text-gray-800  font-semibold whitespace-nowrap">
                     {Number(client?.amount).toFixed(2)} 
                   </td>
-                  <td className="px-4 text-gray-800 whitespace-nowrap capitalize">{client?.businesstype}</td>
+                  <td className="px-4 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.businesstype}</td>
                   
-                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize">{client?.businessName}</td>
-                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize">{client?.businesslocation}</td>
-                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize">{client?.guarantor}</td>
+                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.businessName}</td>
+                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.businesslocation}</td>
+                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.guarantor}</td>
                   
-                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize">{client?.guarantor_contact}</td>
-                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize">{client?.guarantor_address}</td>
+                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.guarantor_contact}</td>
+                  <td className="px-4 py-2 text-gray-800 whitespace-nowrap capitalize text-[15px]">{client?.guarantor_address}</td>
                  
                   
                   <td className="px-4 py-2 font-medium whitespace-nowrap">
@@ -218,23 +251,27 @@ useEffect(()=>{
                       </button>
                       
                       <button 
-                        onClick={()=>HandleApproveDemand(client.client_id)}
+                        onClick={()=>HandleApproveDemand(client.id,client.client_id)}
                         disabled={client.status?.toLowerCase()==='confirmed'||client.status?.toLowerCase()==='rejected'}
                         className="text-[13px] capitalize bg-green-600 hover:bg-green-700
                          disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer
                           text-white py-1.5 px-3 rounded transition-all shadow-sm"
                       >
-                        {client.status?.toLowerCase()==='confirmed' ? 'Confirmed':'confirm'}
+                        {Loading.DemandApprovedIdInLoading===client.id ? <span className="flex gap-1 items-center">
+                          <LoaderCircle size={18} className="animate-spin"/> <p>confirming...</p>
+                        </span>:client.status?.toLowerCase()==='confirmed' ? 'Confirmed':'confirm'}
                       </button>
                       
                       <button 
-                        onClick={()=>HandleRejectDemandReq(client.client_id)}
+                        onClick={()=>HandleRejectDemandReq(client.id,client.client_id)}
                         disabled ={client.status?.toLowerCase()==='rejected'||client.status?.toLowerCase()==='confirmed'}
                         className="text-[13px] capitalize bg-red-50 hover:bg-red-100 disabled:opacity-50
                          disabled:cursor-not-allowed text-red-600  py-1.5 px-3
                           rounded border border-red-200 transition-all cursor-pointer"
                       >
-                        {client.status?.toLowerCase()==='rejected' ? 'rejected':'reject'}
+                        {Loading.DemandRejectedIdInLoading===client.id ? <span className="flex gap-1 items-center">
+                          <LoaderCircle size={18} className="animate-spin"/> <p>Rejecting...</p>
+                        </span>:client.status?.toLowerCase()==='rejected' ? 'rejected':'reject'}
                       </button>
                     </div>
                   </td>
@@ -245,12 +282,24 @@ useEffect(()=>{
         </div>
         
          <div className="bg-gray-50 px-6 py-4 border-t border-gray-200 flex justify-between ">
-          <div className="flex gap-1   text-[15px] italic">
+          
+          {
+            Loading.FetchDemandLoading ? 
+             <div className="px-2 py-3 w-45 bg-gray-200 rounded-xs animate-pulse "></div>
+            :
+
+              <div className="flex gap-1   text-[15px] italic">
           <span className="flex gap-1.5 text-gray-700"><p>showing</p>{(currentPage-1)*DemandPerPage+1} </span>
           <span className="flex gap-1.5 text-gray-700"><p>to</p>:{Math.min(currentPage*DemandPerPage,totalRecord)} </span>
           <span className="flex gap-1.5 text-gray-700"><p>of</p>:{totalRecord}<p>Demand{totalRecord>1 &&'s'}</p> </span>
         </div>
-        <div className="flex gap-3">
+          }
+        
+
+        {Loading.FetchDemandLoading ?
+         <div className="px-2 py-4 w-45 bg-gray-200 rounded-xs animate-pulse "></div>
+         :
+           <div className="flex gap-3">
           <button onClick={HandlePrevious}
           disabled={currentPage===1}
           className="bg-gray-200 p-1.5 px-2 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"><ChevronLeft/></button>
@@ -258,6 +307,9 @@ useEffect(()=>{
           disabled={currentPage===totalPages}
            onClick={HandleNext} className="bg-gray-200 p-1.5 px-2 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"><ChevronRight/></button>
         </div>
+         }
+        
+       
         </div>
       
       </div>

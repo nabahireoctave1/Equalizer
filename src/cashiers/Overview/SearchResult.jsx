@@ -72,22 +72,22 @@ function SearchResult({data,OnClose}) {
              </div>
               <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 p-4 space-y-3'>
                 <div>
-                  <span className='flex gap-1 text-gray-800 text-[15px] items-center font-semibold'><IdCard size={18}/><h2>NIN ID</h2></span>
+                  <span className='flex gap-1 text-gray-800 text-[14px] items-center font-semibold'><IdCard size={18}/><h2>NIN ID</h2></span>
                   <h2 className='text-gray-800 text-[15px]'>{data.ninId}</h2>
                 </div>
 
                 <div>
-                  <span className='flex gap-1 text-gray-800 text-[15px] items-center font-semibold'><MapPin size={18}/><h2>Client address</h2></span>
-                  <h2 className='text-gray-800 text-[15px]'>{data.clientAddress.map((a)=>a).join(' / ')}</h2>
+                  <span className='flex gap-1 text-gray-800 text-[14px] items-center font-semibold'><MapPin size={18}/><h2>Client address</h2></span>
+                  <h2 className='text-gray-800 text-[14px]'>{data.clientAddress.map((a)=>a).join(' / ')}</h2>
                 </div>
 
                 <div>
-                <span className='flex gap-1 text-gray-800 text-[15px] items-center font-semibold'><Phone size={18}/> Contacts</span>
-                <h2 className='text-gray-800 text-[15px]'>{data.phone.map((p)=>p).join( ' / ')}</h2>
+                <span className='flex gap-1 text-gray-800 text-[14px] items-center font-semibold'><Phone size={18}/> Contacts</span>
+                <h2 className='text-gray-800 text-[14px]'>{data.phone.map((p)=>p).join( ' / ')}</h2>
                 </div>
 
               <div>
-                <span className='flex gap-1 text-gray-800 text-[15px] items-center font-semibold'><Building2 size={18}/> Found In</span>
+                <span className='flex gap-1 text-gray-800 text-[14px] items-center font-semibold'><Building2 size={18}/> Found In</span>
                 <span className='flex gap-1'>
                 <h2 className='text-gray-800 text-[12px] font-bold'>{data.stats.FoundIn}</h2>
                 <p className='text-green-500 font-bold text-[12px]  uppercase'>{Number(data.stats.FoundIn)>1&&Number(data.stats.FoundIn)!==0 ? 'companies':'company'}</p>
@@ -106,8 +106,8 @@ function SearchResult({data,OnClose}) {
               <TrendingUpIcon size={20}/>
               </span>
             <span>
-              <h2 className='font-semibold uppercase text-[13px] tracking-wide text-gray-800'>active Loans</h2>
-               <h2 className='text-[18px] font-semibold text-gray-900 my-2'>{data.stats?.activeLoans} </h2> 
+              <h2 className='font-semibold uppercase text-[12px] tracking-wide text-gray-800'>active Loans</h2>
+               <h2 className='text-[16px] font-semibold text-gray-900 my-2'>{data.stats?.activeLoans} </h2> 
             </span>
            </div>
 
@@ -117,16 +117,16 @@ function SearchResult({data,OnClose}) {
             </span>
 
             <span>
-              <h2 className='font-semibold uppercase text-[13px] tracking-wide text-gray-800'>Completed Loans</h2>
-              <h2 className='text-[18px] font-semibold text-gray-900 my-2'>{data.stats.completed_loans}</h2>
+              <h2 className='font-semibold uppercase text-[12px] tracking-wide text-gray-800'>Completed Loans</h2>
+              <h2 className='text-[16px] font-semibold text-gray-900 my-2'>{data.stats.completed_loans}</h2>
             </span>
 
          </div>
 
         <div className="border p-3 rounded-sm border-gray-200 shadow-xs  ">
          <span className='flex p-2 bg-green-500 text-white w-fit rounded-full'><Banknote size={20}/></span>
-         <span className='font-semibold uppercase text-[13px] tracking-wide text-gray-800'>Active loan amount</span>
-         <h2 className='text-[18px] font-semibold text-gray-900 my-2 uppercase'>ugx {Number(data.stats.TotalactiveLoan_amount).toFixed(2)}</h2>
+         <span className='font-semibold uppercase text-[12px] tracking-wide text-gray-800'>Active loan amount</span>
+         <h2 className='text-[16px] font-semibold text-gray-900 my-2 uppercase'>ugx {Number(data.stats.TotalactiveLoan_amount).toFixed(2)}</h2>
 
         </div>
 
@@ -136,8 +136,8 @@ function SearchResult({data,OnClose}) {
             <Wallet size={20}/>
           </span>
              <span>
-              <h2  className='font-semibold uppercase text-[13px] tracking-wide text-gray-800'>outstanding  balance</h2>
-               <p className='text-[18px] font-semibold text-gray-900 my-2 uppercase'>ugx {Number(data.stats.outstandingactiveLoanBalance).toFixed(2)}</p>
+              <h2  className='font-semibold uppercase text-[12px] tracking-wide text-gray-800'>outstanding  balance</h2>
+               <p className='text-[16px] font-semibold text-gray-900 my-2 uppercase'>ugx {Number(data.stats.outstandingactiveLoanBalance).toFixed(2)}</p>
              </span>
          </div>
 
@@ -145,7 +145,8 @@ function SearchResult({data,OnClose}) {
          
           </div>
            <div className='pb-2 pt-2 px-2 border-b border-gray-200'> 
-            <h2 className={`uppercase  font-extrabold text-2xl text-gray-900 text-center ${data.LoanHistory?.length>0 && ' md:text-left' }`}>Cross loans information</h2>
+            <h2 className={`uppercase  font-extrabold text-xl text-gray-900 text-center
+               ${data.LoanHistory?.length>0 && ' md:text-left' }`}>Cross loans information</h2>
               
             </div>
           <div className='border overflow-auto border-gray-200 rounded-sm'> 
@@ -172,18 +173,18 @@ function SearchResult({data,OnClose}) {
               <tbody>
                 {data.LoanHistory?.map((ln,idx)=>(
                 <tr key={idx}>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{idx+1}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.company_name}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.branch}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.clientName}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.LoanId}</td>
-                <td className='px-3 text-center text-[18px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800 font-semibold tracking-wide' >{ln.amount_given}</td>
-                <td className='px-3 text-center text-[18px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-red-600 font-semibold' >{ln. loan_balance}</td>
-                <td className='px-3 text-center text-[18px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-green-600 font-semibold' >{ln.TotalRepaidPerLoan}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.guarantor}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.guarantor_contacts}</td>
-                <td className='px-3 text-center text-[15px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >
-                  <span className={`${statusBadge(ln.Loanstatus.toLowerCase())} uppercase`}>{ln.Loanstatus}</span></td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{idx+1}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.company_name}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.branch}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.clientName}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.LoanId}</td>
+                <td className='px-3 text-center text-[16px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800 font-semibold tracking-wide' >{ln.amount_given}</td>
+                <td className='px-3 text-center text-[16px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-red-600 font-semibold' >{ln. loan_balance}</td>
+                <td className='px-3 text-center text-[16px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-green-600 font-semibold' >{ln.TotalRepaidPerLoan}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.guarantor}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800' >{ln.guarantor_contacts}</td>
+                <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  capitalize border-b border-gray-200 text-gray-800 ' >
+                  <span className={`${statusBadge(ln.Loanstatus.toLowerCase())}`}>{ln.Loanstatus}</span></td>
                 <td className='px-3 text-center text-[14px] py-4 whitespace-nowrap  
                 capitalize border-b border-gray-200 text-gray-800' >
                   <button  onClick={()=>ViewHistory(ln)} className='flex gap-1 items-center bg-blue-400

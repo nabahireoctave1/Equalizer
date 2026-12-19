@@ -17,12 +17,13 @@ import {
   ChevronRight
 } from 'lucide-react';
 import api from '../api';
+import SkeletonCellLoader from '../pages/SkeletonCellLoader';
 
 
 
 export default function Unpaid() {
   const {t} = useTranslation();
-  const [searchTerm, setSearchTerm] = useState("");
+  const [searchTerm, setSearchTerm] = useState('');
    const [debounceSearch,setDebounceSearch]=useState(null);
     const [selectedUser, setSelectedUser] = useState({
       clientId:null,
@@ -41,7 +42,9 @@ export default function Unpaid() {
   const [totalRecord,setTotalRecord]=useState(null);
  
   const FetchUnpaidHistory= async()=>{
-    setData([]);
+
+    setLoading(true)
+
     try{
       const  res= await api.get(`/unpaid-history?limit=${HistoryPerpage}&page=${currentPage}&search=${encodeURIComponent(searchTerm)}`);
       setData(res?.data?.response)
@@ -52,6 +55,8 @@ export default function Unpaid() {
     }
     catch(err){
 
+    } finally{
+      setLoading(false)
     }
   }
 
@@ -60,19 +65,20 @@ export default function Unpaid() {
 
 
   useEffect(()=>{
- FetchUnpaidHistory();
+    const timer=setTimeout(() => {
+       setDebounceSearch(searchTerm);
+    }, 1000);
 
-  },[currentPage,debounceSearch])
-
-  useEffect(()=>{
-  
-     const Timer= setTimeout(() => {
-       setDebounceSearch(searchTerm)
-     }, 1000);
-
-     return ()=>clearTimeout(Timer)
+    return ()=>clearTimeout(timer);
 
   },[searchTerm])
+
+  useEffect(()=>{
+ FetchUnpaidHistory();
+
+  },[debounceSearch,currentPage])
+
+ 
 
 
 
@@ -112,7 +118,6 @@ export default function Unpaid() {
   }
 
 
-  console.log(selectedUser)
 
 
 
@@ -136,8 +141,7 @@ export default function Unpaid() {
             </div>
             <input
               type="text"
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={(e) => {setSearchTerm(e.target.value)}}
               className="block w-full rounded-md border border-slate-200 bg-white 
               py-3 pl-11 pr-4 text-sm placeholder-slate-400 focus:border-blue-500 
               focus:outline-none focus:ring-2 focus:ring-blue-500/20 text-slate-900 transition-all placeholder:capitalize "
@@ -168,7 +172,20 @@ export default function Unpaid() {
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-[15px]">
-              {Data?.map((user,_idx)=>(
+              {loading ? Array.from({length:5}).map((idx)=>(
+                <tr
+                key={idx}>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                </tr>
+              )):Data?.map((user,_idx)=>(
                 <tr key={_idx} className="hover:bg-slate-50/80 transition-colors">
                       <td className="py-4 px-6  text-gray-800 whitespace-nowrap">
                       {(currentPage-1)*HistoryPerpage+_idx+1}
@@ -291,20 +308,33 @@ export default function Unpaid() {
           </div>
         )}
 
-        <div className='flex justify-between py-2 px-3 bg-white'>
+        <div className='flex justify-between py-2 px-3 bg-white items-center'>
           <div>
-        <button 
-         disabled={currentPage===1}
-        onClick={HandlePrevious} className='bg-gray-200 p-1.5 rounded-sm text-gray-700 disabled:cursor-not-allowed cursor-pointer disabled:opacity-50'><ChevronLeft/></button>
+            {loading ? <div className='py-3 px-4 rounded-sm my-2 animate-pulse bg-gray-200'></div>:
+               <button 
+           disabled={currentPage===1}
+           onClick={HandlePrevious} className='bg-gray-200 p-1.5 rounded-sm text-gray-700
+           disabled:cursor-not-allowed cursor-pointer disabled:opacity-50'><ChevronLeft size={20}/></button>
+            }
+     
           </div>
+
            <div>
+            {loading ? <div className='w-50 py-2 my-2 rounded-xs animate-pulse bg-gray-200 '></div>:
              <p className='text-[15px] text-gray-700 italic'>showing : {(currentPage-1)*HistoryPerpage+1} 
-              {""} to: {Math.min(currentPage*HistoryPerpage,totalRecord)} of {totalRecord} account{totalRecord>1&&'s'}</p>
+              {""} to: {Math.min(currentPage*HistoryPerpage,totalRecord)} 
+              of {totalRecord} account{totalRecord>1&&'s'}</p>
+            }
+            
               </div> 
           <div>
-             <button
+            {loading ? <div className='py-3 px-4 rounded-sm my-2 animate-pulse bg-gray-200'></div>:
+              <button
               disabled={currentPage===Totalpage}
-             onClick={HandleNext} className='bg-gray-200 p-1.5 rounded-sm text-gray-700 disabled:cursor-not-allowed cursor-pointer disabled:opacity-50'><ChevronRight/></button>
+             onClick={HandleNext} className='bg-gray-200 p-1.5 rounded-sm text-gray-700 
+             disabled:cursor-not-allowed cursor-pointer disabled:opacity-50'><ChevronRight size={20}/></button>
+            }
+           
           </div>
       </div>
       </div>

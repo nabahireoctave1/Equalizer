@@ -8,6 +8,7 @@ import { AlertCircle, ChevronLeft, ChevronRight, CircleAlert, Eye, Search, X } f
 import LoanApplicationPortal from "../cashiers/LoanApplicationPortal";
 import  { useEffect, useState } from "react";
 import api from "../api";
+import SkeletonCellLoader from "../pages/SkeletonCellLoader";
 
 const Old_client = () => {
   const [Data,setdata]=useState([])
@@ -23,12 +24,16 @@ const Old_client = () => {
   const loanPerPage=15;
   const [totalpage,setTotalpage]=useState(0);
   const [totalRecord,settotalRecord]=useState(null);
+ 
+  const [Loading,setLaoding]=useState(null);
 
   const closemodel=()=>setIsNewClientModalOpen(false)
 
 
   
   const FetchOverLoanHistory= async()=>{
+
+    setLaoding(true);
     try{
 
      const res= await api.get(`/Current-OverLoaned/History?limit=${loanPerPage}&page=${currentPage}&search=${debounceSearch}`)
@@ -39,6 +44,8 @@ setTotalpage(res.data?.totalPage);
 
     catch(err){
 
+    } finally {
+      setLaoding(false);
     }
   }
 
@@ -122,30 +129,37 @@ const HandlePrevious= ()=>{
               <h2 className="text-sm font-semibold text-gray-800">
                 List Of The Users That Took The Loan Previously
               </h2>
-              <span className="inline-flex items-center px-2.5 
+              {Loading ? 
+                <div className="py-4 px-2 w-40 rounded-xs bg-gray-200 animate-pulse mt-4"></div>
+              :
+                <span className="inline-flex items-center px-2.5 
               py-1.5 rounded-sm text-[14px]  
                bg-blue-400 text-white mt-1 capitalize font-medium">
-                {totalRecord} over loans
+                { totalRecord} over loan {`${totalRecord>1 ?'s':''}`}
               </span>
+              }
+             
             </div>
             
-            <div className="relative w-full md:w-72">
+            <div className="relative w-full md:w-2/5">
               <span className="absolute top-2.5 rigth-0 mx-2">
                 <Search size={18}/>
               </span>
               <input
                 type="text"
+                disabled={Loading}
                 placeholder="Search..."
                 onChange={(e)=>{setSearchTerm(e.target.value)}}
                 className="w-full pl-8 pr-10 py-2  border border-gray-300 rounded-sm text-sm 
                 disabled:cursor-not-allowed
-                focus:outline-none focus:ring-1 focus:ring-blue-500 focus:border-transparent transition-all"
+                focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent 
+                transition-all disabled:opacity-65 disabled:bg-gray-100"
               />
             </div>
           </div>
 
           <div className="overflow-x-auto w-full">
-            <table className=" text-left border-collapse">
+            <table className=" border-collapse w-full">
               <thead>
                 <tr className=" text-[12px] font-semibold uppercase  text-gray-700 border-b border-gray-200">
                   <th className="py-4 px-6 whitespace-nowrap">No</th>
@@ -159,7 +173,19 @@ const HandlePrevious= ()=>{
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-100">
-                {Data.map((Loan,idx) => (
+                {Loading ?
+                Array.from({length:5}).map((idx)=>(
+                  <tr key={idx}>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                    <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                   </tr>
+                ))               
+                :Data.map((Loan,idx) => (
                   <tr key={Loan.client_id} className="hover:bg-gray-50 transition-colors">
                     <td className="py-4 px-6 font-medium text-gray-800 whitespace-nowrap text-[15px]">{(currentPage-1)*loanPerPage+idx+1}</td>
 
@@ -217,11 +243,22 @@ const HandlePrevious= ()=>{
          
         </div>
          <div className="flex justify-between p-4">
-           <div>
+          {Loading ? 
+
+          <div className="px-4 py-3 rounded-xs bg-gray-200 w-50 animate-pulse"></div>
+          :
+            <div>
               <p className="italic text-gray-700">showing: {(currentPage-1)*loanPerPage+1} to: {Math.min(currentPage*loanPerPage,totalRecord)} of {totalRecord}</p>
            </div>
+          }
 
-           <div className="gap-1 flex items-center">  
+          {Loading ?
+
+          <div className="px-4 py-3 rounded-xs bg-gray-200 w-50 animate-pulse"></div>
+           :
+          
+
+            <div className="gap-1 flex items-center">  
             <button
              disabled={currentPage===1}
             onClick={HandlePrevious} className="bg-gray-200 p-1.5 rounded-sm
@@ -232,6 +269,8 @@ const HandlePrevious= ()=>{
              text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50"><ChevronRight/></button>
 
            </div>
+          }
+                  
 
           </div>
       </div>

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import api from '../../api';
+import SkeletonCellLoader from '../../pages/SkeletonCellLoader';
 
 const Stock = () => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -14,8 +15,11 @@ const Stock = () => {
   const [totalPage,settotalPage]=useState(0);
   const [TotalRecord,settotalRecord]=useState(null);
  const [Data,setData]=useState([]);
- 
+ const [Loading,setLoading]=useState(null);
+
   const FetchCurrentStockInfo= async()=>{
+    setLoading(true);
+
    try{
     const res= await api.get(`/stock-info?limit=${rowsPerPage}&page=${currentPage}&searchQuery=${encodeURIComponent(debounceSearch)}`);
      setData(res?.data?.response);
@@ -27,6 +31,8 @@ const Stock = () => {
 
    catch(err){
 
+   }finally{
+    setLoading(false);
    }
 
   }
@@ -86,9 +92,12 @@ const Stock = () => {
               <Search size={20}/></span>
           <input
             type="text"
+            disabled={Loading}
             placeholder={t("searchByClientName")} 
             className="w-full sm:w-64 px-4 py-2 text-sm border pl-8
-            border-gray-300 rounded-sm focus:ring-1 focus:ring-blue-500 outline-none"
+            border-gray-300 rounded-sm focus:ring-1 focus:ring-blue-500 outline-none
+            disabled:cursor-not-allowed disabled:opacity-65 disabled:bg-gray-100
+            "
             onChange={(e) => { setSearchTerm(e.target.value); }}
           />
           </div>
@@ -111,12 +120,24 @@ const Stock = () => {
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-50">
-              {Data.map((item,idx) => (
+              {Loading ? Array.from({length:5}).map((idx)=>{
+                return <tr key={idx}>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                </tr>
+              })
+              :Data.map((item,idx) => (
                 <tr key={idx} className="hover:bg-gray-100/50 cursor-pointer ">
                   <td className="px-3 py-1.5 text-[15px]  text-gray-800 whitespace-nowrap">{(currentPage-1)*rowsPerPage+idx+1}</td>
                   <td className="px-3 py-1.5 text-[15px]  text-gray-800 whitespace-nowrap">{item.loan_id}</td>
 
-                  <td className="px-3 py-1.5 text-[15px]  text-gray-800 whitespace-nowrap">{item.client_name}</td>
+                  <td className="px-3 py-1.5 text-[15px]  text-gray-800 whitespace-nowrap capitalize">{item.client_name}</td>
                   <td className="px-3 py-1.5 text-[15px] text-gray-700 capitalize">{FormDate(item.collateral_registered_at)}</td>
                   <td className="px-3 py-1.5 text-[15px] text-gray-700 capitalize ">{item.security_name}</td>
                   <td className="px-3 py-1.5 text-[15px] text-gray-700 capitalize">
@@ -138,23 +159,39 @@ const Stock = () => {
         </div>
 
         <div className="flex justify-between items-center mt-3 py-4 px-2 border-t border-gray-100">
-          <button 
+           {Loading ?
+                     <div className='py-3 px-4 bg-gray-200 rounded-sm animate-pulse'></div>
+           :
+             <button 
             disabled={currentPage === 1}
             onClick={() => setCurrentPage(prev => prev - 1)}
             className="px-2 py-1.5 bg-gray-200 text-gray-700 cursor-pointer disabled:cursor-not-allowed rounded disabled:opacity-50 text-sm"
           >
             <ChevronLeft/>
           </button>
-          <span className="text-sm text-gray-700">
+           }
+          
+          {Loading ?
+          <div className='py-3 px-4 bg-gray-200 rounded-sm animate-pulse w-50'></div>
+          :
+            <span className="text-sm text-gray-700">
            {""} {t("page")}
             {currentPage} {t("of")} {totalPage || 1}</span>
-          <button 
+          }
+         
+         {Loading ? 
+          <div className='py-3 px-4 bg-gray-200 rounded-sm animate-pulse'></div>
+         :
+         
+         <button 
             disabled={currentPage >= totalPage}
             onClick={() => setCurrentPage(prev => prev + 1)}
             className="px-2 py-1.5 bg-gray-200 text-gray-700 disabled:cursor-not-allowed rounded disabled:opacity-50 text-sm"
           >
             <ChevronRight/>
           </button>
+         }
+        
         </div>
       </div>
     </div>

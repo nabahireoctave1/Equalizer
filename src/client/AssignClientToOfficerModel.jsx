@@ -1,6 +1,7 @@
 import { ChevronLeft, ChevronRight,LoaderCircle,Search, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import api from "../api";
+import SkeletonCellLoader from "../pages/SkeletonCellLoader";
 
 const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
   
@@ -42,7 +43,7 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
 
 
   const FetchCurrentBranchClientWithActiveLoans= async()=>{
-    setLoading({AssignLoading:true});
+    setLoading((prev)=>({...prev,fetchLoading:true}));
 
     try{
       const res= await api.get(`/assign/client-list?page=${CurrentPage}&&limit=${clientPerPage}&&search=${encodeURIComponent(debouncesearch)}`)
@@ -57,7 +58,7 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
     catch(err){
 
     } finally{
-      setLoading({AssignLoading:null});
+      setLoading((prev)=>({...prev,fetchLoading:null}));
     }
   }
 
@@ -83,7 +84,7 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
 
 
   const HandleAssignClient= async()=>{
-    setLoading({AssignLoading:true})
+    setLoading((prev)=>({...prev,AssignLoading:true}))
     try{
    
     const res= await  api.post('/assign-client',{
@@ -97,7 +98,7 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
     catch(err){
 
     } finally{
-      setLoading({AssignLoading:null});
+      setLoading((prev)=>({...prev,AssignLoading:null}));
     }
 
 
@@ -114,7 +115,7 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
   }
 
   return(
-      <div className="bg-white w-full max-w-5xl m-5 rounded-sm h-fit" >
+      <div className="bg-white w-full max-w-5xl m-5 rounded-sm  h-fit" >
         <div className="bg-gray-200 rounded-t-sm p-2">
              <div className="flex  justify-between  items-center">
           <span className="pb-2">
@@ -131,9 +132,11 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
           </span>
           <input type="text"
           onChange={(e)=>{setSearchTerm(e.target.value)}}
+          disabled={loading.fetchLoading}
           placeholder="Search By Location, Borrower names"
           className="border w-full max-w-sm py-2 border-blue-400 rounded-sm text-gray-800 
-          text-[15px] focus:ring-2 focus:ring-blue-500 bg-gray-50 outline-0 pl-7 "/>
+          text-[15px] focus:ring-2 focus:ring-blue-500 bg-gray-50 outline-0 pl-7 
+          disabled:cursor-not-allowed disabled:bg-gray-100 disabled:opacity-55 "/>
          </div>
 
          </div>
@@ -159,7 +162,22 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
             </thead>
 
             <tbody>
-              {CurrentClient.map((client,idx)=>(
+              {loading.fetchLoading ? Array.from({length:5}).map((idx)=>(
+                <tr key={idx}>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                  <td className="py-2 px-4"><SkeletonCellLoader/></td>
+                   
+
+                </tr>
+              )):CurrentClient.map((client,idx)=>(
                 <tr>
                   <td className="py-3 border-b border-gray-200 text-center text-[15px] capitalize text-gray-800 px-4 whitespace-nowrap">{idx+1}</td>
                   <td className="py-3 border-b border-gray-200 text-center text-[15px] capitalize text-gray-800 px-4 whitespace-nowrap">{client.client_name}</td>
@@ -196,7 +214,9 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
          </div>
            
       <div className="flex justify-between px-3 py-2">
-        <div className="flex gap-2">
+        {loading.fetchLoading ?
+        <div className="py-3 px-4 animate-pulse bg-gray-100 w-45 rounded-sm "></div>:
+         <div className="flex gap-2">
          <button 
          onClick={HandlePrevious}
          disabled={CurrentPage===1}
@@ -210,19 +230,32 @@ const  AssignClientToOfficerModel= ({selectedFieldOfficer,Onclose})=>{
           <ChevronRight/>
         </button>
         </div>
-        <div className="flex gap-2 capitalize text-gray-800 text-[14px]">
+        }
+
+        {loading.fetchLoading ?
+        <div className="py-3 px-4 animate-pulse bg-gray-100 w-45 rounded-sm "></div>
+        :
+          <div className="flex gap-2 capitalize text-gray-800 text-[14px]">
           <p>showing:{(CurrentPage-1)*clientPerPage+1}</p>
            <p>To:{Math.min(CurrentPage*clientPerPage,CurrentClient.length)}</p>
            <p>of:{CurrentClient?.length}</p>
         </div>
+        }
+       
+        {loading.fetchLoading ? 
+        <div className="py-3 px-4 animate-pulse bg-gray-100 w-45 rounded-sm "></div>
+        
+        :
         <div>
               <button
+              disabled={loading.AssignLoading||selectedFieldOfficer.length==0}
                onClick={HandleAssignClient}
               className="bg-blue-500 px-3 py-1.5 rounded-sm border-none outline-0 capitalize text-white
             hover:bg-blue-600 cursor-pointer disabled:cursor-not-allowed disabled:opacity-45">
               {loading.AssignLoading ? <span className="flex gap-1 items-center justify-center"><LoaderCircle size={18} className="animate-spin"/><p>Assigning...</p></span> :'assign selected' }</button>
 
         </div>
+        } 
       
       </div>
 

@@ -111,9 +111,24 @@ const FormatDate= (date)=>{
     return (
         <>
             <div className=" w-full min-h-screen bg-gray-50 p-6 sm:p-10">
+                 <div>
+                    <h2 className='text-[15px]  capitalize text-gray-800'>Filter by deliquency level</h2>
+                    <span>
+                        <select  className='w-full border rounded-sm py-1.5 text-[15px] text-gray-800 border-gray-200 pb-2 mb-2 focus:right-2 outline-none
+                         focus:ring-blue-500 cursor-pointer' >
+                            <option value="Low">Low Deliquency</option>
+                            <option value="Moderate">Moderate Deliquency</option>
+                            <option value="High">High Deliquency</option>
+                            <option value="serious">Serious Defaulter</option>
+                            <option value="Critical">Critical Defaulter</option>
+                        </select>
+                    </span>
+
+                   </div>
                 <div className="max-w-full mx-auto bg-white rounded-xs  border border-gray-100 
                 overflow-hidden">
-                 
+                   
+                  
 
                     <div className="overflow-x-auto w-full">
                         <table className="w-full text-left border-collapse whitespace-nowrap">
@@ -129,7 +144,7 @@ const FormatDate= (date)=>{
                                     <th className="py-4 px-4">Guarantor</th>
                                     <th className="py-4 px-4">Guarantor contact</th>
                                     <th className="py-4 px-4">closing Date</th>
-                                    <th>Category</th>
+                                    <th>Deliquency level</th>
                                     <th className="py-4 px-4 text-center">Credit Book</th>
                                 </tr>
                             </thead>

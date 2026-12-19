@@ -2,6 +2,8 @@ import { ArrowLeftRight, ChevronLeft, ChevronRight, Download, Plus, TrendingDown
 import React, { useEffect, useState } from 'react'
 import AddCashSent from './AddCashSent'
 import api from '../../api';
+ import skeletonCellLoader from '../../pages/SkeletonCellLoader'
+import SkeletonCellLoader from '../../pages/SkeletonCellLoader';
 
 function Oparations() {
 
@@ -26,7 +28,7 @@ function Oparations() {
 
     const [Loading,setLoading]=useState({
     LoadReceiptHistory:null,
-        LoadsentHistory:null
+    LoadsentHistory:null
     })
  
 
@@ -39,10 +41,7 @@ function Oparations() {
 
 
     const FetchCashSentHistory= async()=>{
-        setLoading({
-            LoadsentHistory:true,
-            LoadReceiptHistory:false
-        })
+        setLoading((prev)=>({...prev,LoadsentHistory:true}));
         try{
 
             const res= await api.get(`/get-current-branch-cash-sent?page=${sentHistorycurrentPage}&Limit=${senthistoryPerPage}`)
@@ -55,16 +54,15 @@ function Oparations() {
 
         catch(err){
 
+        }finally{
+            setLoading((prev)=>({...prev,LoadsentHistory:null}))
         }
     }
 
 
 
     const FetchCurrentCashReceipt= async ()=>{
-   setLoading({
-    LoadReceiptHistory:true,
-    LoadsentHistory:false
-   })
+   setLoading((prev)=>({...prev,LoadReceiptHistory:true}))
 
    try{
 
@@ -78,6 +76,8 @@ function Oparations() {
 
    catch(err){
 
+   }finally {
+    setLoading((prev)=>({...prev,LoadReceiptHistory:null}))
    }
 
     }
@@ -99,6 +99,8 @@ function Oparations() {
     if(!date) return;
     return date.split('T')[0].split('-').reverse().join('/')
    }
+
+ console.log(Loading)
 
   return (
     <div>
@@ -141,7 +143,16 @@ function Oparations() {
                 <th className='text-[12px] text-gray-800 uppercase font-bold whitespace-nowrap'>Operation</th>
             </thead>
             <tbody>
-               {ReceiptHistory?.map((data,idx)=>(
+               {Loading.LoadReceiptHistory ? Array.from({length:5}).map((idx)=>(
+                <tr key={idx}>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                  <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                </tr>
+               )):ReceiptHistory?.map((data,idx)=>(
               <tr>
               
                 <td className='text-[15px] text-center p-2 border-b border-gray-200 text-gray-800 capitalize whitespace-nowrap'>{idx+1}</td>
@@ -164,15 +175,26 @@ function Oparations() {
        </div>
        
      <div className='flex justify-between items-center mt-2 py-2 px-4'>
-        <button 
+        {Loading.LoadReceiptHistory ?
+        <div className='py-3 px-4 rounded-sm  animate-pulse bg-gray-200'></div>
+        :
+            <button 
         disabled={ReceiptCurrentPage===1}
          onClick={()=>setReceiptCurrentPage((prev)=>prev-1)}
-        className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 bg-gray-200'><ChevronLeft/></button>
+        className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed 
+        disabled:opacity-50 bg-gray-200'><ChevronLeft size={20}/></button>
+        
+        }
+       {Loading.LoadReceiptHistory ?
+       <div className='py-3 px-4 rounded-sm  animate-pulse bg-gray-200'></div>
+       :
         <button
         disabled={ReceiptCurrentPage===cashReceiptTotalpg}
          onClick={()=>setReceiptCurrentPage((prev)=>prev+1)}
-        className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 bg-gray-200'><ChevronRight/></button>
-       </div>
+        className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed
+         disabled:opacity-50 bg-gray-200'><ChevronRight size={20}/></button>
+      }
+        </div>
 
 
     </div>
@@ -211,7 +233,17 @@ function Oparations() {
          </thead>
 
           <tbody>
-            {Senthistory?.map((data,idx)=>(
+            {Loading.LoadsentHistory ? Array.from({length:5}).map((idx)=>(
+                <tr key={idx}>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                 <td className='py-2 px-4'><SkeletonCellLoader/></td>
+
+                </tr>
+            )) : Senthistory?.map((data,idx)=>(
                 <tr key={idx}>
                   <td className='text-[15px]  text-gray-800 py-3 border-b border-gray-200 text-center'>{idx+1}</td>
                   <td className='text-[15px]  text-gray-800 py-3 border-b border-gray-200 text-center capitalize'>{data.sender}</td>
@@ -237,15 +269,26 @@ function Oparations() {
      
 
      <div className='flex justify-between items-center mt-2 p-3'>
-        <button
+        {Loading.LoadsentHistory ?  
+        <div className='px-4 py-3 bg-gray-200 animate-pulse rounded-sm'></div>
+        :
+          <button
         disabled={sentHistorycurrentPage===1}
          onClick={()=>setSentHistorycurrentPage((prev)=>prev-1)}
         className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 bg-gray-200'><ChevronLeft/></button>
+       
+        }
+      
+       {Loading.LoadsentHistory ?  
+       <div className='px-4 py-3 bg-gray-200 animate-pulse rounded-sm'></div>
+       :
         <button 
         disabled={sentHistorycurrentPage===cashsenttotalPage}
          onClick={()=>setSentHistorycurrentPage((prev)=>prev+1)}
         className='p-1.5 rounded-sm text-gray-700 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 bg-gray-200'><ChevronRight/></button>
         
+       }
+       
        </div>
     </div>
     

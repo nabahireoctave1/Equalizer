@@ -6,6 +6,7 @@ import Credit_Record from '../client/Client_record';
 import { Search, BookOpen, X, Info, ChevronRight, ChevronLeft } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import api from '../api';
+import SkeletonCellLoader from '../pages/SkeletonCellLoader';
 
 const Paid = () => {
   const {t} = useTranslation();
@@ -50,6 +51,8 @@ const Paid = () => {
       setmessageKey(error?.messagekey);
       setsize(error?.size);
       setperiod(error?.period);
+    }finally{
+      setLoading(false);
     }
   }
    
@@ -136,9 +139,10 @@ const Paid = () => {
             
             <select  name='period'
               onChange={HandlePeriodChanges}
+              disabled={Loading}
             className='capitalize text-[13px] border border-gray-300 w-full
             md:w-full sm:w-43 p-2 outline-none focus:ring-2 focus:ring-blue-400 
-             rounded-sm cursor-pointer'>
+             rounded-sm cursor-pointer disabled:cursor-not-allowed bg-gray-100'>
               <option value="today">to day</option>
               <option value="yesterday">yester day</option>
               <option value="last7days">last 7 days </option>
@@ -157,9 +161,10 @@ const Paid = () => {
                   <Search size={18} />
                 </span>
                 <input 
+                disabled={Loading}
                 onChange={(e)=>{setSearchTerm(e.target.value)}}
                   className="w-full text-[13px] text-gray-700 bg-white border border-gray-200  pl-10 pr-4 py-2.5
-                   rounded-md focus:outline-none focus:ring-1 focus:ring-blue-400 " 
+                   rounded-md focus:outline-none focus:ring-1 focus:ring-blue-400 disabled:bg-gray-100  disabled:cursor-not-allowed" 
                   type="text" 
                   placeholder={t("searchPlaceholder")}
                 /> 
@@ -228,7 +233,18 @@ const Paid = () => {
                 </thead>
 
                 <tbody className="bg-white divide-y divide-gray-200 text-center text-[15px]">
-                  {paginatedPayment.map((payment, index) => (
+                  {Loading ? Array.from({length:5}).map((idx)=>(
+                    <tr>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                      <td className='py-2 px-4'><SkeletonCellLoader/></td>
+                    </tr>
+                  )):paginatedPayment.map((payment, index) => (
                     <tr key={index} className="hover:bg-gray-50 transition-colors">
                       <td className="p-3 font-semibold text-gray-700">{startIndex+index+1}</td>
                       <td className="p-3 text-left  text-gray-800 whitespace-nowrap">{payment.client_name}</td>
@@ -264,14 +280,24 @@ const Paid = () => {
           
           </div>
                 <div className='flex  justify-between px-3 py-5'>
-             <div className='flex gap-1 text-[15px]  text-gray-700 italic'>
+                  {Loading ? 
+                    <div className='bg-gray-200 py-4 w-50 rounded-xs animate-pulse px-2'></div>
+                  
+                  :
+                     <div className='flex gap-1 text-[15px]  text-gray-700 italic'>
               <p>Showing: {startIndex+1} </p>
               <p> to: {TotalPage}</p>
               <p> of: {Payments.length}</p> 
              </div>
+                  }
+          
 
-             <div className='flex gap-3 items-center '>
-              <button 
+              {Loading ? 
+                    <div className='bg-gray-200 py-4 w-50 rounded-xs animate-pulse px-2'></div>
+              
+              :
+              <div className='flex gap-3 items-center '>
+                 <button 
                disabled={CurrentPage===1}
               onClick={Previous} className='bg-gray-300 p-1 rounded-sm text-gray-700 cursor-pointer
                disabled:cursor-not-allowed disabled:opacity-50'>
@@ -281,7 +307,10 @@ const Paid = () => {
               disabled:cursor-not-allowed disabled:opacity-50'>
                 <ChevronRight/>
               </button>
-             </div>
+              </div>
+              
+              }
+             
 
 
            </div>
